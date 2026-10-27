@@ -1,7 +1,22 @@
 # Estado actual y pendientes — PIA 2026-2027
 
-**Fecha de snapshot:** 2026-10-27
+**Fecha de snapshot:** 2026-10-28
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**
+
+## Continuidad confirmada y siguiente clase — 2026-10-28
+
+- [x] El profesor confirma que ya se impartió la clase de entornos, después de trabajar el guion de la octava clase. También están vistos EDA, EDA visual y fundamentos de Matplotlib. No se vuelven a programar esos bloques completos.
+- [x] El siguiente punto es `08_matplotlib_parte1.ipynb` y después `09_matplotlib_parte2.ipynb`, en una sesión de 120 min con recordatorio breve de entornos y de lo último visto.
+- [x] Creado `02-tratamiento-datos/99-profesor/02-GUION_DECIMA_CLASE_PIA_MATPLOTLIB.md`: 120 min continuos con recordatorio de entorno/EDA, selección de ejemplos de 08, panel y entrada condicional en 09. El guion distingue las partes internas de 08 del segundo fichero 09 y registra el punto real para continuar sin forzar el cierre.
+- [x] Creados `03-practicas/02_matplotlib_hazlo_tu.ipynb` y `03-practicas/03_plotly_hazlo_tu.ipynb` dentro de UD2: mismo conjunto de datos sintéticos, sin descarga; cierre estático (PNG/SVG) y cierre Plotly para otra clase (HTML autónomo). Seguimiento individual hecho/no hecho, sin nota de acierto.
+- [x] Añadido `03-practicas/entrega-graficas.md` con dos tareas y ZIP separados, listas de archivos, registro de completitud y declaración de ayuda. Soluciones privadas en `99-profesor/practicas/02_matplotlib_hazlo_tu_SOLUCIONES.py` y `03_plotly_hazlo_tu_SOLUCIONES.py`. Enlazados los cierres desde el README de UD2.
+- [x] Validación: dos notebooks conformes a nbformat y plantillas ejecutables; soluciones contrastadas con datos idénticos en ambos cuadernos; medias 2600/2850/2450 €, mediana 2450 €, máximo id 12. PNG/SVG generados y panel inspeccionado; HTML probado en navegador con recursos HTTPS externos bloqueados: hover id 12, ocultar Web (12→8 puntos), restaurar (12), zoom y restablecer rangos. Horario continuo 0–120, 17 enlaces locales y `mkdocs build --strict` correctos.
+- [x] Validación aislada con Python 3.12, pandas 2.3.3, Matplotlib 3.11.2 y Plotly 6.9.0; estáticas también ejecutadas con Matplotlib 3.9.2. El Python local tiene un Plotly antiguo incompatible con NumPy 2 (`np.bool8`): no se modifica esa instalación; verificar Plotly en el entorno elegido al preparar la clase interactiva.
+- [x] Ejecutado `graphify update .` tras añadir las soluciones: actualización AST, 4007 nodos/5285 aristas; sin regeneración semántica de documentos. El comando conserva copia de seguridad fechada del grafo.
+- [ ] Publicar los notebooks 08/09 y, cuando corresponda, el cierre estático con su documento de entrega en alumnado/Moodle. El cierre interactivo queda preparado para otra clase, sin activar hoy. No se dan por publicados estos nuevos materiales ni se regenera el paquete PDF aplazado.
+- **Siguiente paso recomendado:** impartir el guion de la décima clase, anotar el último encabezado realmente trabajado y terminar 08/09 antes de activar el cierre estático. Mantener la elección del entorno/feature Matplotlib como decisión aparte.
+- **Cierre autorizado por el profesor:** consolidar la preparación validada y el grafo actualizado en el repositorio docente. La publicación de los materiales nuevos en el repositorio del alumnado y en Moodle sigue pendiente; el cierre interactivo se reserva para otra clase.
+- La clase de entornos está impartida; eso no confirma que todos los equipos hayan completado los cuatro gestores ni que se haya publicado su nuevo paquete Moodle. Esas comprobaciones se conservan aparte.
 
 ## Equipo del profesorado: instalación de uv — 2026-10-27
 
@@ -47,7 +62,7 @@
 - [x] El profesor da por resuelta la preparación de la próxima clase. Taller de entornos vigente en `02-tratamiento-datos/03-practicas/00-entornos-hazlo-tu.md`; R/Titanic queda como autoaprendizaje voluntario.
 - [x] Revisados los cambios pendientes para consolidar esta decisión en la rama `teacher` y sincronizar el repositorio docente. Se mantienen separados los historiales docente y público.
 - Se conserva aplazada la reorganización de PDF y material Moodle dentro de cada unidad. La generación del PDF actualizado y la publicación pública/Moodle no se dan por realizadas sin comprobación o confirmación específica.
-- Siguiente paso: impartir el taller y registrar los bloques realmente completados y la continuación necesaria; retomar la propuesta de organización cuando lo indique el profesor.
+- Taller ya impartido según confirmación del 2026-10-28. Falta concretar, si procede, los bloques completados por cada equipo; la continuación docente pasa a Matplotlib. La reorganización sigue aplazada.
 
 ## Pendiente acordado: todo el material dentro de su unidad — 2026-10-26
 
@@ -125,8 +140,8 @@
 
 - [x] **Cierre y sincronización:** guion de pandas con R reducido a 10 min, checklist Moodle y sesión de entornos UD2 consolidados en `2f507ebb` y subidos a `teacher/main`. Material público publicado en `origin/main` (`fa74575e`): `docs/entornos-python.md` y `02-tratamiento-datos/03-practicas/00-entornos-hazlo-tu.md`. Los cuadernos «hazlo tú» de pandas y R ya estaban publicados (`79bba3ce`). `mkdocs build --strict` superado. Los guiones y la hoja de ruta permanecen en el repositorio docente.
 - [x] **Revisión previa a publicación:** corregida la consulta de versión de Rich con `importlib.metadata`, mantenida la exclusión de dependencias de desarrollo al arrancar el ejemplo Docker y aclarado que manifiestos y lockfiles pueden usarse tanto para experimentar como para desplegar.
-- [ ] **Lunes 2026-10-26 — octava clase (3 h):** pandas desde cero según `02-tratamiento-datos/99-profesor/01-GUION_OCTAVA_CLASE_PIA_PANDAS.md`, con **cierre de recordatorio de R y la comparativa** (bloque 10, 148–158). Antes: ejecutar el **checklist Moodle (§2b del guion)** — notebook principal, cuaderno «hazlo tú», tarea de entrega, comparativa y comprobaciones técnicas (`pandas`, `pyarrow`, R/Colab).
-- [ ] **Martes 2026-10-27 — taller de entornos (2 h) en UD2:** seguir el guion de la novena clase y `02-tratamiento-datos/03-practicas/00-entornos-hazlo-tu.md`: instalar/configurar/probar venv+pip, uv, conda y Pixi de forma secuencial; comparación al final. Antes: comprobar instaladores/red/permisos y comandos de los proyectos mínimos en el aula, y publicar el nuevo enunciado en Moodle. Registrar el bloque alcanzado para continuar si no cabe todo.
+- [x] **Clase de pandas / guion de la octava clase:** ya trabajada según confirmación del profesor (2026-10-28); están vistos además EDA, EDA visual y fundamentos de Matplotlib. Las comprobaciones Moodle no se dan por hechas salvo confirmación específica.
+- [x] **Taller de entornos / novena clase:** ya impartido según confirmación del profesor (2026-10-28). Conservar el registro individual para concretar qué herramientas completó cada equipo; no repetir la sesión entera como siguiente clase.
 - [x] Decidido: el bloque final de R del lunes queda en **10 min** (recordatorio + tabla de correspondencias + filtro/`groupby` en vivo + recordatorio de entrega de la comparativa). **R no es herramienta principal:** se ve para comparar y, más adelante, para gráficas. Los 11 min liberados pasan a ausentes (128–148) y mini-práctica (158–180).
 
 ## Resultado real de la sexta clase y preparación de la siguiente (2 h) — 2026-10-21
