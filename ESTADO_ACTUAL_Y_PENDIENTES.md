@@ -3,6 +3,15 @@
 **Fecha de snapshot:** 2026-10-28
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**
 
+## Revisión tras la sesión con charla — 2026-10-28
+
+- [x] El profesor indica que la charla redujo el trabajo de clase; no se da por completado el guion de la décima clase ni los notebooks 08/09. Falta concretar el último apartado realmente trabajado para ajustar la continuación.
+- [x] Revisados los commits desde `94f6bb97`: ampliaciones de Markdown en los notebooks 01, 02, 03, 09, 10, 11 y 12 de UD2 con propósito, parámetros y ejemplos. Comparadas las celdas: código ejecutable y salidas conservados en los siete notebooks; no se trata de nuevas ejecuciones ni de correcciones funcionales. El dataset local `drinks.csv` y sus referencias ya figuran en el bloque específico de esta hoja de ruta.
+- [x] Leído el nuevo `herramientas-ciencia-datos-ml-empresas-investigacion.md`: panorama de herramientas empresariales/académicas, itinerario de aprendizaje, reproducibilidad y fuentes. Permanece sin seguimiento en Git, en la raíz y sin integración en el itinerario; no se mueve ni publica en esta revisión. Sus fuentes fechadas son principalmente de 2024/2025: es un mapa cualitativo, no una medición actual de cuota de mercado.
+- [x] Comprobada la sincronización con `git fetch origin` y `git fetch teacher`: rama docente local `3ba4ccb6`, seis commits por delante de `teacher/main` (`94f6bb97`) y ninguno por detrás; `origin/main` sigue en `b3071990`. No se han realizado commits ni pushes en esta comprobación.
+- [x] Subidos los seis commits docentes a `teacher/main` (hasta `3ba4ccb6`). Publicadas selectivamente las ampliaciones de los siete notebooks y el dataset local con sus referencias en `origin/main`, commit `01c8d19d` (10 archivos). Para los notebooks se aplicaron solo los cambios explicativos recientes: código y salidas públicos previos conservados, sin incorporar el bloque Arrow pendiente de revisión. Validados los JSON, las celdas de código/salidas, la procedencia de los nuevos textos, la sintaxis del generador y el CSV (193 registros/seis columnas); `git diff --check` correcto.
+- El documento nuevo de herramientas profesionales permanece local, sin seguimiento: no formaba parte de esta publicación autorizada. Siguiente paso docente: concretar el punto desde el que continuar Matplotlib y preparar Moodle si procede.
+
 ## Continuidad confirmada y siguiente clase — 2026-10-28
 
 - [x] El profesor confirma que ya se impartió la clase de entornos, después de trabajar el guion de la octava clase. También están vistos EDA, EDA visual y fundamentos de Matplotlib. No se vuelven a programar esos bloques completos.
