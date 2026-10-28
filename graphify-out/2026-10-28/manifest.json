@@ -744,9 +744,9 @@
     "semantic_hash": "2d59f825691303ae293cc45d7c90ce16"
   },
   "02-tratamiento-datos/01-teoria/00-guia-unidad.md": {
-    "mtime": 1793045869.0330665,
-    "seen": 1793046065.5554276,
-    "ast_hash": "15172d4ae606033ba32784ce5d2da112",
+    "mtime": 1793047523.806107,
+    "seen": 1793144587.981602,
+    "ast_hash": "0eede0dd08912e4bb0bfefb57a309c84",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/01-teoria/01-pandas-introduccion.md": {
@@ -876,9 +876,9 @@
     "semantic_hash": "66f75e223c9f04af592b2226cc177d83"
   },
   "02-tratamiento-datos/01-teoria/README.md": {
-    "mtime": 1793042171.002918,
-    "seen": 1793046065.5554721,
-    "ast_hash": "95efd3cd5f75d1cd38fe94e2d22223a1",
+    "mtime": 1793138208.5755336,
+    "seen": 1793144587.9817016,
+    "ast_hash": "41e4fb72b1a105afa6c8d51a523588c7",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/03-practicas/r_exercises_titanic_with_tests/00D-Chuleta-R.md": {
@@ -906,10 +906,10 @@
     "semantic_hash": "f93be63aa9388dea3c734a0200f7f5d5"
   },
   "02-tratamiento-datos/03-practicas/r_exercises_titanic_with_tests/README.md": {
-    "mtime": 1783358296.3936589,
-    "seen": 1793046065.555482,
-    "ast_hash": "07293e2fb3a385819a01083ae8f959fe",
-    "semantic_hash": "07293e2fb3a385819a01083ae8f959fe"
+    "mtime": 1793056271.6167839,
+    "seen": 1793144587.9817317,
+    "ast_hash": "22093585ee2271259543ec6d8657ca22",
+    "semantic_hash": ""
   },
   "02-tratamiento-datos/04-evaluacion/README.md": {
     "mtime": 1785539008.4699202,
@@ -966,9 +966,9 @@
     "semantic_hash": "e774f770566b89b15a17ad4eebe692f3"
   },
   "02-tratamiento-datos/README.md": {
-    "mtime": 1793045869.0320666,
-    "seen": 1793046065.5555096,
-    "ast_hash": "c8029ed6facc77599243788c5611c678",
+    "mtime": 1793144381.079182,
+    "seen": 1793144587.981775,
+    "ast_hash": "c15d24bdba3be2d53e7354f4d3eff45c",
     "semantic_hash": ""
   },
   "03-machine-learning/01-teoria/00-indice-ml-scikit-cuml.md": {
@@ -3768,9 +3768,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL_Y_PENDIENTES.md": {
-    "mtime": 1793045901.2680652,
-    "seen": 1793046065.5561705,
-    "ast_hash": "8a7a8eba9775a110756f2800147c05f9",
+    "mtime": 1793144396.9761894,
+    "seen": 1793144587.9832935,
+    "ast_hash": "fa98ce4b67c25862a2137d94540f2812",
     "semantic_hash": ""
   },
   "ESTRATEGIA_REPOSITORIOS.md": {
@@ -3876,27 +3876,27 @@
     "semantic_hash": ""
   },
   "02-tratamiento-datos/03-practicas/00-entornos-hazlo-tu.md": {
-    "mtime": 1793045869.0340664,
-    "seen": 1793046065.5554738,
-    "ast_hash": "80cd36c2da080c056bcfa4d573822112",
+    "mtime": 1793138208.576094,
+    "seen": 1793144587.9817047,
+    "ast_hash": "9b6cacc50db7b1bf39e1954b3ea11e5e",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/01-teoria/00a-entornos-python.md": {
-    "mtime": 1793045791.2300692,
-    "seen": 1793046065.55543,
-    "ast_hash": "f9226cff2116ee4b8717f91f47060cf5",
+    "mtime": 1793047523.804107,
+    "seen": 1793144587.9816067,
+    "ast_hash": "9166a041232f4bfbaeeee4ba940c53b4",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/01-teoria/00b-manual-pixi-pia.md": {
-    "mtime": 1793045791.2320693,
-    "seen": 1793046065.5554316,
-    "ast_hash": "d649f852f1ecc32c306123d74cbb5dac",
+    "mtime": 1793047523.804107,
+    "seen": 1793144587.98161,
+    "ast_hash": "c307ab824e6be8c50fbb567bca4eb839",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/01-teoria/00c-manual-conda-pia.md": {
-    "mtime": 1793045869.0300665,
-    "seen": 1793046065.5554335,
-    "ast_hash": "4f560cdcff18122968b84bdfd764e816",
+    "mtime": 1793047523.805107,
+    "seen": 1793144587.9816134,
+    "ast_hash": "502fe099a0c228f6fe70be2a074de7be",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/01-teoria/10a-guia-proyecto-python-pixi.md": {
@@ -3906,15 +3906,33 @@
     "semantic_hash": ""
   },
   "02-tratamiento-datos/99-profesor/00-GUION_SESION_NOVENA_CLASE_ENTORNOS_PYTHON.md": {
-    "mtime": 1793045901.2660654,
-    "seen": 1793046065.555506,
-    "ast_hash": "cf75eeb8beddf378ff746f5fcf2836bb",
+    "mtime": 1793047443.2711072,
+    "seen": 1793144587.9817681,
+    "ast_hash": "c0cc7ed2357a01162f0b1ea719ff26ea",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/99-profesor/01-GUION_OCTAVA_CLASE_PIA_PANDAS.md": {
     "mtime": 1793042171.0182073,
     "seen": 1793046065.5555077,
     "ast_hash": "93490ce153f5661983fdaffcc48f858d",
+    "semantic_hash": ""
+  },
+  "02-tratamiento-datos/01-teoria/20-pandas-3-novedades.md": {
+    "mtime": 1793138208.575301,
+    "seen": 1793144587.9816973,
+    "ast_hash": "c10e3bc389d9424de33d0cac1d6eb769",
+    "semantic_hash": ""
+  },
+  "02-tratamiento-datos/03-practicas/entrega-entornos.md": {
+    "mtime": 1793138208.5768175,
+    "seen": 1793144587.9817083,
+    "ast_hash": "5c45681f4215f85b786f9d6686a76e82",
+    "semantic_hash": ""
+  },
+  "02-tratamiento-datos/03-practicas/entrega-graficas.md": {
+    "mtime": 1793144277.083133,
+    "seen": 1793144587.9817116,
+    "ast_hash": "7d8047110134822f638955802039bdab",
     "semantic_hash": ""
   }
 }
