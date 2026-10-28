@@ -26,6 +26,12 @@
 - [x] Decisión: **se mantiene vía pipx**, independiente de conda/Pixi. Si algún día se quisiera migrar a la instalación oficial: `pipx uninstall uv` y después `curl -LsSf https://astral.sh/uv/install.sh | sh`.
 - Siguiente paso: ninguno. Anotación únicamente para recordar cómo se instaló (el equipo del alumnado usará la vía oficial del taller `00-entornos-hazlo-tu.md`).
 
+## Dataset local de ejercicios seleccionados de pandas — 2026-10-28
+
+- [x] Añadido y versionado `02-tratamiento-datos/03-practicas/ejercicios_seleccionados/datasets/Alcohol_Consumption/drinks.csv`, que faltaba pese a usarse en `03_Grouping.ipynb`.
+- [x] Actualizados `03_Grouping.ipynb` y `generar_todos.py` para indicar la ruta local, sin depender de GitHub durante la práctica.
+- [x] Verificado el CSV: 193 registros de países más la cabecera, seis columnas y lectura con pandas.
+
 ## Documento de pandas 3 para el alumnado — 2026-10-27
 
 - [x] Creado `02-tratamiento-datos/01-teoria/20-pandas-3-novedades.md` (material público) explicando pandas 3.0/3.1: dtype `str` por defecto, Copy-on-Write y deprecado de `inplace=True`, con ejemplos adaptados al material del módulo, receta de migración en 4 pasos y enlaces a las guías oficiales de pandas (Migration Guides, string migration, PDEP-7/8/14).
