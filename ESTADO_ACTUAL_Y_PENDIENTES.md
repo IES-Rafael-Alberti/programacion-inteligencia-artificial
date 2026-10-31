@@ -3,6 +3,18 @@
 **Fecha de snapshot:** 2026-10-28
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**
 
+## Piloto de formato práctico — Matplotlib 2 h (2026-10-28)
+
+- [x] Diseñado el piloto con caso conductor **«informe de personal»** (240 empleados sintéticos + tabla mensual), **demo del profesor con datos distintos** (librería, 8–10 min, un solo gráfico de principio a fin), dos presentaciones cortas, práctica por situaciones y galería final.
+- [x] Creado `02-tratamiento-datos/99-profesor/03-GUION_PILOTO_MATPLOTLIB_2H.md`: orden de sesión 0–120, checkpoints, entregables, evaluación, contingencias y métricas del piloto. El guion anterior `02-GUION_DECIMA_CLASE_PIA_MATPLOTLIB.md` queda como referencia detallada de celdas y precauciones.
+- [x] Creado `02-tratamiento-datos/03-practicas/caso-informe-personal.md`: contexto, decisión, diccionario de datos, orden de las cinco situaciones (cuatro gráficos + panel), entregables, checklist y reglas de entrega.
+- [x] **Reutilización decidida:** teoría 06/07/08 y notebooks 07/08/09/10 se mantienen como referencia; 08/09 se usan solo como fuente de celdas; `02_matplotlib_hazlo_tu.ipynb` ya está adaptado al caso; el material avanzado queda fuera del piloto. No se tira nada.
+- [x] **Cuaderno adaptado:** `03-practicas/02_matplotlib_hazlo_tu.ipynb` pasa a 22 celdas con 240 empleados, 12 meses, cinco situaciones, checkpoints con `assert`, panel `panel_personal.png/.svg`, interpretación, reto y ticket. Las soluciones docentes se actualizaron y los cinco checkpoints se validaron contra ellas.
+- [x] **Presentaciones cortas creadas:** `99-profesor/presentaciones/01-elegir-grafico.md` y `02-construir-comunicar.md` (10 diapositivas cada una, incluida portada), más un README de uso. La teoría 06/07/08 permanece como referencia.
+- [x] `entrega-graficas.md` redirige la entrega estática a `caso-informe-personal.md`; la parte de Plotly se conserva para otra clase.
+- [ ] **Pendiente:** publicar ficha/cuaderno/tarea en Moodle y ensayar tiempos. Validación local: JSON del cuaderno, cinco checkpoints contra las soluciones, PNG/SVG y `mkdocs build --strict`; no se dan por publicados ni subidos.
+- **Métricas:** minutos reales de explicación, parejas que terminan la práctica base y parejas que llegan al panel o al reto.
+
 ## Revisión tras la sesión con charla — 2026-10-28
 
 - [x] El profesor indica que la charla redujo el trabajo de clase; no se da por completado el guion de la décima clase ni los notebooks 08/09. Falta concretar el último apartado realmente trabajado para ajustar la continuación.

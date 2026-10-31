@@ -1,6 +1,8 @@
 # Décima clase de PIA — Matplotlib partes 1 y 2 (120 min)
 
 > Documento interno del profesorado. No publicar en el repositorio del alumnado ni en Moodle.
+>
+> **Nota (2026-10-28):** para el piloto de 2 h con formato de caso, usar `03-GUION_PILOTO_MATPLOTLIB_2H.md`. Este documento queda como referencia detallada de celdas y precauciones.
 
 ## 1. Punto de partida confirmado
 
