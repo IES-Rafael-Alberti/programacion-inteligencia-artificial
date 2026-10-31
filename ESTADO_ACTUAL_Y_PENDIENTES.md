@@ -12,7 +12,8 @@
 - [x] **Cuaderno adaptado:** `03-practicas/02_matplotlib_hazlo_tu.ipynb` pasa a 22 celdas con 240 empleados, 12 meses, cinco situaciones, checkpoints con `assert`, panel `panel_personal.png/.svg`, interpretación, reto y ticket. Las soluciones docentes se actualizaron y los cinco checkpoints se validaron contra ellas.
 - [x] **Presentaciones cortas creadas:** `99-profesor/presentaciones/01-elegir-grafico.md` y `02-construir-comunicar.md` (10 diapositivas cada una, incluida portada), más un README de uso. La teoría 06/07/08 permanece como referencia.
 - [x] `entrega-graficas.md` redirige la entrega estática a `caso-informe-personal.md`; la parte de Plotly se conserva para otra clase.
-- [ ] **Pendiente:** publicar ficha/cuaderno/tarea en Moodle y ensayar tiempos. Validación local: JSON del cuaderno, cinco checkpoints contra las soluciones, PNG/SVG y `mkdocs build --strict`; no se dan por publicados ni subidos.
+- [x] **Publicación:** `teacher/main` en `525b43ca` (guion, presentaciones, soluciones y hoja de ruta) y `origin/main` en `2b76c84c` (solo ficha, cuaderno, `entrega-graficas.md` y README). Validación: JSON del cuaderno, cinco checkpoints contra las soluciones, PNG/SVG y `mkdocs build --strict`; publicación selectiva verificada sin material docente.
+- [ ] **Pendiente:** publicar/activar ficha, cuaderno y tarea en Moodle; ensayar tiempos.
 - **Métricas:** minutos reales de explicación, parejas que terminan la práctica base y parejas que llegan al panel o al reto.
 
 ## Revisión tras la sesión con charla — 2026-10-28
