@@ -3,6 +3,12 @@
 **Fecha de snapshot:** 2026-10-28
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**
 
+## PDF de las presentaciones del piloto — 2026-11-03
+
+- [x] Generados localmente `02-tratamiento-datos/99-profesor/presentaciones/01-elegir-grafico.pdf` y `02-construir-comunicar.pdf` desde sus fuentes Markdown mediante Marp CLI 4.5.1. Los PDF están ignorados por Git y quedan solo en este equipo; se conservaron los archivos preexistentes.
+- [x] Validados ambos PDF con `pdfinfo` (10 páginas cada uno), extracción de texto con `pdftotext` y comprobación de apertura/renderizado con `qpdf --check`/`pdftoppm`.
+- Siguiente paso: ninguno para esta generación; la activación o distribución en Moodle sigue siendo una decisión docente aparte.
+
 ## Piloto de formato práctico — Matplotlib 2 h (2026-10-28)
 
 - [x] Diseñado el piloto con caso conductor **«informe de personal»** (240 empleados sintéticos + tabla mensual), **demo del profesor con datos distintos** (librería, 8–10 min, un solo gráfico de principio a fin), dos presentaciones cortas, práctica por situaciones y galería final.
