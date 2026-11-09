@@ -36,7 +36,7 @@ theme: default
 
 - Prueba varios `bins`; no hay uno universal.
 - `density=True` cambia el eje Y a densidad.
-- No trunces el eje Y para exagerar diferencias.
+- No trunques el eje Y para exagerar diferencias.
 - Log solo con valores positivos y si la pregunta lo justifica.
 
 **Un eje truncado puede convertir una diferencia pequeña en una montaña.**
