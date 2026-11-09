@@ -3768,9 +3768,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL_Y_PENDIENTES.md": {
-    "mtime": 1794182290.1713378,
-    "seen": 1794182380.8922818,
-    "ast_hash": "8daaa6a390c37ae9709bc925664ca372",
+    "mtime": 1794186816.465444,
+    "seen": 1794186907.5844932,
+    "ast_hash": "41801c6579ef56d3d997c5422e73fbfa",
     "semantic_hash": ""
   },
   "ESTRATEGIA_REPOSITORIOS.md": {
@@ -3990,9 +3990,21 @@
     "semantic_hash": ""
   },
   "02-tratamiento-datos/03-practicas/entrega-titanic.md": {
-    "mtime": 1794180564.8446884,
-    "seen": 1794180899.9673502,
-    "ast_hash": "4f8220f8d4953157bbae531c56740153",
+    "mtime": 1794186609.4255705,
+    "seen": 1794186907.5837162,
+    "ast_hash": "3791c1753f7870daba3eca9e51610888",
+    "semantic_hash": ""
+  },
+  "02-tratamiento-datos/99-profesor/practicas/04_sesion_titanic_SOLUCIONES.py": {
+    "mtime": 1794181015.6565962,
+    "seen": 1794186907.583239,
+    "ast_hash": "6edd04cb657766066b09a022663ec3b3",
+    "semantic_hash": ""
+  },
+  "02-tratamiento-datos/99-profesor/04-GUION_SESION_SEABORN_PLOTLY_EDA_3H.md": {
+    "mtime": 1794183087.5861797,
+    "seen": 1794186907.5837517,
+    "ast_hash": "0d2bf52d2c8a08ec5c45a1344ca86c9b",
     "semantic_hash": ""
   }
 }

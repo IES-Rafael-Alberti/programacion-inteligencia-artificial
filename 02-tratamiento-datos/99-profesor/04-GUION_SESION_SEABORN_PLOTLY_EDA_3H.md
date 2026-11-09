@@ -255,7 +255,7 @@ El EDA anterior utiliza todo el CSV como ejercicio descriptivo. El split posteri
 - [x] Solución `99-profesor/practicas/04_sesion_titanic_SOLUCIONES.py` validada: 712/179 filas, 12 columnas y cero NaN.
 - [ ] Revisar la tarea existente de Matplotlib y recordar su entrega; no crear otra si ya está activa.
 - [ ] Recursos Moodle para trabajar: `04_sesion_titanic.ipynb`, `entrega-titanic.md` (archivo o página) y **`05-recursos/datasets/titanic.csv`**. Quien descargue solo el cuaderno debe poner el CSV a su lado. Si se distribuye el repositorio completo, se conserva su estructura.
-- Los CSV Titanic y Penguins están en este equipo pero actualmente no están versionados en Git: **clonar el repositorio no basta para obtenerlos**. Distribuirlos con los recursos de Moodle o incluirlos explícitamente cuando se publique al alumnado. El CSV no se incluye en el ZIP de respuestas del estudiante.
+- `titanic.csv` ya está publicado en el repositorio del alumnado (`origin/main`, `ef0f9163`); quien actualice el repositorio obtiene el archivo. Quien descargue solo el notebook por Moodle necesita descargar también el CSV. `penguins.csv` está versionado solo en el repositorio docente para las demos. El CSV no se incluye en el ZIP de respuestas del estudiante.
 - [ ] Consulta: `09-seaborn.md` y, si interesa, MegaChuleta; `11a-penguins-seaborn.ipynb` y `penguins.csv` para la demostración del profesor. No subir soluciones privadas.
 - [ ] Preparar/verificar tarea «Sesión Titanic» con un ZIP, sin nota numérica, completitud/registro hecho-no hecho y posibilidad de continuar. Debe admitir el HTML de varios MB dentro del ZIP. No publicar desde esta revisión ni tocar notas.
 - [ ] Preparar la pregunta conductora y el cronómetro.

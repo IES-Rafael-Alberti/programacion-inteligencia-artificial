@@ -1,11 +1,11 @@
 # Graph Report - PIA  (2026-11-09)
 
 ## Corpus Check
-- 639 files · ~951,994 words
+- 639 files · ~952,168 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 4107 nodes · 5400 edges · 456 communities (371 shown, 85 thin omitted)
+- 4107 nodes · 5400 edges · 455 communities (368 shown, 87 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 243 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
@@ -15,7 +15,7 @@
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- build_dataset.py
+- omdb.py
 - demo_embeddings.py
 - Planificación Curso Siguiente (progresión MLOps)
 - UD2 — Tratamiento de Datos
@@ -53,7 +53,7 @@
 - 02 Tratamiento de Datos - Teoría (Índice)
 - MLflow Platform
 - Guía del Proyecto Final — PIA
-- Almacenamiento para IA (teoría)
+- Unidad 5: Herramientas Cloud para IA (sesión)
 - Taller «hazlo tú» — Instalar, configurar y probar entornos de Python
 - F0 — El Gap de Producción
 - Entornos de Python: qué herramienta elegir
@@ -129,7 +129,7 @@
 - F3 — Experimentación y Registro con MLflow
 - MetricsCollector
 - Explicabilidad
-- fastapi/main.py
+- Lab1DatasetContractTests
 - LiquidBlock (Gated Short Convolution)
 - export_models.py
 - Análisis y visualización
@@ -181,7 +181,7 @@
 - Continuación — 2026-07-31 (duplicados en la adquisición real del capstone)
 - Deep Learning con Keras 3
 - Procesamiento de secuencias con RNN y CNN
-- Unidad 5: Herramientas Cloud para IA (sesión)
+- 05-cloud-mlops README
 - Continuación — 2026-07-31 (validación Streamlit/Pixi)
 - Temario de NumPy combinado
 - F5 — Serving y APIs para Modelos de IA
@@ -255,7 +255,7 @@
 - Decisión previa: instalar R y usar notebooks R en VS Code, sin RStudio
 - Continuación — 2026-07-31 (bloqueos de revisión UD3/Pixi)
 - Entregas y correcciones — material interno del profesorado
-- capstone_record
+- build_dataset.py
 - Continuación — 2026-07-31 (coherencia transaccional del snapshot)
 - Continuación — 2026-07-06 (commits temáticos)
 - MultivariateTimeSeriesDataset
@@ -306,9 +306,9 @@
 - Altair (Polars .plot)
 - hvPlot (Polars)
 - Plotly
-- metricas.py
+- generar_datos_demo.py
 - Rúbrica itinerario opcional R
-- TmdbClient
+- get_popular_movies
 - Feature Store
 - EDA todos los pasos
 - Plantilla de entrega del proyecto de películas
@@ -318,7 +318,6 @@
 - Continuación — 2026-08-01 (saneamiento previo al traslado)
 - 20 — Pandas 3: novedades y nueva forma de trabajar
 - esqueletoAWS.py
-- OmdbClient
 - Fashion MNIST Flask instructions
 - Fashion MNIST Flask requirements
 - Métricas en PyTorch y Keras
@@ -545,11 +544,11 @@
 - **Stack Convergente de Herramientas** — 07_convergencia_herramientas_01_teoria_01_gap_produccion_dvc, 07_convergencia_herramientas_01_teoria_01_gap_produccion_mlflow, 07_convergencia_herramientas_01_teoria_01_gap_produccion_prefect, 07_convergencia_herramientas_01_teoria_01_gap_produccion_fastapi, 07_convergencia_herramientas_01_teoria_01_gap_produccion_crewai, 07_convergencia_herramientas_01_teoria_01_gap_produccion_evidently, 07_convergencia_herramientas_01_teoria_01_gap_produccion_llamaindex, 07_convergencia_herramientas_01_teoria_01_gap_produccion_guardrails_ai, 07_convergencia_herramientas_01_teoria_01_gap_produccion_shap [INFERRED 0.95]
 - **IA Vision Challenge Chihuahua vs Muffin teaching pack** — 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_muffin_vs_chihuahua_entrega_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_enunciado_chihuahua_vs_muffin_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_niveles_dificultad_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_propuesta_duracion_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_rubrica_chihuahua_vs_muffin_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_trucos_docencia_challenge_doc [INFERRED 0.95]
 
-## Communities (456 total, 85 thin omitted)
+## Communities (455 total, 87 thin omitted)
 
-### Community 0 - "build_dataset.py"
-Cohesion: 0.16
-Nodes (16): build_lab1_dataset(), main(), DataFrame, Build the exploratory Lab1 dataset independently from the capstone., Acquire and merge the small title-based dataset studied in Lab1., get_api_keys(), Local configuration for movie-data API clients. Secrets are deliberately read…, Return the locally configured TMDB and OMDb credentials. ``.env`` is local and… (+8 more)
+### Community 0 - "omdb.py"
+Cohesion: 0.17
+Nodes (12): get_api_keys(), Local configuration for movie-data API clients. Secrets are deliberately read…, Return the locally configured TMDB and OMDb credentials. ``.env`` is local and…, get_omdb_data(), OmdbClient, Any, Session, OMDb client. Matching is intentionally restricted to IMDb identifiers. (+4 more)
 
 ### Community 1 - "demo_embeddings.py"
 Cohesion: 0.05
@@ -699,9 +698,9 @@ Nodes (16): MLflow: documentación práctica, Experimentos, MLflow Platform, Mod
 Cohesion: 0.17
 Nodes (20): Banco de Ejemplos de Proyecto Final — PIA, Familias de proyecto (8 familias recomendadas), Regla común: 2 fuentes + integración + IA/ML + salida útil, Checkpoints CP0–CP7 del proyecto final, Checkpoints del Proyecto Final — PIA, Evaluación del Proyecto Final — PIA, Mapa de Mini-Proyectos — PIA, Modelo de dos carriles (mini-proyectos + proyecto final progresivo) (+12 more)
 
-### Community 38 - "Almacenamiento para IA (teoría)"
-Cohesion: 0.32
-Nodes (8): Almacenamiento para IA (teoría), Delta Lake, Apache Iceberg, lakeFS, Lakehouse, MinIO, Object Storage, Parquet
+### Community 38 - "Unidad 5: Herramientas Cloud para IA (sesión)"
+Cohesion: 0.18
+Nodes (15): MLflow, Almacenamiento para IA (teoría), Delta Lake, Apache Iceberg, lakeFS, Lakehouse, MinIO, Object Storage (+7 more)
 
 ### Community 39 - "Taller «hazlo tú» — Instalar, configurar y probar entornos de Python"
 Cohesion: 0.08
@@ -740,8 +739,8 @@ Cohesion: 0.10
 Nodes (21): vLLM, Serving de modelos abiertos (teoría), BentoML, Ollama, Ray Serve, Serving e inferencia, Text Generation Inference, Triton Inference Server (+13 more)
 
 ### Community 48 - "Recuperación avanzada para RAG (teoría)"
-Cohesion: 0.19
-Nodes (17): Haystack, Bases vectoriales y recuperación (teoría), Chroma, FAISS, Búsqueda híbrida, Pinecone, Qdrant, Recuperación avanzada para RAG (teoría) (+9 more)
+Cohesion: 0.20
+Nodes (16): Haystack, Bases vectoriales y recuperación (teoría), Chroma, FAISS, Búsqueda híbrida, Pinecone, Qdrant, Recuperación avanzada para RAG (teoría) (+8 more)
 
 ### Community 49 - "Tarea: Ampliación de Vocabulario y Comparación con Transformers Pre-entrenados"
 Cohesion: 0.20
@@ -908,8 +907,8 @@ Cohesion: 0.20
 Nodes (10): Chroma, FAISS y Qdrant, Chat engine, Chunking, LlamaIndex: documentación práctica, Embeddings, Evaluación de RAG, LlamaIndex, Loaders (+2 more)
 
 ### Community 90 - "build_capstone_dataset.py"
-Cohesion: 0.09
-Nodes (23): make_cell(), make_notebook(), Genera un notebook con estructura standard, Helper para crear celdas, Del grafo de películas a una tabla para ML (apéndice de grafos de UD3).…, Build the local, validated movies.csv snapshot used by the UD3 capstone., Transform API responses into the capstone's deliberately small schema., load_split_gray() (+15 more)
+Cohesion: 0.06
+Nodes (34): make_cell(), make_notebook(), Genera un notebook con estructura standard, Helper para crear celdas, Del grafo de películas a una tabla para ML (apéndice de grafos de UD3).…, Build the local, validated movies.csv snapshot used by the UD3 capstone., Transform API responses into the capstone's deliberately small schema., compare_models_results() (+26 more)
 
 ### Community 91 - "features.py"
 Cohesion: 0.27
@@ -1002,10 +1001,6 @@ Nodes (8): main(), MetricsCollector, Recopila métricas durante entrenamiento e 
 ### Community 113 - "Explicabilidad"
 Cohesion: 0.29
 Nodes (8): Explicabilidad, Fairlearn, Guardrails de Seguridad, IA Responsable, LIME, NeMo Guardrails (NVIDIA), Sesgo en IA (Bias), SHAP
-
-### Community 114 - "fastapi/main.py"
-Cohesion: 0.29
-Nodes (7): index(), InputData, predict(), BaseModel, get, post, pydantic
 
 ### Community 115 - "LiquidBlock (Gated Short Convolution)"
 Cohesion: 0.29
@@ -1148,8 +1143,8 @@ Cohesion: 0.14
 Nodes (13): 0. Resumen de pasos, 1. Instalar R desde CRAN, 2. Instalar las extensiones de VS Code, 3. Asegurar un entorno con Jupyter, 4. Instalar IRkernel y registrar el kernel, 5. Crear o abrir un notebook con kernel R, 6. Comprobación rápida, 7. Problemas frecuentes (+5 more)
 
 ### Community 150 - "Frameworks de ML en la nube (teoría)"
-Cohesion: 0.17
-Nodes (13): PyTorch, MLflow, Frameworks de ML en la nube (teoría), Hugging Face Transformers, LightGBM, PyTorch, scikit-learn, TensorFlow / Keras (+5 more)
+Cohesion: 0.25
+Nodes (8): PyTorch, Frameworks de ML en la nube (teoría), Hugging Face Transformers, LightGBM, PyTorch, TensorFlow / Keras, XGBoost, Hugging Face Inference API
 
 ### Community 151 - "Función de pérdida"
 Cohesion: 0.67
@@ -1211,9 +1206,9 @@ Nodes (5): Deep Learning con Keras 3, Keras 3, Multi-backend, Transformer encode
 Cohesion: 0.40
 Nodes (5): Material avanzado archivado, Procesamiento de secuencias con RNN y CNN, GRU, Keras, LSTM
 
-### Community 166 - "Unidad 5: Herramientas Cloud para IA (sesión)"
-Cohesion: 0.27
-Nodes (10): Unidad 5: Herramientas Cloud para IA (sesión), Cloud AI tools comparison rubric, Cloud AI tools comparison task, Cloud and MLOps delivery checklist, 05-cloud-mlops README, Feature Store, MLOps, RAG en cloud (+2 more)
+### Community 166 - "05-cloud-mlops README"
+Cohesion: 0.28
+Nodes (9): Cloud AI tools comparison rubric, Cloud AI tools comparison task, Cloud and MLOps delivery checklist, 05-cloud-mlops README, Feature Store, MLOps, RAG en cloud, Tarea comparativa de herramientas cloud (+1 more)
 
 ### Community 167 - "Continuación — 2026-07-31 (validación Streamlit/Pixi)"
 Cohesion: 0.67
@@ -1288,8 +1283,8 @@ Cohesion: 0.50
 Nodes (4): Boston Housing: regresión tabular, Used Cars: regresión tabular, Baseline de regresión, Fuga de datos
 
 ### Community 185 - "iris_ml_workflow.py"
-Cohesion: 0.11
-Nodes (17): load_model(), extract_data(), preprocess_data(), test_airflow(), train_model(), validate_model(), airflow, airflow_decorators (+9 more)
+Cohesion: 0.08
+Nodes (23): index(), InputData, predict(), load_model(), extract_data(), preprocess_data(), test_airflow(), train_model() (+15 more)
 
 ### Community 186 - "F4 — Orquestación con Prefect"
 Cohesion: 0.29
@@ -1439,9 +1434,9 @@ Nodes (4): Continuación — 2026-07-31 (bloqueos de revisión UD3/Pixi), Hecho,
 Cohesion: 0.50
 Nodes (3): Convenio, Entregas y correcciones — material interno del profesorado, Estructura propuesta
 
-### Community 241 - "capstone_record"
-Cohesion: 0.20
-Nodes (7): capstone_record(), merge_tmdb_omdb(), Any, Merge TMDB summaries with OMDb title results for the Lab1 exercise. Title…, Create one record without retaining identifiers or post-release ratings. The…, Lab1DatasetContractTests, patch
+### Community 241 - "build_dataset.py"
+Cohesion: 0.18
+Nodes (10): build_lab1_dataset(), main(), DataFrame, Build the exploratory Lab1 dataset independently from the capstone., Acquire and merge the small title-based dataset studied in Lab1., capstone_record(), merge_tmdb_omdb(), Any (+2 more)
 
 ### Community 242 - "Continuación — 2026-07-31 (coherencia transaccional del snapshot)"
 Cohesion: 0.50
@@ -1467,13 +1462,9 @@ Nodes (4): Entrega — Taller de entornos de Python, Plantilla del registro, Qu�
 Cohesion: 0.06
 Nodes (28): 1. Contexto, 2. Decisión que hay que tomar, 3. Datos, 4. Qué tienes que hacer, en este orden, 5. Entregables, 6. Checklist antes de entregar, 7. Entrega y valoración, 8. Reglas de trabajo (+20 more)
 
-### Community 292 - "metricas.py"
-Cohesion: 0.18
-Nodes (10): compare_models_results(), measure_inferencia_time(), plot_comparison_bars(), plot_loss_curves(), Script de Métricas para Comparativa de Modelos…, Mide tiempo de inferencia, Compara resultados de múltiples modelos Args: resultados_list: lista de…, Genera gráfico de curvas de pérdida (+2 more)
-
-### Community 294 - "TmdbClient"
-Cohesion: 0.48
-Nodes (3): Any, Session, TmdbClient
+### Community 294 - "get_popular_movies"
+Cohesion: 0.36
+Nodes (5): get_popular_movies(), Any, Session, Return one TMDB popular-movies page for the Lab1 exercise. This intentionally…, TmdbClient
 
 ### Community 302 - "Cierre — 2026-08-12 (variante Python del apéndice de grafos)"
 Cohesion: 0.67
@@ -1490,10 +1481,6 @@ Nodes (8): 1. Contexto: por qué existe pandas 3, 20 — Pandas 3: novedades y n
 ### Community 305 - "esqueletoAWS.py"
 Cohesion: 0.33
 Nodes (5): boto3, pyarrow, s3fs, sagemaker, sagemaker_session
-
-### Community 306 - "OmdbClient"
-Cohesion: 0.40
-Nodes (3): OmdbClient, Any, Session
 
 ### Community 309 - "Métricas en PyTorch y Keras"
 Cohesion: 0.67
@@ -1588,8 +1575,8 @@ Cohesion: 0.20
 Nodes (10): 1. Guardar y cargar un array binario: `.npy`, 2. Varios arrays: `.npz` (y `np.savez_compressed`), 3. Leer y escribir texto: `savetxt` / `loadtxt`, 4. Datos heterogéneos y faltantes: `genfromtxt`, 5. Archivos binarios sin formato y memmap, 6. Reproducibilidad y ruta de trabajo, 7. Errores frecuentes, 8. Ejercicios (+2 more)
 
 ### Community 361 - "pathlib"
-Cohesion: 0.09
-Nodes (19): Referencia DOCENTE del piloto «informe de personal». Ejecutar en una carpeta de…, Referencia DOCENTE del cierre interactivo, para otra clase. Ejecutar en una…, Script para generar imágenes ilustrativas del Capítulo 1, Script para generar imágenes ilustrativas del Capítulo 2, Script para generar imágenes ilustrativas del Capítulo 3 Representación…, Script para generar imágenes ilustrativas del Capítulo 4 Operaciones con…, Script para generar imágenes ilustrativas del Capítulo 5 La función de pérdida, Script para generar imágenes ilustrativas del Capítulo 6 Derivadas y gradientes (+11 more)
+Cohesion: 0.11
+Nodes (17): Referencia DOCENTE del piloto «informe de personal». Ejecutar en una carpeta de…, Referencia DOCENTE del cierre interactivo, para otra clase. Ejecutar en una…, Script para generar imágenes ilustrativas del Capítulo 1, Script para generar imágenes ilustrativas del Capítulo 2, Script para generar imágenes ilustrativas del Capítulo 3 Representación…, Script para generar imágenes ilustrativas del Capítulo 4 Operaciones con…, Script para generar imágenes ilustrativas del Capítulo 5 La función de pérdida, Script para generar imágenes ilustrativas del Capítulo 6 Derivadas y gradientes (+9 more)
 
 ### Community 362 - "6. Gestión del Aula"
 Cohesion: 0.20
@@ -1966,12 +1953,12 @@ Nodes (3): Pendiente opcional, Resultado, Revisión — 2026-08-10 (bases de dat
 ## Knowledge Gaps
 - **1771 isolated node(s):** `install_jax.sh script`, `install_keras3.sh script`, `install_mlx.sh script`, `install_onnx.sh script`, `install_pytorch.sh script` (+1766 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **85 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **87 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Normas de entregas y uso de IA` connect `Normas de entregas y uso de IA` to `UD4 Teoría de Deep Learning base`, `Planificación Curso Siguiente (progresión MLOps)`, `Guía del Proyecto Final — PIA`, `Unidad 5: Herramientas Cloud para IA (sesión)`, `Construir dataset de películas (Lab1)`, `Portal público PIA (índice)`, `Prácticas UD9: GPU Avanzado`, `UD8 — Visión por Computadora y XAI README`?**
+- **Why does `Normas de entregas y uso de IA` connect `Normas de entregas y uso de IA` to `UD4 Teoría de Deep Learning base`, `Planificación Curso Siguiente (progresión MLOps)`, `Guía del Proyecto Final — PIA`, `05-cloud-mlops README`, `Construir dataset de películas (Lab1)`, `Portal público PIA (índice)`, `Prácticas UD9: GPU Avanzado`, `UD8 — Visión por Computadora y XAI README`?**
   _High betweenness centrality (0.139) - this node is a cross-community bridge._
 - **Why does `Evaluación UD6 LLM y Agentes` connect `Planificación Curso Siguiente (progresión MLOps)` to `Normas de entregas y uso de IA`?**
   _High betweenness centrality (0.114) - this node is a cross-community bridge._
