@@ -6,6 +6,8 @@
 
 ## 1. Encaje
 
+**Ajuste docente 09/11:** hoy se priorizan pandas, Seaborn, Plotly y EDA. Si se abre ML al final, se cambia explícitamente a **UD3**: `03-machine-learning/01-teoria/05a-marco-crisp-dm.md`, enlazando con su guía `05-preparacion-datos-ml.md`. El código sklearn del apartado 4 de Titanic queda como material a reutilizar dentro de UD3, no como tarea adicional de UD2. Preparación para mañana en `03-machine-learning/99-profesor/00-CHECKLIST_ENTRADA_UD3.md`.
+
 Después del piloto de Matplotlib, toca cerrar su tarea y empezar la visualización estadística y el EDA. En 2 horas **no caben** Seaborn, Plotly, EDA, preparación para ML y alternativas con profundidad. Esta sesión prioriza:
 
 1. cerrar Matplotlib;
@@ -14,7 +16,7 @@ Después del piloto de Matplotlib, toca cerrar su tarea y empezar la visualizaci
 4. un EDA guiado con **Titanic**;
 5. un **puente** a preparación para ML.
 
-**Pandas avanzado** se usa como consulta y clínica de dudas; no se presupone una lectura previa que no se haya encargado. **Polars, DuckDB, cuDF y Altair** van a otra clase. Lo imprescindible hoy es practicar Seaborn, explorar un HTML y justificar las conclusiones del EDA. El pipeline de ML es ampliación guiada solo si esa base está resuelta.
+**Pandas avanzado** se usa como consulta y clínica de dudas; no se presupone una lectura previa que no se haya encargado. **Polars, DuckDB, cuDF y Altair** van a otra clase. Lo imprescindible hoy es practicar Seaborn, explorar un HTML y justificar las conclusiones del EDA. El pipeline de ML se retoma dentro de UD3, después de esa base.
 
 ## 2. Objetivos
 
@@ -85,12 +87,12 @@ Dos explicaciones principales de 18 y 12 minutos. EDA se trabaja durante las pr�
 | 90–105 | Demo Plotly | Una dispersión con Penguins y exportación; no resolver el ejercicio Titanic. |
 | 105–130 | Práctica Plotly | Titanic, HTML y registro real de hover/leyenda/zoom. |
 | 130–140 | Descanso | — |
-| 140–147 | Puente ML, si hay base | Qué se separa y qué se aprende solo con train. |
-| 147–170 | Taller guiado o continuación | Apartado 4 con plantilla; si faltan gráficos/EDA/HTML, terminar esos apartados. |
+| 140–147 | Apertura UD3, si hay base | Abrir 05a/CRISP-DM y enlazar el problema con lo ya visto en los datos. |
+| 147–170 | Continuación o transición | Priorizar pendientes de gráficos/EDA/HTML; si se termina, introducir X/y y el orden anti-fuga desde la guía 05 de UD3. El recorrido sklearn se prepara para mañana. |
 | 170–175 | Clínica pandas | Una duda de `groupby`/`pivot_table`; `merge` como reto. |
 | 175–180 | Ticket y entrega | Guardar, entregar y registrar el último apartado realmente trabajado. |
 
-**Prioridad:** apartados 0–3 del cuaderno. El 4 es ampliación guiada; no se exige completarlo hoy para registrar seguimiento. Su referencia es 712 filas de train, 179 de test, 12 columnas y ausencia de NaN en ambas matrices. No entrenar modelos ni explicar hoy cada API de scikit-learn desde cero.
+**Prioridad:** apartados 0–3 del cuaderno. El apartado 4 queda como referencia reutilizable para el inicio de UD3, no se activa como tarea de UD2. Sus resultados de referencia ya validados son 712 filas de train, 179 de test, 12 columnas y ausencia de NaN en ambas matrices. No entrenar modelos ni explicar hoy cada API de scikit-learn desde cero.
 
 **Puntos de control:** hacia el minuto 60, gráficos y frases; minuto 90, tabla y conclusiones; minuto 128, HTML abierto e interacción registrada. Si el grupo no llega, se continúa desde su punto real: no se sustituye práctica pendiente por una demo para poder tachar contenidos.
 
@@ -216,7 +218,7 @@ No se entrena un modelo hoy. Se plantea qué haría falta:
 - [ ] ¿Dónde se separa train/test?
 - [ ] ¿Qué información no debería llegar al entrenamiento?
 
-En el apartado 4 del cuaderno se da una plantilla. Explicar solo el orden: separar → aprender transformaciones con train → aplicar las mismas a ambos conjuntos. No es necesario dominar hoy seis APIs nuevas. Se excluyen tanto `Survived` como su copia `Survived_label` de X. `Pclass` es categórica aunque se guarde como entero.
+El apartado 4 del cuaderno conserva una plantilla que se encajará en UD3. Hoy basta enlazar conceptualmente desde la guía 05 de esa unidad: separar → aprender transformaciones con train → aplicar las mismas a ambos conjuntos. Se excluyen tanto `Survived` como su copia `Survived_label` de X. `Pclass` es categórica aunque se guarde como entero.
 
 El EDA anterior utiliza todo el CSV como ejercicio descriptivo. El split posterior sirve para practicar la mecánica; **no** se presentaría como evaluación independiente de decisiones que ya se tomaron mirando todo el conjunto. Al modelar en UD3, reservar el conjunto de evaluación antes de explorar/seleccionar variables y aprender cualquier imputación/escalado solo con train.
 
@@ -226,7 +228,7 @@ El EDA anterior utiliza todo el CSV como ejercicio descriptivo. El split posteri
 2. `04_sesion_titanic.ipynb` con los tres gráficos de Seaborn y sus frases.
 3. `titanic_interactivo.html` abierto y comprobado.
 4. Tres conclusiones del EDA y una limitación.
-5. Sección 4 solo si se trabaja: matrices de train/test y explicación de dónde se ajusta el preprocesador. Si no se llega, registrar «pendiente», sin exigir pipeline ni entrenamiento en esta entrega de seguimiento.
+5. Sección 4: registrar «se retoma en UD3», sin exigir pipeline ni entrenamiento en esta entrega de seguimiento de UD2.
 6. Ticket y registro.
 
 **ZIP:** `apellido_nombre_titanic.zip` con el cuaderno y el HTML. Estructura y checklist en [entrega-titanic.md](../03-practicas/entrega-titanic.md).

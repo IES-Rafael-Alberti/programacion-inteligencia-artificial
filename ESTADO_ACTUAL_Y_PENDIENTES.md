@@ -1,11 +1,22 @@
 # Estado actual y pendientes — PIA 2026-2027
 
-**Fecha de snapshot:** 2026-11-09
+**Fecha de snapshot:** 2026-11-10
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**
 
 > **Protección de datos:** esta hoja está versionada y no debe contener nombres, correos, identificadores Moodle ni notas individuales de alumnado. Esos datos permanecen exclusivamente en carpetas `99-profesor/` ignoradas por Git. No se publican en GitHub ni en servicios no controlados.
 >
 > **Decisión 09/11/2026:** se conserva por ahora el historial docente existente con el commit `0eea2ba8`; no se reescribe ni se hace *force-push*. Si se considera necesario, se abordará de forma coordinada. El repo público `origin/main` no contiene identificadores.
+
+## Entrada a UD3: revisión rápida y frontera con UD2 — 2026-11-09
+
+- [x] Acordado el reparto inmediato: hoy mayormente pandas, Seaborn, Plotly y EDA; solo apertura breve de UD3 con `05a` si da tiempo. Mañana se inicia la práctica de ML en su unidad. Creada `03-machine-learning/99-profesor/00-CHECKLIST_ENTRADA_UD3.md`, con orden, cambios imprescindibles y bloque posterior; guion 04 de UD2 remite expresamente a esa transición.
+- [x] Detectada otra corrección prioritaria para preparar el enlace: la teoría `02-tratamiento-datos/01-teoria/05-preparacion-datos-ml.md` deja la partición al final después de escalar/codificar. Usar hoy el orden anti-fuga de la guía 05 de UD3; queda pendiente corregir el documento antiguo, sin confundirlo con material ya saneado.
+- [x] **Decisión docente:** si se empieza scikit-learn, se hace dentro de `03-machine-learning`, no como prolongación de UD2. UD2 cierra visualización y EDA; el pipeline/preprocesado con scikit-learn se retoma como entrada de UD3. La parte opcional de sklearn del cuaderno Titanic de UD2 queda como material reutilizable pendiente de encaje, no como otra tarea que activar allí.
+- [x] Revisados README, índice/introducción, preparación de datos, CRISP-DM, notebook `02-bloque2-scikitlearn-modelos-basicos.ipynb` y entrada de las prácticas de Titanic. Hay material suficiente para reutilizar, pero la introducción teórica empieza por la comparación con GPU y no es la mejor apertura para quienes empiezan ML; priorizar problema → X/y → split → preprocesado → fit/predict → evaluación, en CPU.
+- [x] Detectados puntos concretos antes de ejecutar todo el notebook 02: Titanic usa descarga de Seaborn; Ames descarga de OpenML; `GridSearchCV(RandomForestClassifier())` aparece tras sobrescribir `X_train`/`y_train` con regresión y recibiría precios continuos como clases. El entorno `ud3` declara sklearn/Matplotlib/XGBoost, pero no Seaborn, que el notebook importa. La guía 05 parte de `datos/titanic_limpio.parquet`, un artefacto que no se debe presumir generado.
+- [x] Hay CSV Titanic locales con el esquema esperado en `03-machine-learning/05-recursos/datos/`, pero no están versionados actualmente. El material de prácticas incorpora Polars y más pasos: no presentarlo como primer ejercicio sin seleccionar el tramo inicial.
+- [ ] Preparar la entrada corta CPU de UD3 reutilizando Titanic y los recursos existentes: fijar datos/rutas, alinear dependencias, corregir o separar GridSearch y encajar allí el preprocesado iniciado en UD2. No se ha ejecutado ni validado todavía el notebook 02 completo ni se ha modificado el manifiesto en esta revisión rápida.
+- **Siguiente paso:** abrir CRISP-DM y la guía 05 para contextualizar, preparar el primer recorrido supervisado en UD3 y mantener CuML/GPU, AutoML y búsquedas de hiperparámetros para después.
 
 ## Revisión final de la sesión Titanic — 2026-11-09
 
@@ -83,6 +94,64 @@
 - [x] **Documentación pública actualizada:** `docs/guia-inicio.md` incluye el entorno `ud2`; el README de UD2 y `10a-guia-proyecto-python-pixi.md` indican `pixi run --environment ud2` y sus dependencias.
 - [ ] **Pendiente:** publicar tarea de Matplotlib, cuaderno/ficha/tarea de Titanic y materiales en Moodle; registrar el avance real tras la clase.
 - **Continuidad:** retomar primero lo que quede de gráficos/EDA/ML; después clínica pandas y alternativas ligeras. cuDF/Altair como demo opcional o autoestudio. UD3 retoma modelado y evaluación independiente.
+
+## Revisión de pandas avanzado y Polars — 2026-11-09
+
+- [x] Revisado y corregido `02-tratamiento-datos/02-ejemplos/06_pandas_avanzado_con_graficos.ipynb`: se sustituyó la comparativa Polars por una integración autocontenida de pandas avanzado con gráficos, sin reenumerar archivos.
+- [x] Identificados como materiales de pandas avanzado sin Polars `04_pandas_avanzado_demo.ipynb` y `05_pandas_avanzado_extendido.ipynb`; ambos importan pandas/NumPy y no contienen referencias a Polars.
+- [x] Antes de la transformación se detectó además `27_pandas_vs_polars.ipynb`, ya enlazado desde `18-guia-polars-duckdb.md`: era prácticamente un duplicado del 06 Polars (50 celdas y 30 menciones); 27 corregía con comillas triples el literal multilínea mal delimitado en la versión antigua de 06.
+- [x] Verificado que `16-guia-pandas-visualizacion.md` puede seguir enlazando el 06: ahora el notebook sí corresponde a pandas avanzado con visualización integrada; 27 permanece como comparativa Polars–Pandas.
+- [x] Ejecutadas las nueve celdas de código con el Python directo del entorno `ud2`: dataset reproducible de 180 filas, gráficos sin red, `Axes` comprobado y guardado temporal eliminado. `nbformat` válido y sin menciones/importaciones de Polars o Seaborn.
+- **Siguiente paso:** mantener 04, 05 y 06 como secuencia de pandas avanzado; usar 27 para la comparativa Polars–Pandas.
+
+## Revisión de cuadernos Polars — 2026-11-09
+
+- [x] Comprobado que la comparación Pandas–Polars corresponde a `27_pandas_vs_polars.ipynb`; no hace falta mezclarla en la introducción ni en la práctica de Polars.
+- [x] Estado inicial auditado: 24 solo construía datos con pandas sin ejecutar operaciones Polars; 25 solo importaba librerías sin ejemplos operativos; 26 mezclaba pandas/NumPy/sklearn con Polars; 28 era un ejemplo pandas incompleto.
+- [x] Confirmado que Polars puede crear y leer sus propios `DataFrame`/`Series` sin pandas (`pl.DataFrame`, `pl.Series`, `pl.read_csv`/`pl.scan_csv`). Los imports pandas de 24/25 son una elección del material actual, no un requisito de Polars; la configuración Pixi sí incluye pandas en `base` y Polars como dependencia global.
+- [x] Rehecho `24_polars_intro.ipynb` como introducción progresiva con `Series`, `DataFrame`, esquema, selección, filtros, expresiones, nulos, ordenación y agregación; sin pandas/NumPy. Ejecutadas sus ocho celdas con Polars 2.1.0.
+- [x] Rehecho `25_polars_operaciones.ipynb` como práctica intermedia con expresiones, limpieza, agrupaciones, joins validados y consulta lazy; sin pandas/NumPy. El autor verificó las ocho celdas; IDs añadidos a todas las celdas.
+- [x] Rehechos `26_polars_avanzado_con_graficos.ipynb` y `28_transformaciones_avanzadas.ipynb` como cuadernos autónomos de Polars; 26 usa gráficos Matplotlib con listas nativas y 28 cubre LazyFrame, ventanas, `join_asof` y agregaciones temporales.
+- [x] Alineadas las guías 12 y 18 con la progresión 24–26 Polars, 27 comparación y 28 avanzado; la interoperabilidad Pandas queda en 27.
+- [x] Corregidos los fallos de integración: cast categórico de 26 compatible con Polars 2.1.0 y etiqueta ajustada para identificar el dataset como sintético; comprensión temporal de 28 corregida y ordenación/`join_asof` explícitos sin warnings.
+- [x] Ejecutadas secuencialmente todas las celdas de 24 (8), 25 (8), 26 (14) y 28 (6) con Polars 2.1.0. JSON/nbformat validado sin warnings; los imports de código son Polars, biblioteca estándar y Matplotlib solo para los gráficos de 26; sin pandas, NumPy ni sklearn.
+- [x] Validación final: `mkdocs build --strict` correcto (73,17 s), `git diff --check` correcto y `graphify update .` correcto (4139 nodos/5467 aristas). Guías enlazan la progresión; 27 permanece como comparación bilateral.
+- **Siguiente paso:** ninguno para esta revisión. Los cuadernos Polars usan exclusivamente sus APIs sin importar pandas; el entorno general Pixi conserva pandas en `base`, por lo que un entorno aislado sin pandas quedaría como decisión opcional futura.
+
+## Propuesta acordada: actividad cooperativa de EDA con motores alternativos — 2026-11-09
+
+- [x] **Revisión tras lo comunicado por el profesor (10/11):** la actividad se ha planteado en clase como trabajo por herramientas sobre el mismo problema y posterior exposición de conclusiones. Leídos el enunciado `actividad-comparativa-motores-titanic.md` y los tres cuadernos; se confirma el diseño equipos expertos → grupos mixtos → presentación, CSV/preguntas comunes y exclusión explícita de benchmarks/causalidad. No se presuponen terminadas las entregas o exposiciones ni iniciado todavía el modelado de UD3.
+- [x] **Contrato de resultados unificado (10/11):** los tres cuadernos producen claves comunes y `total` (del grupo), `supervivientes` y `tasa`; retiradas las columnas `n`/totales globales repetidos. Fijado el orden de sexo, clase/cruce y edad (`<18`, `>=18`); se imprime SHA-256 del CSV. Polars y DuckDB reejecutados con nbconvert en `ud2`; las cinco tablas coinciden en claves, orden, conteos y tasas, con denominadores 314/577 por sexo y 113/601 por edad; original intacto.
+- [x] **Entregas y exposición concretadas (10/11):** creado `03-practicas/entrega-comparativa-motores-titanic.md`, con un ZIP experto (cuaderno + ficha) y un ZIP mixto (informe + PDF), códigos/nombres de archivo, plantillas y checklists. Exposición de 5 min + 2 de preguntas, máximo cinco diapositivas y aportación de todos; horario de 180 min y alternativa de 2 h con exposición posterior. Grupos mixtos de 3–4 con los tres motores representados. Enunciado y README enlazan la entrega.
+- [x] **Pregunta propia incorporada:** cada cuaderno incluye enunciado/celda de trabajo adicional, filtro y población/denominador explícitos, interpretación y limitación. Los resultados propios no se confunden con la paridad del núcleo común; sin GPU se entrega código/pregunta cuDF pendiente sin cifras inventadas. No se añaden porcentajes ni benchmarks a la valoración.
+- [x] **Decisión docente:** añadir DuckDB junto a Polars y cuDF en una actividad práctica comparativa, sin impartir una clase expositiva separada por herramienta. El alumnado aprenderá cada API resolviendo una parte común del EDA de Titanic.
+- [x] **Estructura prevista:** equipos expertos por motor (Polars, cuDF/RAPIDS en Colab y DuckDB/SQL); después, grupos mixtos de tres con una persona experta de cada equipo que comparte resultados y limitaciones. Cada estudiante profundiza en una herramienta, no tiene que completar las tres.
+- [x] **Cierre previsto:** una persona de Polars, una de DuckDB y una de cuDF presentan el trabajo del grupo mixto al resto de la clase. Se puede plantear como reto amistoso entre equipos, puntuando calidad de evidencia, claridad de explicación y criterio para elegir herramienta. **No se puntúan rapidez, tiempo de ejecución ni un “motor ganador”.**
+- [x] **Pregunta guía:** explorar qué variables del Titanic se asocian con la supervivencia y cómo cambia la tasa observada entre grupos; describir asociación, no causalidad.
+- [x] **Continuidad con ML:** reutilizar el dataset y las hipótesis en los primeros pasos de modelado. `Survived` será el objetivo `y`, nunca una característica `X`; reservar split antes de ajustar/preprocesar y evitar fuga de información.
+- [x] **Decisión de entorno:** cuDF se trabajará en Colab con comprobación inicial de GPU/import; no exigir instalación local de RAPIDS. DuckDB se presentará como paradigma SQL, no como API DataFrame directamente intercambiable.
+- [x] Verificados el CSV local (891 × 12; `Age` 177 nulos, `Cabin` 687, `Embarked` 2) y el entorno `ud2` (Python 3.12, pandas 2.3.3, Polars 2.1.0, DuckDB 2.0.0). Los ejemplos existentes de Polars/DuckDB son sintéticos; el notebook `04_sesion_titanic.ipynb` es la referencia real.
+- [x] Revisado el plan por @oracle: aprobación condicionada a limitar el núcleo a carga, esquema/nulos, supervivencia por sexo/clase/cruce y edad; fijar contrato exacto, resultados de referencia, fallback etiquetado como “no ejecución de cuDF”, citas NVIDIA y asserts de paridad.
+- [x] Crear `03-practicas/actividad-comparativa-motores-titanic.md` con consigna jigsaw, tiempos, criterios, plantilla de informe y puente a ML; enlazarla desde la guía de unidad y la ficha Titanic existente.
+- [x] Crear y ejecutar `03-practicas/eda_titanic_polars.ipynb` en Pixi `ud2`: shape, columnas/nulos y resultados sexo/clase/cruce/edad verificados por asserts; salida correcta.
+- [x] Crear `03-practicas/eda_titanic_cudf_colab.ipynb` con carga local/Drive, detección de dispositivo CUDA, estados separados y assertions. JSON/nbformat válidos; no se pudo ejecutar cuDF aquí porque `nvidia-smi` devuelve 127 y no hay GPU.
+- [x] Crear y ejecutar completamente `03-practicas/eda_titanic_duckdb.ipynb` en Pixi `ud2`. Se corrigieron dos gotchas de DuckDB 2.0: `DuckDBPyRelation` no ofrece `fetchone()` y los resultados parciales bloquean nuevas consultas hasta consumirlos.
+- [x] Validar notebooks Polars y DuckDB en Pixi `ud2` con `jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=120`; ambos finalizaron con exit status 0 y sus asserts de recuentos/tasas superaron.
+- [x] Validar los tres notebooks con nbformat y parseo de celdas Python; Colab cuDF tiene rutas separadas de GPU/no GPU/error, comprobación `nvidia-smi`/CuPy, columnas/nulos/recuentos y fallback **NO EJECUCIÓN DE CUDF**. Se ejecutó el preflight y la celda de referencia en el entorno sin GPU: estado explícito y tabla disponible.
+- [x] `mkdocs build --strict`, `git diff --check` y `graphify update .` superados; grafo actualizado (4151 nodos/5481 aristas).
+- [x] **Guarda cuDF corregida (10/11):** comprobar dispositivo y asignación CUDA antes de permitir la carga; distinguir `LISTO PARA EJECUTAR CUDF` de lectura realmente realizada, no solicitar archivo ni llamar a `read_csv` si el estado no es válido. Fallos de carga dejan el error explícito y los siguientes cálculos se saltan; referencias precomputadas y pregunta propia pendiente claramente etiquetadas. Agregación cuDF con `size`/`sum`, salida ordenada y el mismo contrato de columnas que los otros motores.
+- [x] **Validación de los cuatro arreglos:** Polars y DuckDB ejecutados en `ud2` (2.1.0/2.0.0), comprobadas sus cinco tablas y paridad exacta de conteos/orden y tasas con tolerancia 1e-6; misma huella CSV y carga también desde carpeta plana. Tres notebooks válidos/sintaxis correcta, preguntas propias presentes, enlaces y horario 0–180 continuos; `mkdocs build --strict` y `git diff --check` correctos. Siete escenarios cuDF simulados verifican solo el control de flujo (sin GPU, import sin GPU, CUDA no utilizable, cuDF ausente, error de lectura, archivo incorrecto y transición de carga correcta); **no acreditan cálculos reales en GPU**. Preflight local real: `ERROR DE INSTALACIÓN`; sin ejecutar el análisis cuDF.
+- [x] **Bloqueo de entorno resuelto:** Pixi rechazaba `environments.ud2.dependencies` y `environments.ud2.target...`; movidas DuckDB y su CLI Linux a las tablas de `feature.ud2`. `pixi install --locked --environment ud2` acepta el manifiesto y lock actuales. Se conservan las otras dependencias y cambios previos del profesor; no se instala RAPIDS localmente.
+- [x] Grafo actualizado tras los cambios: `graphify update .`, solo AST, 4157 nodos/5461 aristas y copia `graphify-out/2026-11-10/`; sin extracción semántica nueva.
+- [ ] Ensayar el cuaderno cuDF con GPU real en Colab para confirmar compatibilidad de las operaciones y resultados nativos. La guarda ya está corregida/contrastada, pero el recorrido GPU real sigue sin validarse aquí.
+- **Cierre autorizado:** consolidar y subir al repositorio docente los cuatro arreglos, la actividad/entregas, la reparación del manifiesto y las revisiones de UD2 ya pendientes y documentadas. La publicación nueva en el repositorio del alumnado/Moodle y el ensayo real de cuDF en Colab permanecen como pasos posteriores.
+- **Siguiente paso:** ensayo GPU Colab y publicación de los materiales actualizados cuando se autorice; recoger trabajo/entregas y exposiciones de los grupos. La actividad ya está planteada, pero ni su publicación nueva ni su finalización se presuponen. El modelado continúa dentro de UD3.
+
+## Auditoría de transformaciones avanzadas — 2026-11-09
+
+- [x] Auditado `02-tratamiento-datos/02-ejemplos/28_transformaciones_avanzadas.ipynb`: solo contiene un `groupby().sum()`, usa `pd` sin `import pandas as pd` y no aporta una transformación exclusiva frente a 04/05/06.
+- [x] No se encontraron referencias documentales activas a 28; no es necesario conservarlo para mantener la numeración de los notebooks.
+- [x] El archivo original `28_transformaciones_avanzadas.ipynb` se retiró por ser incompleto y duplicado de pandas; a petición del profesor se recreó en la misma ruta como contenido avanzado nativo Polars, manteniendo la numeración.
 
 ## Revisión tras la sesión con charla — 2026-10-28
 
