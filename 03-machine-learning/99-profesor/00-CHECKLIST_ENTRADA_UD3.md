@@ -1,6 +1,7 @@
 # Entrada a UD3 — checklist de preparación
 
-> Interno del profesorado. Plan acordado el 09/11/2026. Hoy predomina UD2; mañana se empieza el recorrido práctico de ML dentro de UD3.
+> Interno del profesorado. Checklist técnica originada el 09/11/2026.
+> Estado tras la clase: motores/presentaciones finalizados; CRISP-DM y preparación trabajados; primer clasificador presentado, pendiente de ejecución por el alumnado. Plan activo: `03-machine-learning/99-profesor/03-GUION_SIGUIENTE_CLASE_PRIMER_CLASIFICADOR_2H.md`. Los apartados «hoy/mañana» siguientes conservan el plan inicial; no implican que sus pendientes estén resueltos.
 
 ## 1. Orden para hoy
 
@@ -13,16 +14,25 @@
 
 ## 2. Prioridad: dejar listo el primer recorrido CPU para mañana (2 h)
 
-- [ ] **Frontera UD2/UD3.** Reutilizar el apartado 4 de `02-tratamiento-datos/03-practicas/04_sesion_titanic.ipynb` y su solución como base del inicio práctico de UD3. Ajustar instrucciones, enlaces, registro y entrega allí; no exigir una segunda tarea de sklearn dentro de UD2.
-- [ ] **Datos de entrada.** Elegir el Titanic crudo local `05-recursos/datos/titanic.csv`, comprobar esquema y procedencia y versionarlo/distribuirlo explícitamente. Existe localmente; no está en Git. Evitar depender de Seaborn/OpenML o de un Parquet limpio que todavía no se ha generado.
-- [ ] **Guía 05 de UD3.** Sustituir la carga presupuesta `datos/titanic_limpio.parquet` por el dato de entrada elegido. Separar objetivo antes del split; excluir también cualquier copia del objetivo como `Survived_label`.
-- [ ] **Entorno.** Alinear las dependencias con el primer cuaderno y probar imports. `ud3` declara sklearn, Matplotlib y XGBoost, pero el notebook 02 importa Seaborn sin declararlo. Resolverlo usando solo Matplotlib al inicio o declarando Seaborn si se conserva ese uso. No instalar paquetes en el Python del sistema.
-- [ ] **Primer cuaderno.** Reutilizar `02-ejemplos/02-bloque2-scikitlearn-modelos-basicos.ipynb`: empezar solo con clasificación Titanic, rutas locales y explicaciones breves. Fijar semilla, separación estratificada y nombres de variables que no se sobrescriban al pasar a otro problema.
-- [ ] **Preprocesado.** Conservar el split antes de cualquier ajuste aprendido, seguido de `Pipeline`/`ColumnTransformer`; ajustar solo con train y transformar los datos nuevos con lo aprendido. Evitar que el atajo actual de codificar todo el DataFrame antes del split se convierta en el patrón docente.
-- [ ] **Primer modelo.** Un único clasificador, `fit` → `predict`, y una comparación sencilla con una predicción base. Leer matriz de confusión y una métrica sin presentar el porcentaje aislado como garantía de calidad. Guardar los ajustes/comparaciones para la validación de entrenamiento, no para retocar hasta mejorar test.
-- [ ] **Bloque GridSearch.** Corregir o separar el bloque final: actualmente usa `RandomForestClassifier` después de que `X_train`/`y_train` se hayan sobrescrito con regresión Ames. No ejecutar el notebook entero en ese estado. La búsqueda se enseña después del primer recorrido.
-- [ ] **Práctica del alumnado.** Preparar un «hazlo tú» pequeño dentro de UD3: ejecutar el flujo, modificar una selección/configuración, explicar qué se aprende con train y leer errores de predicción. Añadir documento de entrega y solución privada, con el mismo método de seguimiento ya usado.
-- [ ] **Ensayo y publicación.** Reiniciar y ejecutar el tramo inicial en el entorno acordado, con datos locales, verificar que el objetivo no aparece en X, revisar la entrega y publicar material del alumnado/Moodle cuando se autorice. No darlo por probado solo porque haya salidas antiguas.
+- [x] **Frontera UD2/UD3.** Reutilizada la idea del apartado 4 de UD2 en una práctica independiente de UD3, sin nueva tarea de sklearn en UD2.
+- [~] **Datos de entrada.** Copiado y empaquetado el CSV original de UD2. Falta distribuirlo; no se presupone acceso al repositorio.
+- [x] **Guía 05 de UD3.** Sustituido el Parquet presuponible por CSV local y seleccionadas explícitamente características sin objetivo ni copia.
+- [~] **Entorno.** Primer cuaderno sin Seaborn probado en `ud2` y `ud3`; comprobar el entorno del alumnado y resolver aparte el kernelspec local `ud3` obsoleto.
+- [x] **Primer cuaderno.** Creada práctica autónoma de clasificación basada en los materiales existentes, con ruta local, semilla y separación estratificada.
+- [x] **Preprocesado.** Split antes de ajuste aprendido; `Pipeline`/`ColumnTransformer` se ajusta solo con train.
+- [x] **Primer modelo.** Un clasificador y una base, matriz y exactitud con sus límites; se reserva la comparación de cambios para validación en entrenamiento.
+- [x] **Bloque GridSearch.** Sustituido por una sección independiente con `wine`, pipeline, validación cruzada estratificada en train y test reservado; comprobada en kernel aislado. Se enseña después del primer recorrido. El resto del notebook histórico conserva otras limitaciones y no es la entrada recomendada.
+- [~] **Práctica del alumnado.** Cuaderno con checkpoints y propuesta de característica sin retocar test; seguimiento hecho/pendiente y copia ejecutada. Decidir más adelante si se formaliza una entrega evaluable.
+- [~] **Ensayo y publicación.** Paquete ejecutado con kernels nuevos en ambos entornos; pendiente distribuir por Moodle u otro canal cuando se autorice.
+
+### Actualización 16/11: recorrido inicial preparado
+
+- [x] Nuevo `03-practicas/01-primer-clasificador-titanic.ipynb`, inspirado en el apartado 4 de UD2 y el clasificador del ejemplo 02, sin sustituirlos: CSV local, X/y, split estratificado, pipeline, base, clasificación, matriz y checkpoints. EDA previo sobre el dataset completo: se explicita que la evaluación no es completamente independiente.
+- [x] `03-practicas/titanic.csv` copiado del original de UD2; `01-primer-clasificador-LEEME.md` y ZIP autónomo `01-primer-clasificador-titanic-moodle.zip` con cuatro archivos: notebook, CSV, LEEME y guía de clasificadores. ZIP local, sin publicación en Moodle.
+- [x] Guía 05 ajustada al CSV local y selección explícita sin objetivo; microdemo con otros datos y copia docente ejecutada en `99-profesor/`.
+- [x] ZIP extraído y notebook ejecutado con kernel nuevo tanto en `ud2` como en `ud3`; comparación con base, índices disjuntos y ausencia del objetivo comprobados. El recorrido no usa Seaborn. `ud3` necesitó kernelspec temporal: el existente apunta a una ruta antigua. Corregirlo solo tras decidir cómo gestionar el entorno.
+- [ ] Distribuir el ZIP/CSV, comprobar el entorno real del alumnado y decidir si se formalizará alguna entrega; no se añade tarea evaluable ni porcentajes.
+- [~] Cuaderno 02 histórico: GridSearch corregido y ensayado independientemente. Titanic ya separa antes de ajustar imputación/codificación en un pipeline; bloque ensayado sin red con el CSV local adaptado a sus nombres de columna. Siguen pendientes comprobar la carga real de Seaborn y revisar la dependencia OpenML/Ames; no dar por validado el notebook entero.
 
 ## 3. Después del primer recorrido
 
