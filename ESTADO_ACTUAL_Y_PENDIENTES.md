@@ -5,9 +5,10 @@
 
 ## Consolidación y publicación selectiva — 2026-11-17
 
-- Cierre autorizado: consolidar en el repositorio docente el trabajo traído del instituto y los ajustes de guiones/ML, preservando archivos ajenos.
-- Publicación estudiantil seleccionada: FAQ de pandas, corrección del enlace Titanic del ejercicio de visualización, documentación inicial de ML/datasets, ejemplo de modelos corregido, primer clasificador y CSV original, y versión estudiantil del apéndice de grafos con su ficha.
-- El LEEME del primer clasificador queda sin la sección de logística docente. El ZIP local debe regenerarse para que coincida con estas fuentes; su subida a Moodle sigue pendiente.
+- [x] Trabajo del instituto y ajustes de guiones/ML consolidados y subidos a `teacher/main` en `bc142669`, preservando archivos ajenos.
+- [x] Publicación estudiantil subida a `origin/main` en `d66ec816`: 15 archivos, con FAQ de pandas, enlace Titanic corregido del ejercicio de visualización, documentación inicial de ML/datasets, ejemplo de modelos corregido, primer clasificador y CSV original, versión estudiantil del apéndice de grafos con su ficha y manifiesto/lock de entorno.
+- [x] LEEME sin logística docente y ZIP local regenerado con sus cuatro fuentes. Recorrido autónomo reejecutado; estructura/sintaxis de notebooks revisados, enlaces de los recursos seleccionados, build estricto de la copia pública y diff-check correctos. Los 15 archivos coinciden con el docente.
+- [ ] Subir el ZIP actualizado a Moodle y comprobar descarga/extracción; la publicación en GitHub no equivale a la distribución en Moodle ni a ejecución por el alumnado.
 - No se incluyen en alumnado guiones, copias ejecutadas docentes, correcciones individuales, hoja de ruta, grafo ni cambios de la actividad de motores ya finalizada. La skill global vive fuera del repositorio PIA.
 
 > **Protección de datos:** esta hoja está versionada y no debe contener nombres, correos, identificadores Moodle ni notas individuales de alumnado. Esos datos permanecen exclusivamente en carpetas `99-profesor/` ignoradas por Git. No se publican en GitHub ni en servicios no controlados.
@@ -250,7 +251,7 @@
 - [x] **Avance recogido al retomar en casa:** registrado el punto aproximado del FAQ y que no se repasaron los entornos. No se inventan apartados concretos ni dudas no comunicadas.
 - [x] **Siguiente sesión reprogramada:** actualizado el último guion `03-machine-learning/99-profesor/03-GUION_SIGUIENTE_CLASE_PRIMER_CLASIFICADOR_2H.md`: 0–7 cierre breve de FAQ (resto autónomo), 7–30 repaso práctico Pixi/Conda con entornos existentes, 30–120 primer clasificador con demo antifuga, descanso y cierre. Tipos de bloque y rutas visibles; no se crean dos entornos por estudiante ni se repite el taller completo.
 - [ ] **Después de la próxima clase:** registrar avance real del 01 y del trabajo autónomo del FAQ, así como incidencias de entornos. Aún no consta ejecución de la práctica ML por el alumnado.
-- [ ] **Handoff:** el FAQ es un archivo nuevo sin seguimiento de Git. Incluirlo al sincronizar el árbol completo con Unison y hacer los commits solo en el ordenador elegido, como está acordado.
+- [x] **Handoff consolidado en casa (17/11):** FAQ incluido en el commit docente `bc142669` y publicado selectivamente al alumnado en `d66ec816`. Conservar la sincronización del árbol completo con Unison y no repetir commits en otro equipo.
 
 ## Documento de pandas 3 para el alumnado — 2026-10-27
 
