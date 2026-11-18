@@ -15,7 +15,7 @@
 ## 2. Prioridad: dejar listo el primer recorrido CPU para mañana (2 h)
 
 - [x] **Frontera UD2/UD3.** Reutilizada la idea del apartado 4 de UD2 en una práctica independiente de UD3, sin nueva tarea de sklearn en UD2.
-- [~] **Datos de entrada.** Copiado y empaquetado el CSV original de UD2. Falta distribuirlo; no se presupone acceso al repositorio.
+- [x] **Datos de entrada.** CSV original de UD2 empaquetado y disponible en Moodle; ZIP verificado por descarga el 18/11.
 - [x] **Guía 05 de UD3.** Sustituido el Parquet presuponible por CSV local y seleccionadas explícitamente características sin objetivo ni copia.
 - [~] **Entorno.** Primer cuaderno sin Seaborn probado en `ud2` y `ud3`; comprobar el entorno del alumnado y resolver aparte el kernelspec local `ud3` obsoleto.
 - [x] **Primer cuaderno.** Creada práctica autónoma de clasificación basada en los materiales existentes, con ruta local, semilla y separación estratificada.
@@ -23,7 +23,7 @@
 - [x] **Primer modelo.** Un clasificador y una base, matriz y exactitud con sus límites; se reserva la comparación de cambios para validación en entrenamiento.
 - [x] **Bloque GridSearch.** Sustituido por una sección independiente con `wine`, pipeline, validación cruzada estratificada en train y test reservado; comprobada en kernel aislado. Se enseña después del primer recorrido. El resto del notebook histórico conserva otras limitaciones y no es la entrada recomendada.
 - [~] **Práctica del alumnado.** Cuaderno con checkpoints y propuesta de característica sin retocar test; seguimiento hecho/pendiente y copia ejecutada. Decidir más adelante si se formaliza una entrega evaluable.
-- [~] **Ensayo y publicación.** Paquete ejecutado con kernels nuevos en ambos entornos; pendiente distribuir por Moodle u otro canal cuando se autorice.
+- [x] **Ensayo y publicación.** Paquete ejecutado con kernels nuevos en ambos entornos; disponible en Moodle, actualizado y descargado para verificar el 18/11, sin crear otra tarea.
 
 ### Actualización 16/11: recorrido inicial preparado
 
@@ -31,7 +31,8 @@
 - [x] `03-practicas/titanic.csv` copiado del original de UD2; `01-primer-clasificador-LEEME.md` y ZIP autónomo `01-primer-clasificador-titanic-moodle.zip` con cuatro archivos: notebook, CSV, LEEME y guía de clasificadores. ZIP local, sin publicación en Moodle.
 - [x] Guía 05 ajustada al CSV local y selección explícita sin objetivo; microdemo con otros datos y copia docente ejecutada en `99-profesor/`.
 - [x] ZIP extraído y notebook ejecutado con kernel nuevo tanto en `ud2` como en `ud3`; comparación con base, índices disjuntos y ausencia del objetivo comprobados. El recorrido no usa Seaborn. `ud3` necesitó kernelspec temporal: el existente apunta a una ruta antigua. Corregirlo solo tras decidir cómo gestionar el entorno.
-- [ ] Distribuir el ZIP/CSV, comprobar el entorno real del alumnado y decidir si se formalizará alguna entrega; no se añade tarea evaluable ni porcentajes.
+- [x] ZIP/CSV disponible en la tarea ya existente «Primer clasificador: Titanic» (492248); no se crean nuevas actividades ni se alteran configuración o calificaciones.
+- [ ] Comprobar el entorno real y el avance del alumnado.
 - [~] Cuaderno 02 histórico: GridSearch corregido y ensayado independientemente. Titanic ya separa antes de ajustar imputación/codificación en un pipeline; bloque ensayado sin red con el CSV local adaptado a sus nombres de columna. Siguen pendientes comprobar la carga real de Seaborn y revisar la dependencia OpenML/Ames; no dar por validado el notebook entero.
 
 ## 3. Después del primer recorrido

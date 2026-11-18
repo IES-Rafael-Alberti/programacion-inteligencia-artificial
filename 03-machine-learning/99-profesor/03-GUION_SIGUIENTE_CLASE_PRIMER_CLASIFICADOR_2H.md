@@ -61,7 +61,8 @@ es el recorrido; **04 de prácticas UD2** es su antecedente, no el siguiente pas
 
 ## 2. Preparación rápida del profesor
 
-- [ ] Facilitar el ZIP de ML y comprobar que cada pareja lo extrae.
+- [x] ZIP de ML disponible y actualizado en Moodle (tarea «Primer clasificador: Titanic»); descarga del 18/11 idéntica al local.
+- [ ] Comprobar que cada pareja lo descarga y extrae en su equipo.
 - [ ] Abrir el 01 y localizar sus secciones 1–5; no buscar recursos sobre la marcha.
 - [ ] Tener a mano la demo antifuga y una celda vacía donde ejecutar sus dos bloques.
 - [ ] Localizar en los manuales cómo ejecutar con el entorno **ya existente**.

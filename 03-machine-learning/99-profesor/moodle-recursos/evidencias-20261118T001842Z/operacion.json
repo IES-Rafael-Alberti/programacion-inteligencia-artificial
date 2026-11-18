@@ -1,0 +1,11 @@
+{
+  "curso": 930,
+  "cmid": 492248,
+  "estado": "publicacion_verificada",
+  "archivo": "01-primer-clasificador-titanic-moodle.zip",
+  "sha256_antes": "f1ebb8509dc076e3575739bc828ec1bcaa9f89b5fc5e00837a6b3a9f2ef2b4b8",
+  "sha256_local": "3e09910ba91417e5cd99d2302c9a433c6c9416343c76322727f88b4500cb2881",
+  "cambio": "LEEME sin logística docente; resto de archivos sin cambios",
+  "sha256_publicado": "3e09910ba91417e5cd99d2302c9a433c6c9416343c76322727f88b4500cb2881",
+  "configuracion_sin_cambios": true
+}

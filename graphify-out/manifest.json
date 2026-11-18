@@ -966,9 +966,9 @@
     "semantic_hash": "e774f770566b89b15a17ad4eebe692f3"
   },
   "02-tratamiento-datos/README.md": {
-    "mtime": 1794266792.8709993,
-    "seen": 1794784062.4702542,
-    "ast_hash": "d0a17ab9389d415a8b1dfc76c05eeb09",
+    "mtime": 1794942309.5928705,
+    "seen": 1794961329.19502,
+    "ast_hash": "94ec09931bff97171827a739ed9f9c32",
     "semantic_hash": ""
   },
   "03-machine-learning/01-teoria/00-indice-ml-scikit-cuml.md": {
@@ -3768,9 +3768,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL_Y_PENDIENTES.md": {
-    "mtime": 1794857803.037964,
-    "seen": 1794857905.2603173,
-    "ast_hash": "ab3e53f8fe00a333ceac97a5643066d6",
+    "mtime": 1794961219.3434594,
+    "seen": 1794961329.1957679,
+    "ast_hash": "45cebadb31e14b8ffd78e604fcf91849",
     "semantic_hash": ""
   },
   "ESTRATEGIA_REPOSITORIOS.md": {
@@ -4026,9 +4026,9 @@
     "semantic_hash": ""
   },
   "03-machine-learning/99-profesor/00-CHECKLIST_ENTRADA_UD3.md": {
-    "mtime": 1794857803.038964,
-    "seen": 1794857905.259671,
-    "ast_hash": "df9ffcd7252aa25f007c83f31acb93b2",
+    "mtime": 1794961219.3434594,
+    "seen": 1794961329.1951265,
+    "ast_hash": "b65edf6adfdb5bc755aa25d93dc6e1a6",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/03-practicas/requirements-titanic-multimotor.txt": {
@@ -4038,9 +4038,9 @@
     "semantic_hash": ""
   },
   "03-machine-learning/03-practicas/01-primer-clasificador-LEEME.md": {
-    "mtime": 1794784721.3954515,
-    "seen": 1794784871.852179,
-    "ast_hash": "9d2c4660a528fb15291cb1c271c50199",
+    "mtime": 1794943233.5167234,
+    "seen": 1794961329.1950605,
+    "ast_hash": "cc2833c1d17e54f5b315d421527b0602",
     "semantic_hash": ""
   },
   "03-machine-learning/01-teoria/05b-primeros-clasificadores.md": {
@@ -4053,6 +4053,24 @@
     "mtime": 1794856276.2330618,
     "seen": 1794857905.2596111,
     "ast_hash": "10a78d6d054f1890b7e1984e24f0c62b",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/99-profesor/01-GUION_LUNES_CIERRE_MOTORES_ENTRADA_ML_3H.md": {
+    "mtime": 1794857755.045032,
+    "seen": 1794961329.195129,
+    "ast_hash": "d0c0fccd1dad9e7a41a383024f027724",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/99-profesor/02-DEMO_ANTIFUGA_DATOS_DISTINTOS.md": {
+    "mtime": 1794857724.9034464,
+    "seen": 1794961329.1951306,
+    "ast_hash": "c84abca48785daa6817ff2e4e4b82370",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/99-profesor/03-GUION_SIGUIENTE_CLASE_PRIMER_CLASIFICADOR_2H.md": {
+    "mtime": 1794961219.3434594,
+    "seen": 1794961329.1951323,
+    "ast_hash": "5f52c4d6b38f5554812ca64e8534e3bb",
     "semantic_hash": ""
   }
 }
