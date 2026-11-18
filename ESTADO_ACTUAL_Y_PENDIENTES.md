@@ -19,7 +19,7 @@
 - **Implicación práctica:** registrar por guion qué queda hecho y qué no, en lugar de una única entrada de sesión de 2–3 h. Al dividir, repetir solo el mínimo contexto necesario para que cada guion se lea de forma autónoma.
 - **Navegación entre guiones en MarkText:** los enlaces se abren con **Ctrl+clic** sobre el texto (el popover de hover falla con enlaces apilados, bug #5313, corregido solo en `develop`). Por eso un `00-COMUN_UD3.md` y un índice con enlaces relativos son viables, pero enlazando solo `.md`; notebooks, ZIP y CSV se dejan como ruta en texto para no salir del editor.
 - **Alcance confirmado el 19/11:** aplicar este formato solo a los guiones nuevos que se elaboren a partir de ahora. No dividir ni rehacer los guiones existentes por esta decisión; se conservan.
-- [x] **Trabajo traído del instituto (19/11):** revisión del FAQ y decisiones de planificación preparadas para consolidación docente. El contenido de las celdas del FAQ no cambia respecto de lo ya publicado; no trasladar al repositorio del alumnado salidas de ejecución de clase que no aportan material nuevo.
+- [x] **Trabajo traído del instituto (19/11):** FAQ y decisiones de planificación consolidados y subidos al docente en `75d56da6`. El contenido de las celdas del FAQ coincide con lo publicado en `origin/main` (`d66ec816`); sin novedades didácticas que trasladar al alumnado. Se conservan las salidas de clase solo en docente, sin redistribuirlas.
 
 > **Protección de datos:** esta hoja está versionada y no debe contener nombres, correos, identificadores Moodle ni notas individuales de alumnado. Esos datos permanecen exclusivamente en carpetas `99-profesor/` ignoradas por Git. No se publican en GitHub ni en servicios no controlados.
 >
