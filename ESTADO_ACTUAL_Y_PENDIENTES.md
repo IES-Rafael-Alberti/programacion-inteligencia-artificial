@@ -1,6 +1,6 @@
 # Estado actual y pendientes — PIA 2026-2027
 
-**Fecha de snapshot:** 2026-11-23
+**Fecha de snapshot:** 2026-11-24
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**
 
 ## Recogida de entregas Moodle — 23/11/2026
@@ -20,7 +20,8 @@
 ## Clase de UD3 del 24/11 — Métricas, características y Lab1
 
 - [x] **Plan de 120 min:** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` (0–40; guía 05c, 05d de consulta, cuaderno 09 hasta §5) y `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` (40–120; parejas con el ZIP de Moodle). Selección (05e/10) y ampliación de evaluación fuera de esta sesión; retomar métricas en UD4.
-- [ ] **En el aula:** confirmar disponibilidad del 09 para las parejas; si no, proyección y comprobación breve. Registrar por separado el punto alcanzado en el 09 y en Lab1. No se crean entregas ni se hacen cambios en Moodle con este plan.
+- [x] **Copia de alumnado del 24/11 (`18a6229e`):** guías de métricas e ingeniería (05c/05d) e índice, cuaderno 09 con los CSV de vuelos ya versionados, aclaraciones de los cuadernos 02/08 (sin cambios de código) y las dos guías de Lab1, idénticas al ZIP de Moodle. Excluidos guiones docentes, selección de variables (05e/10), correcciones y archivos de trabajo. Verificados el build estricto del portal, el cuaderno 09 completo sin red y las tres pruebas locales de Lab1. Sin cambios en Moodle.
+- [ ] **En el aula:** confirmar que las parejas actualizaron su copia del repositorio para abrir el 09; si no, proyección y comprobación breve. Registrar por separado el punto alcanzado en el 09 y en Lab1. No se crean entregas con este plan.
 
 ## Sesión de UD3 del 23/11 — CRISP-DM y creación de datasets
 
@@ -38,6 +39,14 @@
 - Equivalentes: `SBD/00-recursos-comunes/CURSOS-AWS-ACADEMY-ALUMNADO.md` (Data Engineering) y `DWES/00-recursos-comunes/CURSOS-AWS-ACADEMY-ALUMNADO.md` (Cloud Developing).
 - Decisión: al alumnado se le apunta al **Learner Lab + un curso troncal por módulo**; el resto solo si lo piden.
 - Pendiente: enviar las invitaciones. Recordar que las de cuentas suspendidas se rechazaron y hay que reenviarlas.
+
+## Ampliación de UD3 — ingeniería y selección de características
+
+- [x] Preparadas las guías `03-machine-learning/01-teoria/05d-ingenieria-de-caracteristicas.md` y `05e-seleccion-de-variables.md`, enlazadas desde el índice de teoría con sus cuadernos `09-ingenieria-caracteristicas-vuelos.ipynb` y `10-seleccion-variables-ames.ipynb`. Ambos ejecutados de principio a fin en `ud2` con datos locales, y guardados sin salidas.
+- En vuelos, el agrupamiento de destinos se ajusta dentro de cada pliegue y se excluyen los datos posteriores a la salida. El caso con meteorología observada y partición aleatoria es retrospectivo, no una validación operativa. En test: F1 0,364 y exactitud equilibrada 0,626. En Ames, los seis enfoques usan los mismos cinco pliegues: Lasso retuvo 110 de 285 columnas y dio el mejor MAE medio (17 968 USD); en test, 17 554 USD frente a 59 568 de la referencia.
+- [ ] **Selección de variables (`05e` y cuaderno `10`):** conservar en el repositorio docente. Antes de publicarlos para el alumnado, confirmar acceso al `train.csv` de Kaggle (no versionado).
+- [ ] Más adelante: preparar un ejemplo único que recorra construcción del dataset, ingeniería, selección y evaluación final.
+- Grafo de código actualizado con `graphify update .`; la verificación de los cuadernos se hizo por ejecución, no mediante el grafo.
 
 ## Bóveda del día a día y sincronización — 2026-11-22
 
@@ -64,6 +73,13 @@
 - [x] **Moodle comprobado y actualizado (18/11):** curso PIA 930, tarea existente «Primer clasificador: Titanic» (492248). ZIP actualizado en sus adjuntos conservando la configuración; descarga posterior con SHA-256 idéntico al local y cuatro archivos verificados. FAQ (493228) ya disponible y fuentes coincidentes; manuales Pixi/Conda en «Entornos Python» (455701) idénticos a los locales. Sin duplicar recursos, crear tareas ni operaciones de calificación. Evidencias privadas en `03-machine-learning/99-profesor/moodle-recursos/evidencias-20261118T001842Z/`. Esto no acredita ejecución por el alumnado.
 - No se incluyen en alumnado guiones, copias ejecutadas docentes, correcciones individuales, hoja de ruta, grafo ni cambios de la actividad de motores ya finalizada. La skill global vive fuera del repositorio PIA.
 
+- [x] **Lab1 adaptado a entornos propios y publicado (23/11):** `CreacionDataset.md` y el `README` del proyecto dejan de exigir el entorno Pixi `ud3-datasets`; ahora explican cómo crear un entorno con `venv` (o conda/uv) e instalar `pandas`, `requests` y `python-dotenv`, ejecutar con `PYTHONPATH=src python -m mi_dataset_peliculas.build_dataset` y usar `cuDF` solo como ampliación opcional. El ZIP de Moodle se rehízo con la guía, la plantilla de entrega y el proyecto sin `.env` ni CSV generados; subido a «Lab1 – Dataset de Películas» (498926, revisión content/2, 11 585 B, SHA-256 `c63f192f…27f7ad` verificado tras descargarlo). `mi_dataset_peliculas.zip` antiguo queda como histórico local; `Lab2` y `Lab3` siguen con instrucciones de Pixi.
+
+- [x] **Ejemplo de vuelos y meteorología publicado (23/11):** subidos a «Ejemplos» → `02-ejemplos` el cuaderno `08-construir-dataset-vuelos-meteo.ipynb` y la subcarpeta nueva `datos-vuelos-meteo/` con los dos CSV, el `README.md` de procedencia y `extract.R`. Verificados los cinco archivos descargándolos de Moodle y comparando SHA-256 (cuaderno `6b19e0af…`, vuelos `978cee11…`, meteo `29dd07ae…`, README `947aa81d…`, extract `0d6ae788…`). El cuaderno incorpora al principio una tabla con las columnas de las dos fuentes, sus unidades y el aviso de husos horarios: `hour` va en hora local y `time_hour` en UTC, comprobado fila a fila. `02-ejemplos.zip` sigue desactualizado.
+
+- [x] **Medidas de error de UD3 (23/11):** no existía documento propio de la unidad para clasificación y regresión. Se revisó `02-tratamiento-datos/90-archivo/ud3-content/01-UD3-s07-Modelado-Entrenamiento_EvaluacionML.md` (tablas útiles, pero archiva el error de acotar R² a [0,1]) y las guías de `04-deep-learning/01-teoria/03-metricas-evaluacion/` (extensas y orientadas a PyTorch/Keras). Creado `03-machine-learning/01-teoria/05c-medidas-de-error.md`: matriz de confusión, exactitud, precisión, exhaustividad, F1, umbral, MAE/MSE/RMSE/R²/MAPE, código mínimo verificado con scikit-learn 1.9.1 en `ud2` y lista de errores frecuentes. Añadido al índice `01-teoria/README.md`, que tampoco listaba `05b`. **Publicado en Moodle el 23/11:** curso PIA 930, sección UD03, recurso «Documentación de la Unidad 03» (carpeta id=491559), junto a `05b-primeros-clasificadores.md`. Archivo subido con 7323 bytes y SHA-256 `8f41e48e93f98eed901f9743720368eb1391ff6a8a5bf40e96f0e70eb1017f28` verificado. Accesible desde pluginfile.php/856378/mod_folder/content/0/05c-medidas-de-error.md?forcedownload=1. **Ampliación del 23/11 (no publicada aún):** el documento crece a 263 líneas y 12 727 B (SHA-256 `3a8cb267…11bd85`) con nomenclatura accuracy/exactitud frente a precisión, exhaustividad/sensibilidad, especificidad, exactitud equilibrada, promedios macro/micro/weighted, curvas ROC y precisión-exhaustividad con sus áreas (AUC y AP), el compromiso entre precisión y exhaustividad, análisis de residuos y un protocolo de evaluación completo (reserva de test, validación cruzada y variantes GroupKFold/TimeSeriesSplit, validación anidada, comparación con la base, curvas de aprendizaje). Sustituida en Moodle el mismo día: 12 727 B y SHA-256 `3a8cb267…11bd85` verificados tras descargarla.
+
+- [x] **Añadidas celdas markdown explicativas de la API de scikit-learn**: se han insertado 12 nuevas celdas markdown con estructura `### 🔧 Comandos de este bloque` inmediatamente antes de cada celda de código en `03-machine-learning/02-ejemplos/02-bloque2-scikitlearn-modelos-basicos.ipynb`. Cada celda explica las funciones/clases usadas, sus parámetros clave y errores típicos sin modificar el código existente. Se incluyen menciones a equivalencias en cuML en 2-3 bloques. El notebook (36 celdas) valida con `nbformat.validate` y mantiene todas las celdas de código idénticas a `HEAD`.
 ## Criterio para futuros guiones — 2026-11-18
 
 - **Decisión docente:** los próximos guiones deben ser más pequeños, centrados en un solo tema, más compactos, dinámicos y ligeros. Un guion largo con varios bloques (FAQ + entornos + práctica + demo + teoría + cierre) dificulta saber qué se ha visto y qué falta.

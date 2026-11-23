@@ -13,6 +13,10 @@ Documentación de apoyo para la unidad de Machine Learning con scikit-learn y Cu
 | 04 | Capítulo IV — Optimización y selección | `04-ml-scikit-cuml-capitulo-iv.md` |
 | 05 | Preparación de datos para ML | `05-preparacion-datos-ml.md` |
 | 05a | Marco CRISP-DM para proyectos de datos | `05a-marco-crisp-dm.md` |
+| 05b | Primeros clasificadores: referencia y regresión logística | `05b-primeros-clasificadores.md` |
+| 05c | Medidas de error en clasificación y regresión | `05c-medidas-de-error.md` |
+| 05d | Ingeniería de características | [Guía](05d-ingenieria-de-caracteristicas.md) · [Práctica de vuelos](../02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb) |
+| 05e | Selección de variables | [Guía](05e-seleccion-de-variables.md) · [Práctica de Ames](../02-ejemplos/10-seleccion-variables-ames.ipynb) |
 | 06 | Guía de creación de datasets propios | `06-guia-creacion-datasets-propios.md` |
 | 07 | Referencia de datasets de películas | `07-referencia-datasets-peliculas.md` |
 | 08 | Guía dataset películas — qué hacer | `08-guia-dataset-peliculas-que-hacer.md` |
@@ -24,6 +28,6 @@ Documentación de apoyo para la unidad de Machine Learning con scikit-learn y Cu
 ## Notas
 
 - Los capítulos 00-04 son la teoría central de ML (scikit-learn / CuML).
-- Los documentos 05-08 cubren la parte de datos y creación de datasets; `05a` aporta el marco CRISP-DM transversal.
+- Los documentos 05-08 cubren la parte de datos y creación de datasets; `05a` aporta el marco CRISP-DM transversal y `05b`–`05c` acompañan la práctica de clasificación y la lectura de métricas.
 - Los documentos 09-11 son guías de despliegue y herramientas complementarias.
 - Material Office original (docx, pdf, html) en `../90-archivo/`.
