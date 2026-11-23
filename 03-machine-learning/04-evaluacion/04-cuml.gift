@@ -1,0 +1,53 @@
+::UD3-04-BASE-01::¿Cuál es el principal objetivo de la biblioteca cuML respecto a scikit‑learn? {
+=Ofrecer implementaciones de algoritmos de ML que se ejecutan en GPU, aprovechando la paralelización masiva para acelerar el entrenamiento y predicción en datasets grandes. #Acelerar es el objetivo, pero el beneficio depende del flujo y se mide.
+~Sustituir completamente scikit‑learn en todos los escenarios, incluso en datos pequeños.
+~Proveer una API completamente nueva sin relación con scikit‑learn.
+~Implementar solo algoritmos de deep learning, no modelos clásicos.
+}
+
+::UD3-04-BASE-02::En cuML, ¿qué formato de datos se usa típicamente para aprovechar al máximo la GPU? {
+=Arreglos en formato de GPU (CUDA arrays) como los de `cupy` o `cudf.DataFrame`. #Mantener datos en GPU puede evitar transferencias evitables; comprueba tipos aceptados.
+~DataFrames de pandas directamente, sin conversión.
+~Listas de Python nativas.
+~Archivos CSV leídos con `pandas.read_csv`.
+}
+
+::UD3-04-BASE-03::Cuando comparas un modelo de scikit‑learn (CPU) con su equivalente en cuML (GPU), ¿qué dos aspectos principales debes evaluar? {
+=Tiempo de entrenamiento/predicción y calidad de las predicciones (métricas). #Una comparación útil informa de calidad y coste temporal para el mismo problema.
+~Solo el tiempo de entrenamiento, porque la calidad siempre será idéntica.
+~Solo la calidad, porque el tiempo es irrelevante en ML.
+~La cantidad de líneas de código necesarias para cada implementación.
+}
+
+::UD3-04-BASE-04::¿Qué significa que cuML siga la API de scikit‑learn en muchos de sus estimadores? {
+=Que ofrece métodos `.fit()`, `.predict()`, `.score()` con los mismos nombres y parámetros similares, facilitando la migración de código. #Los nombres familiares no garantizan que tipos, parámetros u opciones coincidan.
+~Que internamente usa exactamente el mismo código de scikit‑learn pero compilado para GPU.
+~Que no es necesario aprender nada nuevo; todo funciona exactamente igual.
+~Que se puede intercambiar un estimador de scikit‑learn por uno de cuML sin ningún cambio adicional.
+}
+
+::UD3-04-APL-01::¿Por qué no se garantiza que un modelo de cuML produzca exactamente los mismos resultados (parámetros, predicciones) que su equivalente de scikit‑learn? {
+=Las implementaciones en GPU utilizan algoritmos numéricamente diferentes, aproximaciones y paralelización que pueden llevar a diferencias pequeñas en los resultados. #Pueden cambiar algoritmos, precisión u orden de operaciones; compara las métricas de interés.
+~Porque cuML está en fase experimental y aún no ha sido validado.
+~Porque scikit‑learn usa siempre doble precisión (float64) y cuML solo simple precisión (float32).
+~Por un bug conocido en la conversión de datos entre CPU y GPU.
+}
+
+::UD3-04-APL-02::Si tienes un dataset moderado (10 000 filas × 50 columnas) y quieres decidir entre scikit‑learn y cuML, ¿qué factor puede hacer que cuML no sea la mejor opción? {
+=El overhead de transferencia de datos CPU→GPU puede superar la ganancia de velocidad en datasets pequeños; conviene medir el tiempo total (incluida la transferencia). #Mide de extremo a extremo: transferir datos puede costar más que lo que se ahorra en cálculo.
+~cuML nunca es recomendable para menos de 1 millón de filas.
+~scikit‑learn siempre será más rápido en cualquier tamaño de datos.
+~Los modelos de cuML no soportan datasets con menos de 100 columnas.
+}
+
+::UD3-04-APL-03::Al migrar un Pipeline de scikit‑learn a cuML, ¿qué componente suele ser el más problemático de sustituir directamente?::Antes de migrar un pipeline de CPU a GPU, ¿qué comprobarías? {
+=Compatibilidad de cada transformador y estimador, formatos de entrada y puntos de transferencia. #Revisa la compatibilidad paso a paso, con la versión y las entradas de tu entorno.
+~Solo que coincidan los nombres de los métodos.
+~Solo que haya una GPU disponible.
+}
+
+::UD3-04-APL-04::¿Qué diseño permite comparar mejor el tiempo de CPU y GPU? {
+=Medir con la misma partición y métrica, repetir y declarar si se incluyen calentamiento y transferencias. #Separa arranque y transferencias del tiempo de cálculo y usa la misma partición y métrica.
+~Cronometrar una sola llamada distinta en cada equipo.
+~Cronometrar GPU sin esperar a que termine el cálculo y CPU hasta el final.
+}

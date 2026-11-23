@@ -1,5 +1,14 @@
 # Instrucciones de trabajo del repositorio PIA
 
+## Día a día (bóveda compartida)
+
+El trabajo diario vive en `../00-dia-a-dia/`, fuera de este repositorio: `HOY.md`, `TAREAS.md`, `POR-DONDE-VAMOS.md`, `DIARIO-2026-11.md` y `CORRECCIONES.md`. Léelo al empezar la sesión y antes de tocar material del módulo.
+
+- Esa carpeta **se sincroniza con Syncthing**, no con Unison: escritorio de casa, móvil y portátil del instituto escriben sobre los mismos ficheros. Verifica lo que guardas, no renombres para ordenar y no borres un `*.sync-conflict-*` sin compararlo antes.
+- Anota allí el avance real (qué se impartió, dónde se quedó el grupo, qué quedó a medias) y marca `TAREAS.md` en el mismo turno.
+- **Cualquier cambio que afecte a la bóveda se refleja en el momento**, no al cerrar: si se crea o cambia un guion, se toma una decisión de planificación, se mueve una fecha, se corrige una entrega o cambia el siguiente paso de una unidad, se actualizan `POR-DONDE-VAMOS.md`, `TAREAS.md` y, si es una sesión dada, `DIARIO-2026-11.md`. Una bóveda atrasada es peor que no tenerla.
+- La bóveda lleva solo la línea de estado. El detalle está en `HORIZONTE.md` y en `ESTADO_ACTUAL_Y_PENDIENTES.md`; si hay contradicción, mandan esos dos.
+
 ## Hoja de ruta obligatoria
 
 `ESTADO_ACTUAL_Y_PENDIENTES.md` es la hoja de ruta local del repositorio.

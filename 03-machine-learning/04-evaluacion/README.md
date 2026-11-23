@@ -1,12 +1,23 @@
 # Evaluación — UD3 Machine Learning
 
-Esta carpeta reúne los instrumentos de evaluación de la unidad: cuestionario GIFT de comprensión teórica y rúbricas para las prácticas de laboratorio y el capstone.
+Esta carpeta reúne cuestionarios GIFT de repaso y rúbricas para las prácticas de laboratorio y el capstone.
 
 ## Camino rápido
 
 1. Completa las prácticas indicadas por el profesorado (Lab1, Lab2, Lab3 o Midterm Capstone).
 2. Revisa la rúbrica correspondiente antes de entregar.
-3. Realiza el cuestionario GIFT si el profesorado lo activa en Moodle.
+3. Realiza los cuestionarios que el profesorado active en Moodle.
+
+## Repaso por tramos
+
+Los cuestionarios nuevos combinan **fundamentos** (`BASE`) y **aplicación** (`APL`) sin duplicar actividades. Cada pregunta tiene retroalimentación. Se proponen como refuerzo, sin peso en la nota; los dos últimos se reservan hasta trabajar sus contenidos.
+
+| Banco GIFT | Cuándo usarlo |
+| --- | --- |
+| `01-crisp-dm-primeros-modelos.gift` | Tras Titanic y Ames: fases, fuga de datos, referencia, matriz de confusión y MAE. |
+| `02-construccion-datasets.gift` | Tras vuelos y meteorología: procedencia, claves y comprobación de la unión. |
+| `03-scikit-learn.gift` | Más adelante: pipelines, validación cruzada y selección de hiperparámetros. |
+| `04-cuml.gift` | Tras la comparación CPU/GPU: transferencias, métricas y tiempos comparables. |
 
 ## Instrumentos disponibles
 

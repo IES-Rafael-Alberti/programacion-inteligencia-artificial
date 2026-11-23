@@ -1,0 +1,68 @@
+::UD3-03-BASE-01::¿Cuál es la principal ventaja de usar un Pipeline de scikit‑learn frente a aplicar transformadores y modelos por separado? {
+=Evita fuga de datos porque el ajuste de transformadores se produce solo sobre los datos de entrenamiento dentro de cada fold de validación cruzada. #Encapsular el preprocesado y pasarlo a validación cruzada permite reajustarlo solo con la parte de entrenamiento de cada partición.
+~Permite omitir la división train/test.
+~Reduce la memoria necesaria para almacenar los datos.
+~Elimina la necesidad de escalar o codificar variables categóricas.
+}
+
+::UD3-03-BASE-02::¿En qué consiste la validación cruzada (cross‑validation) y para qué se usa principalmente? {
+=Dividir repetidamente el conjunto de entrenamiento en folds, entrenar en un subconjunto y evaluar en el restante, para obtener una estimación más robusta del rendimiento del modelo. #Cada partición aporta una medida con ejemplos no usados en ese ajuste.
+~Separar definitivamente datos de entrenamiento y prueba para la evaluación final.
+~Entrenar el mismo modelo en todos los folds y promediar los parámetros.
+~Generar múltiples modelos independientes para ensamblar sus predicciones.
+}
+
+::UD3-03-BASE-03::¿Qué diferencia hay entre `GridSearchCV` y `RandomizedSearchCV`? {
+=GridSearchCV prueba todas las combinaciones posibles de hiperparámetros en una cuadrícula; RandomizedSearchCV muestrea un número limitado de combinaciones aleatorias dentro de los rangos especificados. #La cuadrícula enumera candidatos prefijados; la búsqueda aleatoria muestrea un presupuesto de candidatos.
+~GridSearchCV usa solo los valores por defecto de cada hiperparámetro; RandomizedSearchCV prueba combinaciones aleatorias sin rangos.
+~Ambos son idénticos, solo cambia el nombre por razones históricas.
+~RandomizedSearchCV siempre es más preciso porque prueba más combinaciones.
+}
+
+::UD3-03-BASE-04::¿Por qué es importante ajustar hiperparámetros con validación cruzada interna (dentro del conjunto de entrenamiento) y no con el conjunto de test? {
+=Para no contaminar la evaluación final: el conjunto de test debe permanecer completamente aislado hasta el momento de reportar el rendimiento definitivo. #Usar prueba para elegir hiperparámetros rompe su función de evaluación final.
+~Porque el conjunto de test suele ser demasiado grande y ralentizaría la búsqueda.
+~Porque los modelos no pueden evaluarse en datos no vistos durante la búsqueda.
+~Porque la validación cruzada requiere siempre todos los datos, sin distinción train/test.
+}
+
+::UD3-03-BASE-05::En un Pipeline, ¿qué método se debe llamar para entrenar todos los pasos (transformadores y estimador final) con los datos de entrenamiento? {
+=`.fit(X_train, y_train)`. #El ajuste del pipeline ejecuta los pasos en orden y entrena el estimador final.
+~`.transform(X_train)`.
+~`.predict(X_test)`.
+~`.score(X_train, y_train)`.
+}
+
+::UD3-03-APL-01::Si construyes un Pipeline con `StandardScaler` seguido de `LogisticRegression`, ¿qué ocurre cuando llamas a `.predict(X_new)` sobre datos nuevos? {
+=Los datos nuevos se escalan con los parámetros (media, desviación) aprendidos durante el `.fit()` del entrenamiento, luego se pasa al modelo para obtener predicciones. #La predicción reutiliza parámetros aprendidos: no reajusta el escalador.
+~Se reescala X_new con sus propias estadísticas (media y desviación de X_new) antes de predecir.
+~El Pipeline ignora el StandardScaler para datos nuevos porque ya conoce las escalas originales.
+~No se puede predecir sobre datos nuevos si el Pipeline tiene transformadores.
+}
+
+::UD3-03-APL-02::¿Qué métrica de evaluación es más adecuada cuando las clases están desbalanceadas (ej. 95 % negativas, 5 % positivas)? {
+=Recall, precisión, F1‑score y matriz de confusión; el accuracy puede ser engañoso. #La matriz de confusión y el recall de la clase positiva revelan errores que la exactitud puede ocultar.
+~Solo accuracy, porque es la métrica más común.
+~El R², que mide la varianza explicada.
+~El error absoluto medio (MAE) aplicado a las probabilidades predichas.
+}
+
+::UD3-03-APL-03::Al usar `GridSearchCV` con un Pipeline que incluye `SelectKBest`, ¿sobre qué conjunto de datos se ejecuta la selección de características? {
+=Sobre cada fold de entrenamiento interno de la validación cruzada, para evitar fuga de información del fold de validación. #El selector se ajusta de nuevo con cada parte de entrenamiento interna.
+~Sobre todo el conjunto de entrenamiento antes de dividir en folds.
+~Sobre el conjunto de test para elegir las mejores características globalmente.
+~Sobre los datos completos (train+test) para maximizar la información disponible.
+}
+
+::UD3-03-APL-04::¿Cómo se accede al mejor modelo encontrado después de ejecutar `GridSearchCV` con `refit` activado? {
+=Con el atributo `.best_estimator_`. #Este atributo está disponible cuando la búsqueda reajusta el estimador elegido.
+~Con `.best_score_`, que devuelve solo la puntuación pero no el modelo.
+~El mejor modelo se almacena automáticamente en una variable global llamada `best_model`.
+~GridSearchCV no guarda el mejor modelo; hay que reentrenarlo manualmente con los hiperparámetros óptimos.
+}
+
+::UD3-03-APL-05::Si después de ajustar un Pipeline con `GridSearchCV` obtienes un rendimiento mucho peor en el conjunto de test que en la validación cruzada, ¿cuál es la causa más probable?::Si la puntuación en prueba es mucho peor que en validación cruzada, ¿qué conclusión se sostiene? {
+=Hay que investigar: una diferencia puede deberse a sobreajuste, fuga en validación o cambios en los datos. #Una diferencia no basta para diagnosticar la causa: comprueba particiones, distribución y posible fuga.
+~Demuestra que scikit-learn tiene un fallo.
+~Demuestra que basta con usar el conjunto de prueba para seleccionar el modelo.
+}

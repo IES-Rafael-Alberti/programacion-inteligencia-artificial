@@ -1,0 +1,47 @@
+::UD3-01-BASE-01::¿Para qué sirve CRISP-DM? {
+=Para organizar, justificar y revisar las decisiones de un proyecto de datos. #Las fases sirven de guía y se puede volver atrás.
+~Para escoger el modelo automáticamente.
+~Para fijar un orden que nunca se revisa.
+}
+
+::UD3-01-BASE-02::¿En qué fase comprobamos qué columnas tenemos y cuántas edades faltan en Titanic? {
+=Comprensión de los datos. #Explorar el contenido y la calidad precede a decidir cómo transformar.
+~Modelado.
+~Despliegue.
+}
+
+::UD3-01-BASE-03::¿Con qué datos se ajusta el imputador de edades? {
+=Solo con entrenamiento. #En prueba solo se aplica la mediana ya aprendida.
+~Con todos antes de dividir.
+~Con la prueba por separado.
+}
+
+::UD3-01-BASE-04::¿Qué aprende la referencia mayoritaria de Titanic? {
+=Qué clase es la más frecuente en entrenamiento. #La referencia no aprende de las características.
+~Qué edad predice mejor la supervivencia.
+~La clase más frecuente en el conjunto de prueba.
+}
+
+::UD3-01-APL-01::En Titanic se predice supervivencia para una persona que no sobrevivió. Si sobrevivir es la clase positiva, ¿qué error es? {
+=Un falso positivo. #La predicción es positiva, pero el resultado real es negativo.
+~Un falso negativo.
+~Un verdadero positivo.
+}
+
+::UD3-01-APL-02::En Ames falta el tipo de garaje porque la vivienda no tiene garaje, pero en otra falta la medida del frente. ¿Qué decisión refleja esa diferencia? {
+=Registrar sin garaje como categoría e imputar la medida desconocida usando entrenamiento. #Una ausencia estructural tiene un significado distinto de una medida desconocida.
+~Eliminar ambas viviendas automáticamente.
+~Sustituir ambas ausencias por cero.
+}
+
+::UD3-01-APL-03::En Ames el MAE es de 27 500 dólares. ¿Cómo se interpreta? {
+=La diferencia absoluta entre precio real y predicho promedia 27 500 dólares en las viviendas evaluadas. #El MAE mide magnitud media, no signo ni error individual.
+~Todas las viviendas se desvían exactamente 27 500 dólares.
+~El modelo sobreestima de media el precio en 27 500 dólares.
+}
+
+::UD3-01-APL-04::Al evaluar, descubres que una variable solo estaría disponible después del desenlace. ¿Qué harías? {
+=Volver a revisar los datos disponibles y replantear el modelo sin esa variable. #CRISP-DM es iterativo. Una variable del futuro provoca fuga.
+~Conservarla porque mejora la métrica.
+~Ocultarla del informe pero mantenerla en el modelo.
+}

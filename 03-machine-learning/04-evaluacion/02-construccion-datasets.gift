@@ -1,0 +1,35 @@
+::UD3-02-BASE-01::En la tabla final de vuelos y meteorología, ¿qué representa una fila? {
+=Un vuelo programado con los datos meteorológicos que correspondan. #La unidad de observación se define antes de unir.
+~Un aeropuerto.
+~Una observación meteorológica, independientemente de los vuelos.
+}
+
+::UD3-02-BASE-02::¿Qué información permite volver a obtener los datos de partida? {
+=Fuente, versión o fecha de obtención, condiciones de uso y filtros aplicados. #La procedencia permite auditar y repetir la preparación.
+~Solo el tamaño de los archivos.
+~Solo el nombre de la tabla final.
+}
+
+::UD3-02-BASE-03::¿Qué debe aclarar el diccionario de datos para la columna de temperatura? {
+=Qué temperatura mide, en qué unidades y de qué fuente procede. #Sin unidad, un valor en Fahrenheit podría interpretarse como Celsius.
+~El orden de llegada de cada vuelo.
+~Solo si se guardó en CSV o Parquet.
+}
+
+::UD3-02-APL-01::¿Por qué se unen vuelos y meteorología por aeropuerto y hora, y no solo por hora? {
+=Porque dos aeropuertos pueden tener observaciones distintas en la misma hora. #La clave compuesta identifica la estación y el momento; se comprueba que es única en meteorología.
+~Porque una hora nunca se repite entre vuelos.
+~Porque el aeropuerto ya identifica una única observación meteorológica.
+}
+
+::UD3-02-APL-02::Dos vuelos tienen temperatura nula: uno tiene indicador left_only y el otro both. ¿Qué diferencia hay? {
+=El primero no encontró fila meteorológica; el segundo sí encontró una, pero sin medida de temperatura. #El indicador comprueba el resultado de la unión, no si cada medida está presente.
+~Los dos encontraron una fila con temperatura cero.
+~Los dos quedaron sin correspondencia.
+}
+
+::UD3-02-APL-03::Tras la unión aparecen más filas que vuelos de entrada. Si queríamos una fila por vuelo, ¿qué revisarías primero? {
+=Si hay más de una observación meteorológica por aeropuerto y hora. #Una clave repetida a la derecha puede multiplicar vuelos; se valida la cardinalidad antes de unir.
+~Si el fichero de salida se guardó en CSV.
+~Si deben rellenarse los retrasos nulos con cero.
+}

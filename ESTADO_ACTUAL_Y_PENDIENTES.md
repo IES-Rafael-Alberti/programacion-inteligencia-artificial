@@ -1,7 +1,55 @@
 # Estado actual y pendientes — PIA 2026-2027
 
-**Fecha de snapshot:** 2026-11-19
+**Fecha de snapshot:** 2026-11-23
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**
+
+## Recogida de entregas Moodle — 23/11/2026
+
+- [x] **UD1:** comparadas las hojas offline actuales con las del 08–09/11. **No hay entregas nuevas** de las cinco tareas; solo cambian los contadores de retraso de quien no entrega y los comentarios de feedback publicados en EDA. Hojas nuevas en `01-fundamentos-python/99-profesor/00-entregas-y-correcciones/*/originales/consulta-20261123/`.
+- [x] **UD2 y UD3:** descargadas las 17 tareas con entregas que no tenían captura local (16 de UD2 y «Primer clasificador: Titanic» de UD3), con **308 archivos originales** además de las hojas e inventarios. Cada tarea tiene su carpeta `99-profesor/correcciones/<tarea>/` con `originales/hoja-actual-20261123.csv` y `capturas-moodle/<marca-UTC>/`, todo verificado por SHA-256. No se ha extraído ni ejecutado código del alumnado. Caso especial: una entrega de los seguimientos venía agrupada en cuatro carpetas y Moodle solo mostraba «12 archivos»; se descargó aparte y se completó su inventario (26 → 38 archivos en esa tarea).
+- [x] **Hojas de calificación offline activadas:** faltaban en Tarea 02 (`460885`), Tarea 03 (`460887`), Tarea 04 (`460890`) y Tarea 06 (`491507`). Se activaron replicando el formulario completo y cambiando solo `assignfeedback_offline_enabled`; verificado antes/después que no cambian fechas, nota máxima, visibilidad ni tipo de envío, y sin enviar aviso de actualización de contenido. Evidencias en `02-tratamiento-datos/99-profesor/correcciones/<tarea>/evidencias/`. Tras activarlas se descargaron sus hojas y originales.
+- [x] **Resumen de entregas:** `02-tratamiento-datos/99-profesor/correcciones/RESUMEN_ENTREGAS_2026-11-23.md` y `03-machine-learning/99-profesor/correcciones/RESUMEN_ENTREGAS_2026-11-23.md`, con entregas, fechas, retrasos, archivos, escala y ausencias por tarea.
+- [x] **Tarea 06 (`491507`):** máximo cambiado de **100 a 10**, sin enviar aviso de contenido. Verificados el importador y la nueva hoja offline, con 20 filas sin nota. Se conservan ambas hojas y la evidencia antes/después. Criterio docente: máximo 10 para calificaciones numéricas.
+- [ ] **Escalas de seguimiento:** «Hazlo tú — pandas» (`454552`) usa IN/SU/BI/NT/SB y «Hazlo tú — seaborn» (`470527`) usa No apto/Apto. Sin cambios en estas actividades; confirmar criterio antes de corregirlas.
+- [x] **Entregas en equipo:** detectadas por archivos idénticos. Titanic II: cinco personas comparten el ZIP de DuckDB y tres el material de cuDF; la ficha de DuckDB **no declara integrantes** y la de Polars sí, e incluye a una persona sin entrega individual. También hay archivos compartidos en «Hazlo tú — matplotlib» y Titanic I. Documentado en `02-tratamiento-datos/99-profesor/correcciones/NOTAS_ENTREGAS_EQUIPO_2026-11-23.md`. No se atribuyen entregas de equipo sin confirmar.
+- [ ] **Corrección local iniciada por Tareas 01–05:** 96 entregas conciliadas con las hojas offline sobre 10; originales verificados. Primera propuesta piloto de Tarea 01 en `02-tratamiento-datos/99-profesor/correcciones/tarea-01-conocer-los-datos/revision-local-2026-11-23/`. Continuar el lote y separar propuestas de notas validadas. No publicar en Moodle.
+- [ ] **Titanic II:** se puede valorar una vez el material idéntico como entrega común; el docente confirmará los equipos antes de atribuir las propuestas a personas.
+- [ ] Sigue pendiente la validación docente de las 58 propuestas de UD1 y la concreción de la rúbrica de NumPy/EDA.
+
+
+## Próxima clase de UD3 — CRISP-DM y creación de datasets
+
+- El profesor confirma que se vio `05a-marco-crisp-dm.md`; queda por precisar el resto del avance. El primer clasificador ya se presentó, pero no se cuenta como ejecutado por el alumnado.
+- **Cambio de plan para la sesión de 180 min:** guiones independientes en `03-machine-learning/99-profesor/`: `04-GUION_CRISP_DM_TITANIC.md` (45 min), `05-GUION_CRISP_DM_AMES.md` (35 min) y `06-GUION_CONSTRUIR_DATASET_VUELOS_METEO.md` (85 min), más 15 min de descanso y margen. El guion anterior de 2 h queda como referencia.
+- Cuaderno `03-machine-learning/02-ejemplos/02-bloque2-scikitlearn-modelos-basicos.ipynb` actualizado y ejecutado con `ud3`: 05/05a/05b junto al código, Titanic y Ames en recorridos independientes y con CSV locales. Titanic: referencia 61,5 %, logística 77,1 % en la partición de ejemplo. Ames: MAE de 62 576 a 27 508 USD, diferenciando la ausencia de garaje y la medida desconocida de la fachada. GridSearch queda como ampliación. Películas se reserva al Lab1; no cambia la práctica ya distribuida del primer clasificador.
+- **Vuelos y meteorología:** cuaderno `03-machine-learning/02-ejemplos/08-construir-dataset-vuelos-meteo.ipynb` ejecutado con `ud3` con los dos CSV reales, sin llamadas de red. Unión validada: 17 111 vuelos, 1 484 observaciones meteorológicas y 30 vuelos sin correspondencia; exporta CSV y manifiesto sin sobrescribir las entradas. Cuaderno, ambos CSV, fuentes y regeneración en el repositorio del alumnado desde `3b974a00`.
+- **Moodle UD3:** publicados como recursos, no como tareas evaluables: Lab1 Películas (498926, visible), Lab2 Meteorológico (498927, oculto) y Lab3 Dataset Propio (498929, oculto). Sin cambios de entregas ni calificador. Evidencia privada en `03-machine-learning/99-profesor/moodle-recursos/evidencias-ud3-labs-20261122.json`.
+- [x] **Cuestionarios:** importadas y verificadas 32 preguntas de los cuatro GIFT de `03-machine-learning/04-evaluacion/` en las actividades Moodle ya existentes, todas con calificación máxima 0: CRISP-DM y primeros modelos (499029, 8, visible), Construcción de datasets (499030, 6, visible), scikit-learn (499031, 10, oculto) y cuML (499033, 8, oculto). No se tocó Bank Marketing: sigue sin actividad publicada y sus dos entradas mal agrupadas en el banco por defecto siguen pendientes de revisión.
+- [x] **Publicación en GitHub del alumnado (23/11, `3b974a00`):** cuadernos CRISP-DM (Titanic/Ames) y vuelos/meteorología con sus dos CSV, guía de AWS Academy y panorama de herramientas de ciencia de datos y ML. No incluye guiones, bancos GIFT, entregas ni correcciones. `mkdocs build --strict` superado y ejemplos verificados con `ud3`.
+- **Antes de clase:** confirmar el acceso del alumnado al `train.csv` de Ames en Kaggle (el cuaderno enlaza la fuente; el CSV no se publica) y registrar después el avance por cada guion. No se han cambiado recursos en Moodle en esta operación.
+
+## Cursos de AWS Academy para el alumnado — 2026-11-22
+
+- [x] Creado `00-recursos-comunes/CURSOS-AWS-ACADEMY-ALUMNADO.md`: documento para el alumnado con la invitación (Canvas/Instructure, revisar spam, app *Canvas Student*), el Learner Lab como entorno libre y el curso principal del módulo (Machine Learning Foundations), con los opcionales en una línea cada uno.
+- Equivalentes: `SBD/00-recursos-comunes/CURSOS-AWS-ACADEMY-ALUMNADO.md` (Data Engineering) y `DWES/00-recursos-comunes/CURSOS-AWS-ACADEMY-ALUMNADO.md` (Cloud Developing).
+- Decisión: al alumnado se le apunta al **Learner Lab + un curso troncal por módulo**; el resto solo si lo piden.
+- Pendiente: enviar las invitaciones. Recordar que las de cuentas suspendidas se rechazaron y hay que reenviarlas.
+
+## Bóveda del día a día y sincronización — 2026-11-22
+
+- [x] `AGENTS.md` del repositorio: sección «Día a día (bóveda compartida)» que obliga a leer `../00-dia-a-dia/` al empezar la sesión, con el aviso de que esa carpeta va por **Syncthing** (tres equipos, conflictos) y que manda `HORIZONTE.md` si hay contradicción. El mismo bloque está en `SBD/AGENTS.md` y en `DWES/AGENTS.md` (creado ahora: el módulo no tenía).
+- [x] `00-dia-a-dia/README.md`: sección «Nota para el agente» con las reglas de escritura en carpeta sincronizada.
+- Pendiente: portátil del instituto (`INSTALAR-SYNCTHING-PORTATIL.sh`) y excluir `00-dia-a-dia` de Unison en los dos equipos.
+
+## Guía nube/local y cursos de AWS Academy — 2026-11-21
+
+- [x] Creado `00-planificación/GUIA_NUBE-LOCAL-Y-CURSOS-AWS-ACADEMY.md`: equivalencias entre servicios de AWS y herramientas locales (con enlaces y con lo que se pierde en cada caso), convención de marcado `[NUBE]` / `[AMBOS]` / `[LOCAL]` para guiones y prácticas, y cursos recomendados de AWS Academy para PIA (Machine Learning Foundations como troncal, Generative AI Foundations, NLP) y para SBD (Data Engineering y Cloud Data Pipeline Builder).
+- Copia espejo en `SBD/00-planificacion/`: si se modifica una, hay que copiar a la otra.
+- [x] **Decisión:** Azure queda descartado para prácticas de aula; no hay equivalente usable a AWS Academy Learner Lab y las licencias por *partner* no se han podido activar en ningún intento.
+- [x] Creado `00-planificación/REUTILIZACION_MATERIAL_25-26_UD5.md`: inventario valorado de UD5 (33 ficheros ya copiados en `05-cloud-mlops/`, idénticos a 25-26), con dependencia de nube, recomendación por fichero y los restos de la carpeta antigua `UD5/` (dos cuestionarios `.gift`, notebooks de Hopsworks). Equivalente de SBD: `SBD/00-planificacion/REUTILIZACION_MATERIAL_25-26_UD2.md`.
+- **Decisión confirmada:** la convención `[NUBE]`/`[AMBOS]`/`[LOCAL]` se aplica **solo a los guiones nuevos**, no se reescribe lo ya impartido.
+- [x] Creado `HORIZONTE.md` en la raíz del módulo (equivalente en `SBD/HORIZONTE.md`): vista rápida de visto / inmediato / más tarde, con enlaces relativos a cada material y a las reformas pendientes de UD5. Es un índice de consulta rápida, no sustituye a esta hoja de ruta.
+- Pendiente: al desarrollar UD5, usar el inventario como punto de partida y resolver los duplicados señalados (`chuleta_contenedores.md` es C++, no Docker).
 
 ## Consolidación y publicación selectiva — 2026-11-17
 

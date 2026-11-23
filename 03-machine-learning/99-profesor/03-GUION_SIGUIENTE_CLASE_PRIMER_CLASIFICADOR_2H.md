@@ -1,6 +1,6 @@
 # Siguiente clase — FAQ breve, repaso de entornos y primer clasificador (2 h)
 
-> Plan vigente tras la clase del 17/11/2026, para la siguiente sesión de 120 min.
+> Plan anterior de 120 min, conservado como referencia. Para la próxima sesión, consultar `HORIZONTE.md` y los guiones breves de UD3.
 > Orden acordado: cierre breve del FAQ → Pixi → Conda → primer clasificador.
 > No hay que terminar todo el FAQ en el aula: lo restante queda como trabajo autónomo.
 

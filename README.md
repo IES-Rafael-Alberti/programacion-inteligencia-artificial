@@ -6,6 +6,8 @@ Material público del módulo **Programación de Inteligencia Artificial (PIA)**
 
 Centralizar el material del módulo en una estructura navegable por unidades, separando teoría, ejemplos, prácticas, evaluación y recursos de apoyo.
 
+Recursos transversales: [acceso a AWS Academy y Learner Lab](00-recursos-comunes/CURSOS-AWS-ACADEMY-ALUMNADO.md) y [panorama de herramientas de ciencia de datos y ML](herramientas-ciencia-datos-ml-empresas-investigacion.md).
+
 La reorganización parte principalmente del curso 2025-2026, con rescates selectivos del curso 2024-2025 y documentación nueva para UD7 y el proyecto integrado. El curso está **operativamente terminado / semicerrado**: es utilizable en el aula y solo quedan validaciones externas o mejoras que aconseje su uso real.
 
 ## Mapa de directorios
