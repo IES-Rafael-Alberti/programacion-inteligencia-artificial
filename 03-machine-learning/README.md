@@ -13,12 +13,13 @@ Guías de ML con scikit-learn y CuML (capítulos 00-04), preparación de datos, 
 
 ### Ejemplos (`02-ejemplos/`)
 - `01-bloque1-pandas-eda-visualizacion.ipynb` — Repaso Pandas, EDA y visualización
-- `02-bloque2-scikitlearn-modelos-basicos.ipynb` — Repaso Scikit-Learn; pendiente de revisión, no ejecutar completo como entrada.
+- `02-bloque2-scikitlearn-modelos-basicos.ipynb` — CRISP-DM con Titanic (clasificación, CSV incluido) y Ames (regresión, `train.csv` de Kaggle por separado). Ejecuta la celda de preparación y el bloque que vayas a trabajar con el entorno `ud3`.
 - `03-bloque3-pycaret-modelado-automatico.ipynb` — Repaso PyCaret
 - `04-cuml-vs-sklearn-demo.ipynb` — Comparativa CuML vs Scikit-Learn
 - `05-hopsworks-feature-store.ipynb` — Feature Store con Hopsworks
 - `06-openmeteo-clima.ipynb` — Demo OpenMeteo
 - `07-fastapi-servidor-clima.ipynb` — Servidor FastAPI
+- `08-construir-dataset-vuelos-meteo.ipynb` — Práctica de unión y validación de datos. Usa los dos CSV incluidos en [`datos-vuelos-meteo/`](02-ejemplos/datos-vuelos-meteo/README.md) y no requiere conectarse a Internet.
 - `fastapi/` — Ejemplo FastAPI con Docker
 - `streamlit/` — Ejemplo Streamlit
 - `scripts/` — Scripts auxiliares
