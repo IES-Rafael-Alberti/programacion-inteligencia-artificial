@@ -1,6 +1,6 @@
 # Horizonte — Programación de Inteligencia Artificial
 
-**Actualizado:** 21/11/2026.
+**Actualizado:** 23/11/2026.
 
 Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lejos. El detalle largo está en [ESTADO_ACTUAL_Y_PENDIENTES.md](ESTADO_ACTUAL_Y_PENDIENTES.md); la nota de la clase anterior y la siguiente, en [NOTAS_PROXIMA_SESION.md](NOTAS_PROXIMA_SESION.md).
 
@@ -10,19 +10,16 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 
 **UD2 — Tratamiento de datos. Cerrada.** pandas, Matplotlib, Seaborn y Plotly, EDA guiado, Polars y DuckDB. Guiones en [02-tratamiento-datos/99-profesor/](02-tratamiento-datos/99-profesor/).
 
-**UD3 — Machine Learning. En curso (última sesión, 17/11).** Actividad de motores terminada y presentada, CRISP-DM y preparación de datos para ML trabajados, FAQ de pandas casi completo. El primer clasificador del Titanic está **presentado pero sin ejecutar** por el alumnado.
+**UD3 — Machine Learning. En curso (última sesión, 23/11).** Se vieron CRISP-DM con Titanic (clasificación) y Ames (regresión), y la unión de vuelos con meteorología. Se publicaron el cuaderno 08 y los datos en Moodle y se presentó Lab1 Películas. No consta hasta dónde ejecutó cada pareja.
 
 ## 2. Inmediato
 
-**Siguiente sesión (3 h): aplicar CRISP-DM y construir un dataset.** Tres guiones breves, con tiempos relativos a cada bloque; no repetir el FAQ ni convertir los entornos en un bloque de clase.
+**Martes 24/11 (120 min):** 40 min de métricas e ingeniería de características y 80 min de Lab1 Películas.
 
-1. [CRISP-DM con Titanic (45 min)](03-machine-learning/99-profesor/04-GUION_CRISP_DM_TITANIC.md): clasificación, preparación y evaluación.
-2. [CRISP-DM con Ames (35 min)](03-machine-learning/99-profesor/05-GUION_CRISP_DM_AMES.md): regresión y tratamiento de ausentes. Usa el mismo cuaderno, pero no depende de los resultados de Titanic.
-3. [Construir un dataset (85 min)](03-machine-learning/99-profesor/06-GUION_CONSTRUIR_DATASET_VUELOS_METEO.md): caso de vuelos y meteorología para aplicar la guía 06; las películas quedan para el laboratorio del alumnado.
+1. **0–40:** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` — pocas métricas, fuga de información y una transformación temporal. Abrir `03-machine-learning/01-teoria/05c-medidas-de-error.md` y `03-machine-learning/02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb` (§1–5). `05d-ingenieria-de-caracteristicas.md` es apoyo.
+2. **40–120:** `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` — trabajo por parejas con el ZIP de Moodle. Si fallan las claves o la red, no detener a toda la clase ni dar por ejecutadas las consultas.
 
-**Encaje en las 3 h:** 0–45 Titanic · 45–80 Ames · 80–90 descanso · 90–175 vuelos y meteorología · 175–180 margen y registro.
-
-El guion de 2 h queda como referencia, no como plan activo. Los recorridos de clase no sustituyen ni modifican la práctica del primer clasificador ya distribuida.
+Los guiones 04–06 del lunes quedan como referencia, no como plan inmediato. Selección de variables (`05e` y cuaderno `10`) queda fuera del martes. Las métricas se retomarán con más amplitud al llegar a Deep Learning. No cambian actividades ni entregas.
 - **Antes de clase:** descargar del correo y archivar las presentaciones de la actividad de motores; siguen sin descargar ni corregir.
 
 ## 3. Después, dentro de UD3

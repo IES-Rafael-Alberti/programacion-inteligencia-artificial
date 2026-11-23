@@ -17,16 +17,20 @@
 - [ ] Sigue pendiente la validación docente de las 58 propuestas de UD1 y la concreción de la rúbrica de NumPy/EDA.
 
 
-## Próxima clase de UD3 — CRISP-DM y creación de datasets
+## Clase de UD3 del 24/11 — Métricas, características y Lab1
 
-- El profesor confirma que se vio `05a-marco-crisp-dm.md`; queda por precisar el resto del avance. El primer clasificador ya se presentó, pero no se cuenta como ejecutado por el alumnado.
-- **Cambio de plan para la sesión de 180 min:** guiones independientes en `03-machine-learning/99-profesor/`: `04-GUION_CRISP_DM_TITANIC.md` (45 min), `05-GUION_CRISP_DM_AMES.md` (35 min) y `06-GUION_CONSTRUIR_DATASET_VUELOS_METEO.md` (85 min), más 15 min de descanso y margen. El guion anterior de 2 h queda como referencia.
+- [x] **Plan de 120 min:** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` (0–40; guía 05c, 05d de consulta, cuaderno 09 hasta §5) y `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` (40–120; parejas con el ZIP de Moodle). Selección (05e/10) y ampliación de evaluación fuera de esta sesión; retomar métricas en UD4.
+- [ ] **En el aula:** confirmar disponibilidad del 09 para las parejas; si no, proyección y comprobación breve. Registrar por separado el punto alcanzado en el 09 y en Lab1. No se crean entregas ni se hacen cambios en Moodle con este plan.
+
+## Sesión de UD3 del 23/11 — CRISP-DM y creación de datasets
+
+- [x] **Vistos**, según el diario del 23/11, los guiones `04-GUION_CRISP_DM_TITANIC.md`, `05-GUION_CRISP_DM_AMES.md` y `06-GUION_CONSTRUIR_DATASET_VUELOS_METEO.md` (180 min previstos con descansos). Se publicó el cuaderno 08 con sus CSV y se presentó Lab1. No consta la ejecución por parejas. El primer clasificador ya se había presentado; no se da por ejecutado por todo el grupo.
 - Cuaderno `03-machine-learning/02-ejemplos/02-bloque2-scikitlearn-modelos-basicos.ipynb` actualizado y ejecutado con `ud3`: 05/05a/05b junto al código, Titanic y Ames en recorridos independientes y con CSV locales. Titanic: referencia 61,5 %, logística 77,1 % en la partición de ejemplo. Ames: MAE de 62 576 a 27 508 USD, diferenciando la ausencia de garaje y la medida desconocida de la fachada. GridSearch queda como ampliación. Películas se reserva al Lab1; no cambia la práctica ya distribuida del primer clasificador.
 - **Vuelos y meteorología:** cuaderno `03-machine-learning/02-ejemplos/08-construir-dataset-vuelos-meteo.ipynb` ejecutado con `ud3` con los dos CSV reales, sin llamadas de red. Unión validada: 17 111 vuelos, 1 484 observaciones meteorológicas y 30 vuelos sin correspondencia; exporta CSV y manifiesto sin sobrescribir las entradas. Cuaderno, ambos CSV, fuentes y regeneración en el repositorio del alumnado desde `3b974a00`.
 - **Moodle UD3:** publicados como recursos, no como tareas evaluables: Lab1 Películas (498926, visible), Lab2 Meteorológico (498927, oculto) y Lab3 Dataset Propio (498929, oculto). Sin cambios de entregas ni calificador. Evidencia privada en `03-machine-learning/99-profesor/moodle-recursos/evidencias-ud3-labs-20261122.json`.
 - [x] **Cuestionarios:** importadas y verificadas 32 preguntas de los cuatro GIFT de `03-machine-learning/04-evaluacion/` en las actividades Moodle ya existentes, todas con calificación máxima 0: CRISP-DM y primeros modelos (499029, 8, visible), Construcción de datasets (499030, 6, visible), scikit-learn (499031, 10, oculto) y cuML (499033, 8, oculto). No se tocó Bank Marketing: sigue sin actividad publicada y sus dos entradas mal agrupadas en el banco por defecto siguen pendientes de revisión.
 - [x] **Publicación en GitHub del alumnado (23/11, `3b974a00`):** cuadernos CRISP-DM (Titanic/Ames) y vuelos/meteorología con sus dos CSV, guía de AWS Academy y panorama de herramientas de ciencia de datos y ML. No incluye guiones, bancos GIFT, entregas ni correcciones. `mkdocs build --strict` superado y ejemplos verificados con `ud3`.
-- **Antes de clase:** confirmar el acceso del alumnado al `train.csv` de Ames en Kaggle (el cuaderno enlaza la fuente; el CSV no se publica) y registrar después el avance por cada guion. No se han cambiado recursos en Moodle en esta operación.
+- **Si se vuelve a practicar Ames:** confirmar el acceso del alumnado al `train.csv` de Kaggle (el cuaderno enlaza la fuente; el CSV no se publica).
 
 ## Cursos de AWS Academy para el alumnado — 2026-11-22
 
