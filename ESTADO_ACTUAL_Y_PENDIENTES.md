@@ -19,6 +19,8 @@
 
 ## Clase de UD3 del 24/11 — Métricas, características y Lab1
 
+- [x] **Cotejo del 24/11:** `origin/main` ya apunta a `18a6229e`, con las guías 05c/05d y el cuaderno 09 idénticos al docente. No se necesita otra publicación. Pendiente registrar el avance real en clase; 05e/10 siguen reservados hasta confirmar el acceso a Ames.
+
 - [x] **Plan de 120 min:** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` (0–40; guía 05c, 05d de consulta, cuaderno 09 hasta §5) y `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` (40–120; parejas con el ZIP de Moodle). Selección (05e/10) y ampliación de evaluación fuera de esta sesión; retomar métricas en UD4.
 - [x] **Copia de alumnado del 24/11 (`18a6229e`):** guías de métricas e ingeniería (05c/05d) e índice, cuaderno 09 con los CSV de vuelos ya versionados, aclaraciones de los cuadernos 02/08 (sin cambios de código) y las dos guías de Lab1, idénticas al ZIP de Moodle. Excluidos guiones docentes, selección de variables (05e/10), correcciones y archivos de trabajo. Verificados el build estricto del portal, el cuaderno 09 completo sin red y las tres pruebas locales de Lab1. Sin cambios en Moodle.
 - [ ] **En el aula:** confirmar que las parejas actualizaron su copia del repositorio para abrir el 09; si no, proyección y comprobación breve. Registrar por separado el punto alcanzado en el 09 y en Lab1. No se crean entregas con este plan.
