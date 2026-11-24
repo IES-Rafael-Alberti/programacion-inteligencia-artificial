@@ -19,9 +19,9 @@
 
 ## UD3 — avance del 24/11 y continuación del 25/11
 
-- [x] Creada la microdemostración `03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb`, con revelación tras elegir A/B. Ejecutada en `ud2` desde `02-ejemplos` y en carpeta plana con el CSV, sin salidas guardadas. Con el mismo test cronológico (25–31 de enero, 3 686 vuelos), añadir `arr_delay` sube F1 de 0,415 a 0,763 y exactitud equilibrada de 0,619 a 0,880. Lista en local, no publicada.
+- [x] Creada la microdemostración `03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb`, con revelación tras elegir A/B. Ejecutada en `ud2` desde `02-ejemplos` y en carpeta plana con el CSV, sin salidas guardadas. Con el mismo test cronológico (25–31 de enero, 3 686 vuelos), añadir `arr_delay` sube F1 de 0,415 a 0,763 y exactitud equilibrada de 0,619 a 0,880.
 - **Siguiente paso (25/11):** retomar con los cuadernos autónomos 11/12 de Moodle y proyectar el 13 durante 5–10 min, sin entrega nueva. Comprobar que el equipo de aula tiene el 13 y su CSV, y confirmar dónde quedó Lab1. El recorrido breve está en `HORIZONTE.md` y `HOY.md`; no hay un guion específico para la continuación.
-- [ ] **Moodle:** el profesor subirá el cuaderno 13 desde el otro ordenador a UD03 → Ejemplos → `02-ejemplos`. El CSV de vuelos ya está publicado.
+- [x] **Moodle:** cuaderno 13 publicado en UD03 → Ejemplos (495027) → `02-ejemplos`. Descarga de 5 966 B verificada por SHA-256 (`b594a2b4…f7dd1a`). Carpeta visible; no se resubió el CSV ni se modificaron otros archivos o actividades.
 
 - [x] **Avance comunicado:** 05d vista aproximadamente hasta la mitad, con bastantes ausencias por una charla. No se da por ejecutado el cuaderno 09 ni por iniciado Lab1. Anotado en el diario de la bóveda.
 - [x] **Apoyo para la recuperación:** añadido al cuaderno 09 un glosario de columnas y un antes/después con tres horas; validado con `nbformat`, sin tocar código. Creado `03-machine-learning/99-profesor/FAQ_CODIFICACION_ESCALADO_DESBALANCEO.md` como referencia docente.

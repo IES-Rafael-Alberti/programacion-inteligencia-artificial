@@ -22,7 +22,7 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 - **12 — [Clases desbalanceadas](03-machine-learning/02-ejemplos/12-clases-desbalanceadas.ipynb):** comparar el modelo sin ponderar con pesos de clase, submuestreo y sobremuestreo solo en entrenamiento.
 - **Vuelos:** dejar el conjunto completo como aplicación posterior. El cuaderno 09 ya incluye un glosario de columnas y un antes/después con tres horas de ejemplo.
 - **Uso en clase:** trabajo autónomo con explicación integrada en los cuadernos, sin exposición previa larga. Para responder dudas, usar el [FAQ docente](03-machine-learning/99-profesor/FAQ_CODIFICACION_ESCALADO_DESBALANCEO.md).
-- **Demostración docente — [13: Fuga con vuelos reales](03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb), 5–10 min:** enseñar primero la tabla y pedir que elijan A o B; revelar después qué columna conoce B. Usa solo el CSV de vuelos del 08. No está en Moodle.
+- **Demostración — [13: Fuga con vuelos reales](03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb), 5–10 min:** enseñar primero la tabla y pedir que elijan A o B; revelar después qué columna conoce B. Disponible para el alumnado en Moodle → UD03 → Ejemplos → `02-ejemplos`; usa el CSV de vuelos ya publicado, sin entrega.
 - **Guiones:** no hay un guion específico para la continuación. Conservar el 07 como referencia del plan anterior; recurrir al 08 si procede retomar Lab1, después de confirmar dónde quedaron las parejas.
 
 **Plan original del martes 24/11 (120 min; no equivale a avance impartido):** 40 min de métricas e ingeniería de características y 80 min de Lab1 Películas.
