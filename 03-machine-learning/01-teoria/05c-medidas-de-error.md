@@ -64,7 +64,7 @@ positivo, un muerto predicho como superviviente. No son errores intercambiables.
 | **Precisión** | `TP/(TP+FP)` | el falso positivo es caro (marcar una compra legítima como fraude) |
 | **Exhaustividad** (*recall*) | `TP/(TP+FN)` | el falso negativo es caro (no detectar una enfermedad) |
 | **Especificidad** | `TN/(TN+FP)` | interesa descartar bien los negativos |
-| **F1** | `2PR/(P+R)` | se necesita un equilibrio y no hay preferencia clara |
+| **F1** | `2 × precisión × exhaustividad / (precisión + exhaustividad)` | resume ambas métricas con su media armónica |
 | **Exactitud equilibrada** | media del *recall* por clase | hay desbalanceo y quieres que todas las clases cuenten igual |
 
 El desbalanceo es la trampa principal: con un 90 % de negativos, un modelo que
@@ -101,18 +101,41 @@ Las dos curvas resumen ese recorrido:
   Es cómoda y fácil de comparar, pero **optimista con desbalanceo fuerte**,
   porque la tasa de falsos positivos se diluye entre muchos negativos.
 - **Curva precisión-exhaustividad (PR)**: precisión frente a exhaustividad.
-  Su área, la **precisión promedio** (`average_precision_score`, AP), es más
-  informativa cuando la clase positiva es minoritaria o cuando lo que importa
-  es acertar al decir «positivo».
+  La **precisión promedio** (AP) resume esa curva ponderando la precisión por
+  los incrementos de exhaustividad; no equivale necesariamente al área
+  calculada con trapecios. Es útil cuando la clase positiva es minoritaria.
 
 AUC y AP no son intercambiables: dos modelos pueden tener la misma AUC y un AP
 muy distinto. Si la clase positiva es rara, informa AP; si el problema está
 equilibrado y quieres una medida global, AUC es razonable.
 
-Un aviso más: una probabilidad estimada no es una certeza ni está
-necesariamente calibrada. Un modelo puede ordenar bien y dar probabilidades
-exageradas; si la decisión depende del valor de la probabilidad, hay que
-comprobarlo.
+### Calibrar probabilidades: ¿qué significa un 80 %?
+
+Si el modelo asigna alrededor de un **80 % de probabilidad de retraso** a un
+grupo de vuelos, esperaríamos que aproximadamente **8 de cada 10** se retrasaran.
+Si solo se retrasan 5 de cada 10, el modelo sobreestima el riesgo en ese grupo.
+La calibración compara probabilidades con frecuencias observadas, no garantiza
+el desenlace de un vuelo concreto.
+
+- **Ordenar** responde a «¿qué vuelos tienen más riesgo?». El ROC-AUC mide la
+  capacidad de distinguir unos casos de otros a partir de sus puntuaciones.
+- **Calibrar** responde a «¿es fiable ese 80 %?». Un modelo puede ordenar bien
+  y aun así dar probabilidades demasiado altas.
+- **Elegir un umbral** responde a «¿a partir de qué riesgo lanzamos un aviso?».
+  Cambiar el umbral no corrige las probabilidades.
+
+**Cómo comprobarlo.** Agrupa las predicciones por rangos y compara, para cada
+grupo, la probabilidad media predicha con la fracción de positivos observada.
+En un **diagrama de calibración**, una curva cerca de la diagonal indica
+concordancia. Revisa cuántos casos hay en cada rango: con pocos ejemplos, la
+frecuencia observada puede fluctuar mucho. La **puntuación de Brier** (media del
+error cuadrático entre la probabilidad y la etiqueta 0/1) complementa el gráfico;
+cuanto menor, mejor, pero no mide solo calibración.
+
+**Cómo ajustarla.** Si hace falta, aprende una corrección en datos que el
+modelo base no haya usado para entrenar, o con predicciones fuera de pliegue
+dentro del conjunto de entrenamiento. Compara luego el modelo original y el
+calibrado en un test que no haya intervenido en el ajuste ni en la selección.
 
 ## 5. Regresión: magnitud del error
 
