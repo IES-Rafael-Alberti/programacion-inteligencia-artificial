@@ -17,11 +17,22 @@
 - [ ] Sigue pendiente la validación docente de las 58 propuestas de UD1 y la concreción de la rúbrica de NumPy/EDA.
 
 
-## Clase de UD3 del 24/11 — Métricas, características y Lab1
+## UD3 — avance del 24/11 y continuación del 25/11
 
-- [x] **Cotejo del 24/11:** `origin/main` ya apunta a `18a6229e`, con las guías 05c/05d y el cuaderno 09 idénticos al docente. No se necesita otra publicación. Pendiente registrar el avance real en clase; 05e/10 siguen reservados hasta confirmar el acceso a Ames.
+- [x] Creada la microdemostración `03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb`, con revelación tras elegir A/B. Ejecutada en `ud2` desde `02-ejemplos` y en carpeta plana con el CSV, sin salidas guardadas. Con el mismo test cronológico (25–31 de enero, 3 686 vuelos), añadir `arr_delay` sube F1 de 0,415 a 0,763 y exactitud equilibrada de 0,619 a 0,880. Lista en local, no publicada.
+- **Siguiente paso (25/11):** retomar con los cuadernos autónomos 11/12 de Moodle y proyectar el 13 durante 5–10 min, sin entrega nueva. Comprobar que el equipo de aula tiene el 13 y su CSV, y confirmar dónde quedó Lab1. El recorrido breve está en `HORIZONTE.md` y `HOY.md`; no hay un guion específico para la continuación.
+- [ ] **Moodle:** el profesor subirá el cuaderno 13 desde el otro ordenador a UD03 → Ejemplos → `02-ejemplos`. El CSV de vuelos ya está publicado.
 
-- [x] **Plan de 120 min:** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` (0–40; guía 05c, 05d de consulta, cuaderno 09 hasta §5) y `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` (40–120; parejas con el ZIP de Moodle). Selección (05e/10) y ampliación de evaluación fuera de esta sesión; retomar métricas en UD4.
+- [x] **Avance comunicado:** 05d vista aproximadamente hasta la mitad, con bastantes ausencias por una charla. No se da por ejecutado el cuaderno 09 ni por iniciado Lab1. Anotado en el diario de la bóveda.
+- [x] **Apoyo para la recuperación:** añadido al cuaderno 09 un glosario de columnas y un antes/después con tres horas; validado con `nbformat`, sin tocar código. Creado `03-machine-learning/99-profesor/FAQ_CODIFICACION_ESCALADO_DESBALANCEO.md` como referencia docente.
+- [x] Cuadernos autónomos 11 (codificación y escalado) y 12 (desbalanceo) en `03-machine-learning/02-ejemplos/`: ejecutados íntegramente en `ud2` sin avisos, guardados sin salidas y publicados en Moodle junto al 09 actualizado. Descargas comprobadas por SHA-256. FAQ solo docente. Sin entrega nueva.
+
+- [x] **Guía 05c:** incorporado un apartado de calibración tras las curvas ROC y PR, con ejemplo de vuelos, diagrama de calibración y puntuación de Brier. Fórmula de F1 con nombres completos y distinción entre AP y área trapezoidal de PR. Versión publicada y verificada en Moodle el 24/11.
+
+- **Exportación selectiva de la continuación:** para el repositorio del alumnado, guías y cuadernos de uso directo: 05c y 09 actualizados, más 11/12. La 05d ya coincide con la copia pública. El 13 y el FAQ se conservan como material docente; 05e/10 siguen reservados hasta confirmar el acceso del alumnado a Ames.
+- [x] **Moodle, materiales del 24/11:** añadidos 05d en «Documentación de la Unidad 03» y 09 en «Ejemplos → 02-ejemplos»; ambas descargas coinciden por SHA-256 con los archivos locales. 05c ya coincidía. Los cuadernos 02 y 08 están presentes en versiones anteriores; no se sustituyeron en este cotejo de ausencias.
+
+- [x] **Plan original del 24/11 (120 min, no equivale a lo impartido):** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` (0–40; guía 05c, 05d de consulta, cuaderno 09 hasta §5) y `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` (40–120; parejas con el ZIP de Moodle). Selección (05e/10) y ampliación de evaluación fuera de esa sesión; retomar métricas en UD4.
 - [x] **Copia de alumnado del 24/11 (`18a6229e`):** guías de métricas e ingeniería (05c/05d) e índice, cuaderno 09 con los CSV de vuelos ya versionados, aclaraciones de los cuadernos 02/08 (sin cambios de código) y las dos guías de Lab1, idénticas al ZIP de Moodle. Excluidos guiones docentes, selección de variables (05e/10), correcciones y archivos de trabajo. Verificados el build estricto del portal, el cuaderno 09 completo sin red y las tres pruebas locales de Lab1. Sin cambios en Moodle.
 - [ ] **En el aula:** confirmar que las parejas actualizaron su copia del repositorio para abrir el 09; si no, proyección y comprobación breve. Registrar por separado el punto alcanzado en el 09 y en Lab1. No se crean entregas con este plan.
 

@@ -1,8 +1,8 @@
 # Horizonte — Programación de Inteligencia Artificial
 
-**Actualizado:** 23/11/2026.
+**Actualizado:** 24/11/2026.
 
-Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lejos. El detalle largo está en [ESTADO_ACTUAL_Y_PENDIENTES.md](ESTADO_ACTUAL_Y_PENDIENTES.md); la nota de la clase anterior y la siguiente, en [NOTAS_PROXIMA_SESION.md](NOTAS_PROXIMA_SESION.md).
+Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lejos. El detalle está en [ESTADO_ACTUAL_Y_PENDIENTES.md](ESTADO_ACTUAL_Y_PENDIENTES.md); el avance real se anota en `../00-dia-a-dia/DIARIO-2026-11.md`. [NOTAS_PROXIMA_SESION.md](NOTAS_PROXIMA_SESION.md) conserva una sesión de octubre.
 
 ## 1. Visto
 
@@ -14,7 +14,18 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 
 ## 2. Inmediato
 
-**Martes 24/11 (120 min):** 40 min de métricas e ingeniería de características y 80 min de Lab1 Películas.
+**Avance del 24/11:** vista aproximadamente la mitad de 05d. Hubo bastantes ausencias por una charla; no consta hasta dónde se ejecutó el cuaderno 09 ni si se inició Lab1. Retomar con un microejercicio guiado, propuesto sin entrega nueva, antes de volver a los vuelos.
+
+**Continuación del miércoles 25/11 — material listo:**
+
+- **11 — [Codificación y escalado](03-machine-learning/02-ejemplos/11-codificacion-y-escalado.ipynb):** one-hot, ordinal, frecuencia, codificación por objetivo y comparación de escaladores con un valor extremo. Embeddings como adelanto de UD4.
+- **12 — [Clases desbalanceadas](03-machine-learning/02-ejemplos/12-clases-desbalanceadas.ipynb):** comparar el modelo sin ponderar con pesos de clase, submuestreo y sobremuestreo solo en entrenamiento.
+- **Vuelos:** dejar el conjunto completo como aplicación posterior. El cuaderno 09 ya incluye un glosario de columnas y un antes/después con tres horas de ejemplo.
+- **Uso en clase:** trabajo autónomo con explicación integrada en los cuadernos, sin exposición previa larga. Para responder dudas, usar el [FAQ docente](03-machine-learning/99-profesor/FAQ_CODIFICACION_ESCALADO_DESBALANCEO.md).
+- **Demostración docente — [13: Fuga con vuelos reales](03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb), 5–10 min:** enseñar primero la tabla y pedir que elijan A o B; revelar después qué columna conoce B. Usa solo el CSV de vuelos del 08. No está en Moodle.
+- **Guiones:** no hay un guion específico para la continuación. Conservar el 07 como referencia del plan anterior; recurrir al 08 si procede retomar Lab1, después de confirmar dónde quedaron las parejas.
+
+**Plan original del martes 24/11 (120 min; no equivale a avance impartido):** 40 min de métricas e ingeniería de características y 80 min de Lab1 Películas.
 
 1. **0–40:** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` — pocas métricas, fuga de información y una transformación temporal. Abrir `03-machine-learning/01-teoria/05c-medidas-de-error.md` y `03-machine-learning/02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb` (§1–5). `05d-ingenieria-de-caracteristicas.md` es apoyo.
 2. **40–120:** `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` — trabajo por parejas con el ZIP de Moodle. Si fallan las claves o la red, no detener a toda la clase ni dar por ejecutadas las consultas.
