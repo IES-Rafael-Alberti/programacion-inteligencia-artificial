@@ -16,6 +16,8 @@ Documentación de apoyo para la unidad de Machine Learning con scikit-learn y Cu
 | 05b | Primeros clasificadores: referencia y regresión logística | `05b-primeros-clasificadores.md` |
 | 05c | Medidas de error en clasificación y regresión | [Guía](05c-medidas-de-error.md) |
 | 05d | Ingeniería de características | [Guía](05d-ingenieria-de-caracteristicas.md) · [Cuaderno de vuelos en el repositorio](https://github.com/IES-Rafael-Alberti/programacion-inteligencia-artificial/blob/main/03-machine-learning/02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb) |
+| 05e | Selección de variables | [Guía](05e-seleccion-de-variables.md) |
+| 05f | Ruta de trabajo con datos: del EDA a la evaluación | [Guía](05f-ruta-trabajo-con-datos.md) |
 | 06 | Guía de creación de datasets propios | `06-guia-creacion-datasets-propios.md` |
 | 07 | Referencia de datasets de películas | `07-referencia-datasets-peliculas.md` |
 | 08 | Guía dataset películas — qué hacer | `08-guia-dataset-peliculas-que-hacer.md` |
