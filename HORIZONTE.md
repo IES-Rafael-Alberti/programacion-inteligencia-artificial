@@ -22,7 +22,7 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 
 09, 10 y 13 quedan para repaso. 05d se vio aproximadamente hasta la mitad el 24/11. El siguiente paso es cotejar materiales y cuestionarios en Moodle.
 
-**Repositorio del alumnado (`c2c120b7`):** publicadas la ruta 05f y la comparativa AutoML como referencia para más adelante. La ruta remite a Moodle para los cuadernos 10 y 13. Los guiones y la planificación quedan en el repositorio docente.
+**Repositorio del alumnado (`31ff9d8f`):** disponibles la ruta 05f, la comparativa AutoML, el cuaderno 13 y el enunciado 10–13. La ruta enlaza al 13 en el repositorio y remite a Moodle para el 10. Los guiones y la planificación quedan en el repositorio docente.
 
 **Lab1 Películas:** presentado; el 25/11 aún no había arrancado oficialmente en clase. Parte del alumnado ya trabajaba por su cuenta. Guion 08 disponible si se retoma; falta confirmar el avance de las parejas.
 
