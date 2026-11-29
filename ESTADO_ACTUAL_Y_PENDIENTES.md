@@ -29,13 +29,26 @@
 - [ ] Sigue pendiente la validación docente de las 58 propuestas de UD1 y la concreción de la rúbrica de NumPy/EDA.
 
 
-## UD3 — avance del 24/11 y continuación del 25/11
+## UD3 — avance confirmado el 29/11 y siguientes pasos
+
+- [x] **Confirmación docente del 29/11 (sin fecha exacta de impartición):** el cuaderno 09 se ejecutó, el 10 se vio y se hizo la demo de fuga del 13. Quedan como repaso autónomo, no como bloques de clase. No implica que todo el alumnado ejecutara los tres ni que tenga acceso a Kaggle.
+- [ ] **Por impartir (reparto aprobado):** lunes 30/11 (180 min), 11/12 y ruta de consulta para trabajar con datos; martes 1/12 (120 min), 03/04; miércoles 2/12 (120 min), 06→05→07.
+- [x] **Guion del lunes:** `03-machine-learning/99-profesor/09-GUION_PREPARACION_DATOS_CODIFICACION_DESBALANCEO.md` (180 min). Hoja del alumnado `03-machine-learning/01-teoria/05f-ruta-trabajo-con-datos.md`, con guías y cuadernos por paso. 09/10/13 quedan para consulta, sin alterar la tarea existente.
+- [x] **Guion del martes:** `03-machine-learning/99-profesor/10-GUION_AUTOML_PYCARET_Y_CUML.md` (120 min). PyCaret aislado con respaldo probado sin red; para el 04 se comprobó en `ud3` el tramo CPU de regresión logística (exactitud 0,965), sin importar RAPIDS ni descargar California Housing.
+- [ ] **Antes del martes:** comprobar el intérprete PyCaret en el aula y el acceso a `diamond` o usar el respaldo probado; comprobar RAPIDS y dispositivo si se pretende ejecutar GPU.
+- [x] **Guion del miércoles:** `03-machine-learning/99-profesor/11-GUION_OPENMETEO_HOPSWORKS_FASTAPI.md` (120 min). Hopsworks, solo demo con cuenta y entorno verificados; FastAPI local sirve datos, no predicciones.
+- [ ] **Antes del miércoles:** comprobar en ejecución el tramo Open-Meteo → CSV → FastAPI, preparar CSV local de respaldo y alinear rutas de los cuadernos 05/06/07; verificar Hopsworks solo si se va a mostrar en directo. El guion se revisó por lectura; no se instalaron dependencias ni se contactó con servicios.
+- [ ] **Siguiente fase: Moodle.** Cotejar los materiales de los tres guiones (incluida la nueva ruta 05f) y los cuestionarios de UD3 con lo que ya existe y está visible; reutilizar antes de crear y completar lo que falte. Aún no se ha modificado Moodle en esta fase.
+
+- [x] Creada en Moodle UD3 «Cuadernos 10–13: ejecución y conclusiones» (504246): un ZIP, sin fecha límite fijada, sin adjuntar CSV. Enunciado `03-machine-learning/03-practicas/entrega-cuadernos-10-13.md`, descarga verificada por SHA-256. Reabierta la configuración: máximo 10 puntos y «Hoja de calificaciones sin conexión» activada. Criterio para nuevas tareas: usar ambos ajustes.
+- **Distribución de datos en Moodle:** según indicación docente, los datasets descargables que se puedan redistribuir y se publiquen aparte de las entregas van en **General → Datasets**, accesibles sin desplegar la unidad. No duplicar ni mover archivos ya publicados sin comprobar antes su ubicación y referencias.
 
 - [x] Creada la microdemostración `03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb`, con revelación tras elegir A/B. Ejecutada en `ud2` desde `02-ejemplos` y en carpeta plana con el CSV, sin salidas guardadas. Con el mismo test cronológico (25–31 de enero, 3 686 vuelos), añadir `arr_delay` sube F1 de 0,415 a 0,763 y exactitud equilibrada de 0,619 a 0,880.
-- **Siguiente paso (25/11):** retomar con los cuadernos autónomos 11/12 de Moodle y proyectar el 13 durante 5–10 min, sin entrega nueva. Comprobar que el equipo de aula tiene el 13 y su CSV, y confirmar dónde quedó Lab1. El recorrido breve está en `HORIZONTE.md` y `HOY.md`; no hay un guion específico para la continuación.
+- [x] **Estado de Lab1 confirmado el 25/11:** presentado, pero aún sin arranque oficial en clase. Parte del alumnado ya trabaja por su cuenta; no consta hasta dónde ha llegado.
+- [ ] **Tarea 10–13:** confirmar si se presentó y concretar el plazo. El 13 ya se proyectó; su ejecución individual sigue siendo parte del enunciado existente. No consta un avance de Lab1 posterior a la confirmación del 25/11; el guion 08 queda disponible, no asignado aún a la semana.
 - [x] **Moodle:** cuaderno 13 publicado en UD03 → Ejemplos (495027) → `02-ejemplos`. Descarga de 5 966 B verificada por SHA-256 (`b594a2b4…f7dd1a`). Carpeta visible; no se resubió el CSV ni se modificaron otros archivos o actividades.
 
-- [x] **Avance comunicado:** 05d vista aproximadamente hasta la mitad, con bastantes ausencias por una charla. No se da por ejecutado el cuaderno 09 ni por iniciado Lab1. Anotado en el diario de la bóveda.
+- [x] **Avance del 24/11:** 05d vista aproximadamente hasta la mitad, con bastantes ausencias por una charla. El diario no fijó ese día el alcance del 09; la ejecución se confirmó el 29/11.
 - [x] **Apoyo para la recuperación:** añadido al cuaderno 09 un glosario de columnas y un antes/después con tres horas; validado con `nbformat`, sin tocar código. Creado `03-machine-learning/99-profesor/FAQ_CODIFICACION_ESCALADO_DESBALANCEO.md` como referencia docente.
 - [x] Cuadernos autónomos 11 (codificación y escalado) y 12 (desbalanceo) en `03-machine-learning/02-ejemplos/`: ejecutados íntegramente en `ud2` sin avisos, guardados sin salidas y publicados en Moodle junto al 09 actualizado. Descargas comprobadas por SHA-256. FAQ solo docente. Sin entrega nueva.
 
@@ -46,7 +59,7 @@
 
 - [x] **Plan original del 24/11 (120 min, no equivale a lo impartido):** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` (0–40; guía 05c, 05d de consulta, cuaderno 09 hasta §5) y `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` (40–120; parejas con el ZIP de Moodle). Selección (05e/10) y ampliación de evaluación fuera de esa sesión; retomar métricas en UD4.
 - [x] **Copia de alumnado del 24/11 (`18a6229e`):** guías de métricas e ingeniería (05c/05d) e índice, cuaderno 09 con los CSV de vuelos ya versionados, aclaraciones de los cuadernos 02/08 (sin cambios de código) y las dos guías de Lab1, idénticas al ZIP de Moodle. Excluidos guiones docentes, selección de variables (05e/10), correcciones y archivos de trabajo. Verificados el build estricto del portal, el cuaderno 09 completo sin red y las tres pruebas locales de Lab1. Sin cambios en Moodle.
-- [ ] **En el aula:** confirmar que las parejas actualizaron su copia del repositorio para abrir el 09; si no, proyección y comprobación breve. Registrar por separado el punto alcanzado en el 09 y en Lab1. No se crean entregas con este plan.
+- [ ] **En Lab1, cuando se retome:** registrar el punto alcanzado por cada pareja. No se crea una entrega nueva.
 
 ## Sesión de UD3 del 23/11 — CRISP-DM y creación de datasets
 
@@ -370,7 +383,11 @@
 - [x] PyCaret era el cuello de botella por quedar atrasado en versiones de Python (3.11, NumPy <1.27). Motivo de las nuevas opciones: tener herramientas al día con Python 3.12+ sin depender de un solo camino.
 - [x] Reparto previsto: **en clase** se verá una parte (a concretar cuando se prepare el bloque; los candidatos más alineados con el flujo manual de scikit-learn se enseñan en clase; el resto queda como **autoaprendizaje optativo**). La comparación automático vs manual (pipelines de scikit-learn) sigue siendo el eje docente.
 - [ ] Añadir al `pixi.toml` un entorno con AutoGluon (soporta Python 3.10–3.13) y la dependencia Optuna para el flujo manual, cuando se prepare el bloque de AutoML de UD3. Revisar tamaños/dependencias antes de componer el entorno.
-- Siguiente paso: al preparar P2/UD3, diseñar el reparto concreto clase vs autoaprendizaje, actualizar material/guión y validar los entornos en el `pixi.toml`.
+- [x] **Comprobación del 29/11:** existe el entorno Pixi aislado `ud3-pycaret` en este equipo: Python 3.11.15, PyCaret 3.3.2, NumPy 1.26.4, pandas 2.1.4 y scikit-learn 1.4.2. Probados `setup` y `compare_models` (regresión lineal y Ridge, tres pliegues, MAE) sin red con `load_diabetes`; no se probó todavía la descarga `diamond` del cuaderno 03 ni el equipo de aula. No hay que definir otro entorno ni instalar PyCaret en `ud3`. AutoGluon y scikit-learn+Optuna siguen pendientes de preparar como alternativas, no como sustitución aprobada. FLAML conserva el carácter experimental.
+- [x] **Sesión posterior, sin fecha:** guion docente `03-machine-learning/99-profesor/12-GUION_COMPARAR_APIS_AUTOML.md`. Compara el flujo de PyCaret, FLAML, scikit-learn + Optuna y AutoGluon con el mismo `load_diabetes` del respaldo de PyCaret, particiones comunes y MAE. Distingue API y coste de uso de un benchmark; sin cambiar P2 ni el plan semanal.
+- [x] **Ejemplo común escrito:** `03-machine-learning/02-ejemplos/automl-comparativa/automl_comun.py` y `README.md`. Referencia trivial y cuatro ramas por separado; `load_diabetes` sin escalado global, validación para elegir y test reservado hasta `--test-final`. README con comandos y matriz de decisión. Sin cambios de dependencias ni publicación.
+- [x] **Validación parcial de la comparativa:** comprobada la revisión final sin red de la referencia (`ud3`), PyCaret (`ud3-pycaret`) y FLAML (`ud3-flaml`, búsqueda de 4 s). Las tres ramas produjeron MAE de validación y de test con `--test-final` (264/89/89 filas); no se interpretan las cifras como ranking.
+- [ ] **Pendiente para impartir:** disponer de entornos adecuados y ensayar Optuna y AutoGluon. No están instalados en los entornos comprobados.
 
 ## Convención: entregables con «entrega.md» — 2026-10-27
 

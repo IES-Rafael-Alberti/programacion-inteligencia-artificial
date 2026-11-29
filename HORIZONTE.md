@@ -1,6 +1,6 @@
 # Horizonte — Programación de Inteligencia Artificial
 
-**Actualizado:** 24/11/2026.
+**Actualizado:** 29/11/2026.
 
 Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lejos. El detalle está en [ESTADO_ACTUAL_Y_PENDIENTES.md](ESTADO_ACTUAL_Y_PENDIENTES.md); el avance real se anota en `../00-dia-a-dia/DIARIO-2026-11.md`. [NOTAS_PROXIMA_SESION.md](NOTAS_PROXIMA_SESION.md) conserva una sesión de octubre.
 
@@ -10,19 +10,29 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 
 **UD2 — Tratamiento de datos. Cerrada.** pandas, Matplotlib, Seaborn y Plotly, EDA guiado, Polars y DuckDB. Guiones en [02-tratamiento-datos/99-profesor/](02-tratamiento-datos/99-profesor/).
 
-**UD3 — Machine Learning. En curso (última sesión, 23/11).** Se vieron CRISP-DM con Titanic (clasificación) y Ames (regresión), y la unión de vuelos con meteorología. Se publicaron el cuaderno 08 y los datos en Moodle y se presentó Lab1 Películas. No consta hasta dónde ejecutó cada pareja.
+**UD3 — Machine Learning. En curso.** Se vieron CRISP-DM con Titanic y Ames, y la unión de vuelos con meteorología. El profesor confirma que se ejecutó el 09, se vio el 10 y se hizo la demo de fuga del 13.
 
 ## 2. Inmediato
 
-**Avance del 24/11:** vista aproximadamente la mitad de 05d. Hubo bastantes ausencias por una charla; no consta hasta dónde se ejecutó el cuaderno 09 ni si se inició Lab1. Retomar con un microejercicio guiado, propuesto sin entrega nueva, antes de volver a los vuelos.
+**Siguiente semana (30/11–2/12, guiones redactados):**
 
-**Continuación del miércoles 25/11 — material listo:**
+- **Lunes (3 h):** `03-machine-learning/99-profesor/09-GUION_PREPARACION_DATOS_CODIFICACION_DESBALANCEO.md`; 11/12 y [ruta de trabajo con datos](03-machine-learning/01-teoria/05f-ruta-trabajo-con-datos.md).
+- **Martes (2 h):** `03-machine-learning/99-profesor/10-GUION_AUTOML_PYCARET_Y_CUML.md`; 03/04, PyCaret aislado y tramo CPU del 04 comprobado. GPU condicionada a verificación de RAPIDS.
+- **Miércoles (2 h):** `03-machine-learning/99-profesor/11-GUION_OPENMETEO_HOPSWORKS_FASTAPI.md`; 06→05→07, obtención y servicio de datos; ensayo técnico pendiente.
+
+09, 10 y 13 quedan para repaso. 05d se vio aproximadamente hasta la mitad el 24/11. El siguiente paso es cotejar materiales y cuestionarios en Moodle.
+
+**Lab1 Películas:** presentado; el 25/11 aún no había arrancado oficialmente en clase. Parte del alumnado ya trabajaba por su cuenta. Guion 08 disponible si se retoma; falta confirmar el avance de las parejas.
+
+**Recursos disponibles de la continuación del 25/11:**
+
+- **Tarea en Moodle:** «Cuadernos 10–13: ejecución y conclusiones» (504246). Un ZIP con los cuatro cuadernos ejecutados y `conclusiones.md`; sobre 10 y con hoja de calificaciones sin conexión. Falta fijar el plazo.
 
 - **11 — [Codificación y escalado](03-machine-learning/02-ejemplos/11-codificacion-y-escalado.ipynb):** one-hot, ordinal, frecuencia, codificación por objetivo y comparación de escaladores con un valor extremo. Embeddings como adelanto de UD4.
 - **12 — [Clases desbalanceadas](03-machine-learning/02-ejemplos/12-clases-desbalanceadas.ipynb):** comparar el modelo sin ponderar con pesos de clase, submuestreo y sobremuestreo solo en entrenamiento.
-- **Vuelos:** dejar el conjunto completo como aplicación posterior. El cuaderno 09 ya incluye un glosario de columnas y un antes/después con tres horas de ejemplo.
+- **Vuelos:** el cuaderno 09 ya se ejecutó; tiene un glosario y un antes/después con tres horas para repasar.
 - **Uso en clase:** trabajo autónomo con explicación integrada en los cuadernos, sin exposición previa larga. Para responder dudas, usar el [FAQ docente](03-machine-learning/99-profesor/FAQ_CODIFICACION_ESCALADO_DESBALANCEO.md).
-- **Demostración — [13: Fuga con vuelos reales](03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb), 5–10 min:** enseñar primero la tabla y pedir que elijan A o B; revelar después qué columna conoce B. Disponible para el alumnado en Moodle → UD03 → Ejemplos → `02-ejemplos`; usa el CSV de vuelos ya publicado, sin entrega.
+- **Demostración ya realizada — [13: Fuga con vuelos reales](03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb):** disponible en Moodle → UD03 → Ejemplos → `02-ejemplos`; usa el CSV de vuelos ya publicado. La ejecución individual forma parte de la tarea 10–13.
 - **Guiones:** no hay un guion específico para la continuación. Conservar el 07 como referencia del plan anterior; recurrir al 08 si procede retomar Lab1, después de confirmar dónde quedaron las parejas.
 
 **Plan original del martes 24/11 (120 min; no equivale a avance impartido):** 40 min de métricas e ingeniería de características y 80 min de Lab1 Películas.
@@ -30,11 +40,12 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 1. **0–40:** `03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md` — pocas métricas, fuga de información y una transformación temporal. Abrir `03-machine-learning/01-teoria/05c-medidas-de-error.md` y `03-machine-learning/02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb` (§1–5). `05d-ingenieria-de-caracteristicas.md` es apoyo.
 2. **40–120:** `03-machine-learning/99-profesor/08-GUION_ARRANQUE_LAB1_PELICULAS.md` — trabajo por parejas con el ZIP de Moodle. Si fallan las claves o la red, no detener a toda la clase ni dar por ejecutadas las consultas.
 
-Los guiones 04–06 del lunes quedan como referencia, no como plan inmediato. Selección de variables (`05e` y cuaderno `10`) queda fuera del martes. Las métricas se retomarán con más amplitud al llegar a Deep Learning. No cambian actividades ni entregas.
+Los guiones 04–06 del lunes 23/11 quedan como referencia; no confundirlos con los cuadernos 03–07 pendientes. Selección de variables (05e y cuaderno 10) queda como consulta. Las métricas se retomarán con más amplitud al llegar a Deep Learning. No cambian actividades ni entregas.
 - **Antes de clase:** descargar del correo y archivar las presentaciones de la actividad de motores; siguen sin descargar ni corregir.
 
 ## 3. Después, dentro de UD3
 
+- **Comparativa AutoML (otra sesión, sin fecha):** PyCaret, FLAML, scikit-learn + Optuna y AutoGluon con el mismo caso de regresión. [Ejemplo y criterios de elección](03-machine-learning/02-ejemplos/automl-comparativa/README.md); guion docente `03-machine-learning/99-profesor/12-GUION_COMPARAR_APIS_AUTOML.md`. Referencia, PyCaret y FLAML probados sin red; Optuna y AutoGluon pendientes de entorno y ejecución. No sustituye la sesión del martes.
 - Modelado automático con PyCaret: [03-bloque3-pycaret-modelado-automatico.ipynb](03-machine-learning/02-ejemplos/03-bloque3-pycaret-modelado-automatico.ipynb)
 - GPU frente a CPU con cuML: [04-cuml-vs-sklearn-demo.ipynb](03-machine-learning/02-ejemplos/04-cuml-vs-sklearn-demo.ipynb)
 - Preparación de datos y marco CRISP-DM: [05-preparacion-datos-ml.md](03-machine-learning/01-teoria/05-preparacion-datos-ml.md), [05a-marco-crisp-dm.md](03-machine-learning/01-teoria/05a-marco-crisp-dm.md)
