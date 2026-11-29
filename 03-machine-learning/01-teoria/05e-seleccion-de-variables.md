@@ -45,7 +45,7 @@ to_drop = [column for column in upper.columns if any(upper[column] > 0.9)]
 `SelectKBest` aplica una función de puntuación y retiene las *k* mejores. Cada métrica supone una relación distinta con el objetivo:
 
 - **`chi2`**: solo para variables no negativas (frecuencias o conteos). Mide dependencia entre dos variables categóricas.
-- **`f_regression`**: test *F* de ANOVA, asume relación lineal. Rápido y útil como primer filtro.
+- **`f_regression`**: puntúa la asociación lineal de cada columna con un objetivo numérico mediante un estadístico F. Véase el ejemplo siguiente.
 - **`mutual_info_regression` / `mutual_info_classif`**: captura relaciones no lineales, sin asumir linealidad. Más lento, pero más general.
 
 ```python
@@ -58,13 +58,63 @@ X_selected = selector.fit_transform(X_train, y_train)
 
 **Límite**: miran cada variable por separado; pueden perder combinaciones que sí son útiles juntas.
 
+### 2.4. ¿Por qué quedan unas columnas y otras no? Un filtro lineal paso a paso
+
+Imagina que queremos predecir el precio de una vivienda:
+
+1. **Puntúa cada columna por separado.** Se calcula la correlación de Pearson
+   con el precio. Su signo indica la dirección; su magnitud indica cuánto se
+   aproxima la relación a una recta.
+2. **Convierte esa correlación en una puntuación F.** Para una columna no
+   constante, con `n > 2` y sin correlación perfecta, `F = (n − 2) × r² / (1 − r²)`,
+   donde `n` es el número de filas de entrenamiento y `r` la correlación.
+   Con las mismas filas, ordenar por F equivale a ordenar por `|r|`: una
+   correlación fuerte negativa puntúa igual que una positiva de igual magnitud.
+3. **Ordena y corta.** `SelectKBest` conserva las `k` columnas con mayor
+   puntuación. Si fijamos `k=2`, no está haciendo una prueba de significación
+   ni buscando automáticamente el mejor número de columnas.
+
+| Columna (correlaciones ilustrativas) | Correlación con el precio | F con 22 filas | ¿Se queda con `k=2`? |
+|---|---:|---:|---|
+| Superficie habitable | +0,80 | 35,56 | Sí |
+| Antigüedad | −0,60 | 11,25 | Sí |
+| Número de habitaciones | +0,10 | 0,20 | No |
+
+**No es una sentencia sobre la utilidad real.** Habitaciones podría ser útil
+en combinación con superficie. Si el precio dependiera de `(distancia − 10)²`,
+con distancias repartidas simétricamente alrededor de 10, la correlación lineal
+podría ser cero aun cuando la distancia determine el precio. Y dos columnas
+casi duplicadas pueden quedar arriba a la vez: el filtro no compara predictoras
+entre sí. Comprueba si seleccionar mejora el MAE en validación respecto a usar
+todas las columnas. Repite el cálculo del ranking dentro de cada pliegue de
+entrenamiento, nunca sobre el test.
+
 ## 3. Métodos embebidos (*embedded*): el modelo elige
 
 El algoritmo de aprendizaje lleva incorporado un mecanismo de selección. Dos ejemplos clásicos:
 
 ### 3.1. Regularización L1 (Lasso)
 
-`Lasso` pone una penalización en valor absoluto sobre los coeficientes. Al entrenar, algunos coeficientes se hacen exactamente cero; las variables correspondientes se descartan automáticamente.
+**¿Qué es regularizar?** Al ajustar un modelo, no buscamos solo que se
+equivoque poco en entrenamiento. También podemos penalizar soluciones que
+dependen de coeficientes muy grandes, para reducir el riesgo de sobreajuste.
+La regla de ajuste pasa de minimizar solo el error a minimizar
+`error de entrenamiento + alpha × penalización`. Con `alpha=0` desaparece la
+penalización; si `alpha` es demasiado alto, el modelo puede perder señales
+útiles y subajustar. Por eso se comprueba su efecto en validación.
+
+**¿Por qué Lasso puede seleccionar?** Lasso usa la suma de los valores
+absolutos de los coeficientes (L1). Puede dejar algunos exactamente a cero:
+esas columnas no contribuyen al modelo ajustado. Ridge penaliza la suma de
+cuadrados (L2) y suele reducir los coeficientes sin anularlos. Regularizar,
+por tanto, no significa necesariamente seleccionar.
+
+Por ejemplo, si ya tenemos la superficie habitable, el número de habitaciones
+puede añadir poca señal. Lasso podría anular su coeficiente, pero con
+predictoras muy correlacionadas la elección puede cambiar entre pliegues:
+un cero no demuestra que la variable sea inútil. Como se penalizan
+coeficientes, importan las unidades; en variables numéricas suele convenir
+escalar dentro del pipeline, sin ajustar el escalado en validación ni test.
 
 ```python
 from sklearn.linear_model import LassoCV
