@@ -19,7 +19,7 @@ lo acompaña. Usa los enlaces relativos para saltar rápido a la referencia.
 | Selección de variables | [`05e-seleccion-de-variables.md`](05e-seleccion-de-variables.md) | `10-seleccion-variables-ames.ipynb` (publicado en Moodle) | Ya visto en clase |
 | Codificación y escalado | [Ingeniería de características, §4–5](05d-ingenieria-de-caracteristicas.md) y esta guía, §6 | [`11-codificacion-y-escalado.ipynb`](../02-ejemplos/11-codificacion-y-escalado.ipynb) | Disponible |
 | Clases desbalanceadas | **Esta guía, §8** | [`12-clases-desbalanceadas.ipynb`](../02-ejemplos/12-clases-desbalanceadas.ipynb) | Disponible |
-| Fuga de datos | [`05d-ingenieria-de-caracteristicas.md`](05d-ingenieria-de-caracteristicas.md), §7 | `13-fuga-de-datos-vuelos.ipynb` (demo publicada en Moodle) | Demo ya hecha |
+| Fuga de datos | [`05d-ingenieria-de-caracteristicas.md`](05d-ingenieria-de-caracteristicas.md), §7 | [`13-fuga-de-datos-vuelos.ipynb`](../02-ejemplos/13-fuga-de-datos-vuelos.ipynb) | Demo ya hecha |
 
 **Para empezar sin buscar datos:** usa el [minicuaderno de EDA de UD2](../../02-tratamiento-datos/02-ejemplos/18_mini_eda_matplotlib_plotly.ipynb), que genera datos sintéticos si no encuentra su CSV. El cuaderno `01-bloque1-pandas-eda-visualizacion.ipynb` espera un `weather.csv` que no está en el repositorio; úsalo solo como referencia o adapta la carga a tus datos.
 
@@ -91,7 +91,7 @@ lo acompaña. Usa los enlaces relativos para saltar rápido a la referencia.
 - No dejar una copia del objetivo dentro de `X`.
 
 **Material:**
-- [`05-preparacion-datos-ml.md`](05-preparacion-datos-ml.md) y [cuaderno 02](../02-ejemplos/02-bloque2-scikitlearn-modelos-basicos.ipynb); el cuaderno 13 (demo publicada en Moodle) complementa la sección de fuga de datos.
+- [`05-preparacion-datos-ml.md`](05-preparacion-datos-ml.md) y [cuadernos 02](../02-ejemplos/02-bloque2-scikitlearn-modelos-basicos.ipynb) y [13](../02-ejemplos/13-fuga-de-datos-vuelos.ipynb).
 
 ## 5. Ingeniería de características
 
