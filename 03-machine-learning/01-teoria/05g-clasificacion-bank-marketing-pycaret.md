@@ -27,12 +27,12 @@ Hay **4 640 contrataciones (11,3 %)** y **36 548 no contrataciones (88,7 %)**. E
 2. **Separar una reserva que no intervenga en la selección.** La partición y los pliegues estratificados conservan aproximadamente la proporción de positivos. El preprocesado que aprende de los datos se ajusta dentro del flujo de PyCaret, con las filas de entrenamiento de cada pliegue. No se usa la reserva para ajustar transformaciones, elegir modelo o cambiar su umbral.
 3. **No confundir el ejercicio con una validación de campaña futura.** El CSV viene ordenado por fecha, pero el ejemplo hace una partición aleatoria estratificada para practicar la comparación. Para estimar rendimiento futuro convendría reservar un periodo posterior y, si existe un identificador fiable, evitar que los contactos del mismo cliente se repartan entre entrenamiento y prueba.
 
-## 4. Comparar dos modelos y leer la matriz
+## 4. Comparar familias de clasificadores y leer la matriz
 
 Abre `03-machine-learning/02-ejemplos/14-pycaret-clasificacion-bank-marketing.ipynb` con el entorno `ud3-pycaret`. El CSV debe estar disponible en `03-machine-learning/05-recursos/datos/bank-additional-full.csv` o junto al cuaderno. La copia local no está versionada; si no la tienes, la ficha de UCI identifica el fichero exacto.
 
 1. **`setup`** configura el objetivo binario, la partición estratificada y tres pliegues de entrenamiento. No cambiamos el balance de clases ni ajustamos el umbral.
-2. **`compare_models`** compara regresión logística y un árbol de decisión usando los mismos pliegues. Se elige el de mayor **F1 medio en validación cruzada** y se lee también el *recall*. No son todavía cifras de prueba.
+2. **`compare_models`** compara regresión logística, vecinos, naive Bayes, árbol, bosque aleatorio y LightGBM, con un clasificador trivial como referencia y los mismos pliegues para todos. Se elige el de mayor **F1 medio en validación cruzada** y se leen también la precisión y el *recall*. No son todavía cifras de prueba. Si interesa detectar más contrataciones, fíjate en el *recall* y en su coste en falsos positivos; no cambies el criterio al ver la reserva.
 3. **`predict_model`** predice en la reserva solo con el modelo elegido. Se calcula su F1, su *recall* y la matriz con `0 = no`, `1 = sí`. Filas: realidad. Columnas: predicción.
 
 | | Predice no (0) | Predice sí (1) |

@@ -1,5 +1,7 @@
 # Comparativa de APIs de AutoML sobre `load_diabetes`
 
+Antes de comparar herramientas, consulta [cuándo usar AutoML y cómo leer sus resultados](../../01-teoria/05i-casos-de-uso-automl.md).
+
 Script de referencia para explicar, en una misma sesión, cómo expresar el
 mismo protocolo antifuga con distintas herramientas de AutoML:
 

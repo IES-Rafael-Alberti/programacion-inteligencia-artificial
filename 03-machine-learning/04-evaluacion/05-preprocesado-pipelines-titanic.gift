@@ -1,0 +1,61 @@
+// Cuaderno 15. Nueve preguntas de 1 punto bruto. Cuestionario independiente de la tarea Titanic; no importar hasta decidir su configuración.
+
+::UD3-15-01::Abre el cuaderno 15 con el CSV oficial. Al separar los datos, ¿qué tamaño tienen los dos conjuntos y qué proporción de supervivientes queda en la reserva? {
+=712 registros para entrenar y 179 de reserva; aproximadamente un 38,5 % de supervivientes en reserva.
+~712 registros para entrenar y 179 de reserva; aproximadamente un 61,5 % de supervivientes en reserva.
+~179 registros para entrenar y 712 de reserva; aproximadamente un 38,5 % en reserva.
+~891 registros para entrenar; la estratificación sustituye la reserva.
+}
+
+::UD3-15-02::En la configuración A, ¿qué valor aprendió el imputador para Age y con qué datos lo calculó? {
+=28,5 años, a partir de las edades no ausentes del entrenamiento.
+~29,5561 años, a partir de todas las filas de la reserva.
+~29,8077 años, a partir de todas las filas del CSV antes de separar.
+~0 años, porque el escalado obliga a imputar cero en el CSV.
+}
+
+::UD3-15-03::Después de transformar los datos, ¿qué columnas proceden de Sex? {
+=categoricas__Sex_female y categoricas__Sex_male.
+~Una sola columna Sex con los valores originales.
+~Una columna Sex y otra con la etiqueta Survived.
+~Una columna por pasajero, porque el codificador aprende de la reserva.
+}
+
+::UD3-15-04::En la prueba de la fila con Sex no visto, ¿qué pasa con las columnas derivadas de Sex y por qué? {
+=Las dos quedan a cero: el codificador ignora la categoría desconocida sin crear una columna nueva.
+~Las dos quedan a uno: el codificador marca todas las categorías posibles.
+~Se añade una tercera columna; el modelo se ajusta otra vez automáticamente.
+~La fila desaparece antes de llegar al clasificador.
+}
+
+::UD3-15-05::En la reserva, ¿qué resultado de la matriz corresponde a pasajeros supervivientes que el modelo clasificó como no supervivientes? {
+=23 falsos negativos: fila real 1, columna predicha 0.
+~17 falsos negativos: fila real 0, columna predicha 1.
+~46 falsos negativos: fila real 1, columna predicha 1.
+~93 falsos negativos: fila real 0, columna predicha 0.
+}
+
+::UD3-15-06::Si alguien ajusta el imputador y el escalador antes de separar los datos, ¿qué comprobación del cuaderno está incumpliendo? {
+=Los estadísticos del preprocesado deben aprenderse solo de entrenamiento; de lo contrario, la reserva influye en el ajuste.
+~El escalado solo se debe ejecutar en la reserva.
+~La categoría desconocida solo se puede codificar ajustando de nuevo el pipeline en la reserva.
+~El modelo debe recibir Survived como una columna predictora.
+}
+
+::UD3-15-07::Cambia estrategia_B de median a mean y reejecuta esa celda. ¿Qué valor aprende ahora el imputador B para Age? Redondea a cuatro decimales. {
+#29.8077:0.00005
+}
+
+::UD3-15-08::Con estrategia_B en mean, vuelve a leer la tabla de la fila fija. ¿Qué valor muestra numericas__Age en B y por qué? {
+=0,0000: esa edad se imputa con la media y, después, se centra con la media aprendida por el escalador.
+~-0,0811: el cambio de estrategia no surtió efecto.
+~29,8077: la tabla muestra la edad imputada, pero todavía no está escalada.
+~0,0000: el imputador sustituye las edades ausentes directamente por cero.
+}
+
+::UD3-15-09::Después de la reejecución con mean, ¿qué cambia en la predicción de la fila fija entre A y B y qué no se puede concluir? {
+=Ambas predicen supervivencia; cambia ligeramente la probabilidad. Una fila no basta para decidir qué configuración generaliza mejor.
+~A predice supervivencia y B no; por eso B es mejor en todo el conjunto.
+~No cambia ninguna salida; las dos configuraciones son siempre equivalentes.
+~B gana porque se vuelve a ajustar sobre la reserva antes de predecir esa fila.
+}
