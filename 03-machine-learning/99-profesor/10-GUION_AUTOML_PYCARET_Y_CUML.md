@@ -2,7 +2,7 @@
 
 > PIA · UD3 · martes 1/12/2026 · 120 min · plan vigente.
 >
-> [LOCAL] para los respaldos; la carga de `diamond` necesita red o caché.
+> [LOCAL] con el ZIP de Ames o su `train.csv` ya descargados. Si faltan ambos, usar la alternativa indicada.
 >
 > Rutas relativas a la raíz del módulo PIA.
 
@@ -10,7 +10,7 @@
 
 - **Confirmado el 29/11:** se ejecutó el 09, se vio el 10 y se hizo la demo del 13. No consta hasta dónde llegó cada estudiante.
 - **Explicado o presentado, pero pendiente de práctica:** Lab1 de películas sigue sin arranque oficial confirmado; parte del alumnado lo trabaja por su cuenta.
-- **Pendiente real:** cuadernos 03–07 y 11–12 de UD3. Este guion cubre los cuadernos 03 (PyCaret) y 04 (cuML vs scikit-learn) en una sesión de 2 h.
+- **Visto el 30/11:** guías de datasets, 05d y 05f, y cuadernos 11–12. Esta sesión cubre el 03 (PyCaret con Ames) y el 04 (scikit-learn y, si es posible, cuML).
 
 ## 2. Objetivo de hoy
 
@@ -20,22 +20,21 @@
   - Distinguir cuándo cuML puede acelerar un modelo de scikit-learn y cuándo la comparación es injusta por el tamaño del dataset, la transferencia CPU↔GPU, el criterio de evaluación o la partición.
   - Comparar una regresión logística de scikit-learn con su equivalente en cuML si hay GPU y entorno RAPIDS verificados. Sin ellos, ejecutar solo scikit-learn y registrar «GPU no probada».
 - **Mínimo alcanzable si falta tiempo:**
-  - Ver la demo de PyCaret con el respaldo verificable (`load_diabetes`) y completar la comparación de 2 modelos.
+  - Interpretar la comparación de regresión lineal y Ridge en Ames por MAE; si falta el CSV, comparar con el respaldo de `load_diabetes`, sin trasladar sus cifras a Ames.
   - Ver la demo de cuML con un solo modelo y discutir las condiciones que afectan la comparación, aunque no se ejecute en GPU.
 - **No entra hoy:**
   - Instalación de entornos, paquetes ni kernels.
   - Cambios en Moodle, manifiestos, `pixi.toml` o publicación al repo remoto.
-  - Ejecutar el notebook 03 con el dataset `diamond` si no hay red (no se ha verificado localmente).
   - Ampliaciones tipo AutoGluon, scikit-learn+Optuna o FLAML; se dejan como contexto docente, no como bloque de instalación.
 
 ## 3. Preparación previa docente
 
 - [ ] **Entorno comprobado:** `pixi` con la feature `ud3-pycaret` está instalado e importable (`PyCaret 3.3.2`, Python 3.11.15, NumPy 1.26.4, pandas 2.1.4, scikit-learn 1.4.2). No hace falta crear ni mezclar con el entorno `ud3`.
 - [ ] **Respaldo verificable sin red:** smoke test ejecutado en `ud3-pycaret` desde carpeta temporal con `load_diabetes` (scikit-learn). Resultado: `lr` MAE CV 45,9369; `ridge` MAE CV 53,3540. Se usará este respaldo si el notebook 03 no puede cargar `diamond` por falta de red. El dataset es el conjunto de ejemplo de progresión de la enfermedad (escala numérica), no unidades clínicas ni diagnóstico.
-- [ ] **Notebook 03:** `03-machine-learning/02-ejemplos/03-bloque3-pycaret-modelado-automatico.ipynb`. Usa `get_data('diamond')` de PyCaret; no se ha ejecutado localmente. Prever acceso a red o el respaldo `load_diabetes`.
+- [ ] **Notebook 03:** `03-machine-learning/02-ejemplos/03-bloque3-pycaret-modelado-automatico.ipynb`. Usar `03-machine-learning/05-recursos/datos/house-prices-advanced-regression-techniques.zip` o el `train.csv` de `03-machine-learning/03-practicas/actividades/house-prices-kaggle/data/`; ambas copias del CSV coinciden. También se admite poner el ZIP o el CSV junto al cuaderno. Los datos no están versionados. Si solo los tiene el profesor, proyectar y que las parejas interpreten la tabla; si tampoco están en el equipo docente, usar el respaldo.
 - [ ] **Notebook 04:** `03-machine-learning/02-ejemplos/04-cuml-vs-sklearn-demo.ipynb`. La primera celda importa RAPIDS sin guarda; la carga conjunta de datos también pide California Housing por red. Para el recorrido CPU sin red, saltar ambas celdas, ejecutar `import time; from sklearn.datasets import load_breast_cancer; X_cls, y_cls = load_breast_cancer(return_X_y=True)` y ejecutar solo el tramo CPU de la sección 2 (antes de `try:`). Comprobado en `ud3` en `manwe` (exactitud 0,965); cuML/GPU no se ha probado en aula.
 - [ ] **Copia docente / alternativa ante fallo:** tener a mano el snippet del smoke test de PyCaret y una celda de cuML CPU aislada. Si el alumnado no tiene el entorno, proyectar la demo del profesor.
-- [ ] **Material que debe distribuirse:** ninguno. Los cuadernos ya están en el repositorio. No se publica nada en Moodle hoy.
+- [ ] **Copia de aula:** la adaptación del 03 es local; no presuponer que la versión de alumnado contiene Ames. El 04 no cambia. No descargar o publicar durante la clase.
 
 ## 4. Archivos en orden de apertura
 
@@ -59,7 +58,7 @@
 | 1 | 0–5 | EXPLICACIÓN | Ninguno (contexto oral) | El alumnado sabe qué dos herramientas se van a probar y por qué no se instala nada. |
 | 2 | 5–25 | DEMOSTRACIÓN | `03-bloque3-pycaret-modelado-automatico.ipynb`, secciones 1–3 | Setup de PyCaret y comparación de 2–3 modelos con métrica justificada. |
 | 3 | 25–50 | PRÁCTICA GUIADA | Mismo notebook + respaldo `load_diabetes` | Ejecutar `setup` y limitar los candidatos con `compare_models(include=...)`; justificar la métrica. |
-| 4 | 50–60 | PUESTA EN COMÚN | Mismo notebook | Comparar qué modelo salió primero y por qué cambia con la métrica. |
+| 4 | 50–60 | PUESTA EN COMÚN | Mismo notebook | Distinguir MAE de validación y de prueba reservada. |
 | 5 | 60–65 | DESCANSO / TRANSICIÓN | Cambiar a RAPIDS comprobado o a `ud3` para CPU | Cuaderno guardado, intérprete identificado. |
 | 6 | 65–85 | DEMOSTRACIÓN | `04-cuml-vs-sklearn-demo.ipynb`, sección 2 | Regresión logística: comparar CPU/GPU solo si las dos ejecuciones son posibles. |
 | 7 | 85–110 | PRÁCTICA GUIADA | Mismo notebook | Ejecutar el tramo disponible y anotar si se probó GPU. |
@@ -102,13 +101,13 @@
 
 **Propósito:** mostrar que PyCaret es un envoltorio que automatiza el preprocesado y la comparación, pero que la métrica y los modelos elegidos deben decidirse.
 
-**Historia:** "Un cliente nos pide una primera estimación del precio de un diamante. No queremos programar paso a paso la limpieza; queremos una primera tabla de candidatos en pocos minutos."
+**Historia:** ya estimamos precios de viviendas de Ames preparando datos y entrenando con scikit-learn. Queremos ver qué pasos nos ahorra PyCaret y cuáles seguimos decidiendo.
 
-**Datos/unidades:** el cuaderno propone `diamond` (características de diamantes, precio en dólares). Si no hay red, se usa el respaldo `load_diabetes` de scikit-learn: diez variables escaladas más target numérico (escala de progresión, no diagnóstico clínico).
+**Datos/unidades:** cada fila representa una venta; `SalePrice` es el precio en dólares. `Id` identifica la fila, no describe la vivienda. Si falta el CSV, el respaldo `load_diabetes` usa otra escala: su MAE no se interpreta en dólares.
 
 **Profesor:**
-1. Mostrar la celda de carga con `get_data('diamond')`. Advertir: este paso **requiere red** y no se ha verificado offline.
-2. Si `diamond` falla, ejecutar el respaldo docente:
+1. Cargar `train.csv` de Ames, suelto o desde el ZIP local. Preguntar qué columna es la respuesta, cuál se debe excluir y qué significa un MAE de 20 000 USD.
+2. Ejecutar `setup` con `SalePrice`, semilla 42 y tres pliegues; comparar `lr` y `ridge` con `sort='MAE'`. La tabla ordena por error medio en validación cruzada sobre entrenamiento; la prueba reservada no elige el ganador. Si falta el CSV, ejecutar este respaldo:
 
 ```python
 from pycaret.regression import RegressionExperiment
@@ -133,18 +132,17 @@ best = exp.compare_models(
 )
 ```
 
-3. Mostrar `exp.pull()[['Model', 'MAE']]` e interpretar la salida del respaldo: `lr` 45,9369 frente a `ridge` 53,3540. Explicar que MAE mide el error absoluto medio en las mismas unidades que el objetivo.
-4. Cambiar `sort='R2'` y mostrar cómo el orden puede variar. Preguntar: ¿cuál métrica importa más para el problema?
+3. Mostrar las columnas `Model` y `MAE` de la tabla. Explicar que MAE mide el error absoluto medio en las unidades del objetivo. No comparar cifras con la sesión anterior de scikit-learn si no coinciden las variables, la partición y el protocolo.
 
-**Alumnado:** observa, predice cuál modelo ganará con R2 y anota la pregunta.
+**Alumnado:** predice qué hará `setup` con los datos y explica por qué no se ordena por exactitud.
 
 **Consigna que se puede leer en voz alta:**
 
-> Fijaos en tres cosas: qué hace `setup` automáticamente, qué modelos comparamos y por qué elegimos MAE o R2.
+> Fijaos en tres cosas: qué hace `setup`, qué modelos comparamos y cómo se lee su MAE en dólares.
 
 **Resultado esperado:** tabla de comparación con al menos dos modelos y una métrica dominante.
 
-**Comprobación antes de avanzar:** un estudiante resuma: "`setup` hace split, escalado, imputación... y `compare_models` entrena varios modelos con validación cruzada".
+**Comprobación antes de avanzar:** distinguir qué configura `setup` (partición y preprocesado, según los parámetros) y qué hace `compare_models` (entrenar y comparar con validación cruzada).
 
 **Si se atascan:** si el entorno no arranca, proyectar la salida del smoke test y seguir.
 
@@ -156,11 +154,10 @@ best = exp.compare_models(
 
 **Abrir:** mismo cuaderno 03, secciones de `setup` y `compare_models`.
 
-**Propósito:** que el alumnado toque los parámetros y vea el coste de comparar más modelos o más folds.
+**Propósito:** interpretar una comparación reproducible y cambiar un único parámetro.
 
 **Profesor:**
-- "Vais a ejecutar la misma estructura, pero con una decisión propia: 2 o 3 modelos, 3 o 5 folds, y una métrica. Tened en cuenta que más modelos = más tiempo."
-- Repartir la ayuda: quien use `diamond` elija `include=['lr', 'dt', 'rf']` y `sort='MAE'`; quien use `load_diabetes` use `['lr', 'ridge', 'lasso']`.
+- Mantener dos modelos, tres pliegues y MAE en la primera ejecución. Si sobra tiempo, cambiar solo el orden a RMSE y observar si cambia el ganador; no asumir que va a cambiar.
 
 **Alumnado:**
 - En parejas o individualmente, ejecutar una celda de setup y una de `compare_models`.
@@ -172,7 +169,7 @@ best = exp.compare_models(
 
 **Consigna que se puede leer en voz alta:**
 
-> Ejecutad `setup` con `session_id` fijo, luego `compare_models` con 2 o 3 candidatos. Elegid una métrica y justificadla en una frase. Si `diamond` no carga, usad `load_diabetes`.
+> Comparad `lr` y `ridge`. Anotad cuál tiene el menor MAE medio y explicad ese valor en las unidades del objetivo. Si no tenéis el CSV o el entorno, haced la interpretación con la salida proyectada; no cuenta como ejecución propia.
 
 **Resultado esperado:** cada estudiante tiene una tabla de comparación y una frase de justificación.
 
@@ -187,7 +184,7 @@ best = exp.compare_models(
 
 ---
 
-### Bloque 4 — PUESTA EN COMÚN: Qué cambia la métrica en PyCaret (50–60 min)
+### Bloque 4 — PUESTA EN COMÚN: Validación frente a prueba reservada (50–60 min)
 
 **Abrir:** tabla de resultados del bloque anterior (pantalla compartida o pizarras digitales).
 
@@ -196,7 +193,7 @@ best = exp.compare_models(
 **Profesor:**
 - Pide a 2–3 parejas que lean su ganador, métrica y justificación.
 - Escribe en la pizarra: problema de regresión → MAE/RMSE/R2; problema de clasificación → accuracy/F1/precisión/exhaustividad.
-- Pregunta: "Si dos modelos cambian de orden al pasar de MAE a R2, ¿significa que uno es mejor que el otro?"
+- Pregunta: «¿Qué MAE usamos para elegir y qué MAE dejamos para comprobar el modelo elegido?». Si cambiaron la métrica, solo comentar la comparación en validación.
 
 **Alumnado:** interviene brevemente; toma nota.
 
@@ -323,7 +320,7 @@ best = exp.compare_models(
 **Profesor:**
 - "Hoy no hemos aprendido un modelo nuevo; hemos aprendido a usar dos herramientas que aceleran o automatizan pasos que ya conocíamos."
 - Pide a 2 estudiantes que lean su mini-ficha de cuML.
-- Recuerda: "PyCaret decide nada; nosotros elegimos métrica y modelos. cuML no siempre gana; depende del tamaño, la transferencia y la GPU."
+- Recuerda: «Nosotros elegimos la métrica y los modelos que se comparan. cuML no siempre gana; depende del tamaño, la transferencia y la GPU».
 - Anunciar que la siguiente sesión retomará los cuadernos 05–07 (Hopsworks / Open-Meteo / FastAPI) según planificación previa, pero se confirmará al inicio.
 
 **Alumnado:**
@@ -345,18 +342,18 @@ best = exp.compare_models(
 ## 7. Si falta tiempo o falla el entorno
 
 - **Conservar:**
-  - Demo de PyCaret con el respaldo `load_diabetes` verificado.
+  - Demo de PyCaret con Ames o, si falta el CSV, con el respaldo `load_diabetes` verificado.
   - Demo de cuML con un solo modelo, aunque sea solo CPU.
   - Discusión sobre métrica y condiciones de comparación.
 - **Recortar o aplazar:**
-  - La práctica guiada de PyCaret se reduce a ejecutar solo 2 modelos en lugar de 3.
+  - Omitir el cambio de métrica y cualquier ampliación; mantener la comparación de dos modelos por MAE.
   - La práctica guiada de cuML se reduce a ver la demo del profesor.
   - La puesta en común se acorta a 5 min.
 - **Alternativa ante fallo:**
   - Si el entorno `ud3-pycaret` no arranca en algún equipo, proyectar la salida del smoke test y que el alumnado copie la estructura en una celda propia.
   - Si no hay GPU en ningún equipo, ejecutar solo las celdas CPU del cuaderno 04 y discutir qué pasaría con GPU.
 - **Qué no se debe dar por ejecutado o terminado:**
-  - El notebook 03 con `diamond` no se ha verificado offline; no afirmar que funciona sin red.
+  - No dar por ejecutado Ames en equipos sin CSV o sin entorno; si se proyecta, registrar solo la interpretación.
   - La comparación cuML vs CPU no se puede generalizar; cada resultado depende del equipo, dataset y métrica.
   - Lab1 de películas no se arranca en esta sesión.
 
@@ -368,7 +365,7 @@ best = exp.compare_models(
 - **Qué entregar, si ya está acordado:** nada en Moodle. Solo seguimiento de clase si el profesor lo pide.
 - **Qué anotar como hecho/pendiente:**
   - Hecho: cuadernos 03 y 04 vistos/ejecutados según alcance real.
-  - Pendiente: cuadernos 05–07 y 11–12 de UD3; arranque oficial de Lab1.
+  - Pendiente: cuadernos 05–07 de UD3; arranque oficial de Lab1 sin confirmar.
 - **Qué comunicar al grupo:**
   - "PyCaret y cuML son herramientas útiles, pero no mágicas. La clave sigue siendo entender qué métrica, qué datos y qué condiciones hay detrás de cada número."
 - **Qué actualizar en la hoja de ruta tras la confirmación del profesor:**

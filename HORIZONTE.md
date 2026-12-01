@@ -1,6 +1,6 @@
 # Horizonte — Programación de Inteligencia Artificial
 
-**Actualizado:** 29/11/2026.
+**Actualizado:** 01/12/2026.
 
 Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lejos. El detalle está en [ESTADO_ACTUAL_Y_PENDIENTES.md](ESTADO_ACTUAL_Y_PENDIENTES.md); el avance real se anota en `../00-dia-a-dia/DIARIO-2026-11.md`. [NOTAS_PROXIMA_SESION.md](NOTAS_PROXIMA_SESION.md) conserva una sesión de octubre.
 
@@ -10,21 +10,22 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 
 **UD2 — Tratamiento de datos. Cerrada.** pandas, Matplotlib, Seaborn y Plotly, EDA guiado, Polars y DuckDB. Guiones en [02-tratamiento-datos/99-profesor/](02-tratamiento-datos/99-profesor/).
 
-**UD3 — Machine Learning. En curso.** Se vieron CRISP-DM con Titanic y Ames, y la unión de vuelos con meteorología. El profesor confirma que se ejecutó el 09, se vio el 10 y se hizo la demo de fuga del 13.
+**UD3 — Machine Learning. En curso.** Se vieron CRISP-DM con Titanic y Ames, y la unión de vuelos con meteorología. El profesor confirma que se ejecutó el 09, se vio el 10 y se hizo la demo de fuga del 13. El 30/11 se terminó la sesión de 3 h: Lab1 presentado, guías de datasets, 05d y 05f, y cuadernos 11/12 vistos; no consta la ejecución por parejas.
 
 ## 2. Inmediato
 
-**Siguiente semana (30/11–2/12, guiones redactados):**
+**Próximas sesiones (1–2/12, guiones redactados):**
 
-- **Lunes (3 h):** `03-machine-learning/99-profesor/09-GUION_PREPARACION_DATOS_CODIFICACION_DESBALANCEO.md`; 11/12 y [ruta de trabajo con datos](03-machine-learning/01-teoria/05f-ruta-trabajo-con-datos.md).
-- **Martes (2 h):** `03-machine-learning/99-profesor/10-GUION_AUTOML_PYCARET_Y_CUML.md`; 03/04, PyCaret aislado y tramo CPU del 04 comprobado. GPU condicionada a verificación de RAPIDS.
+- **Martes (2 h):** `03-machine-learning/99-profesor/10-GUION_AUTOML_PYCARET_Y_CUML.md`; 03, PyCaret aislado con Ames local (ZIP o `train.csv`); 04, tramo CPU comprobado. GPU condicionada a verificación de RAPIDS.
 - **Miércoles (2 h):** `03-machine-learning/99-profesor/11-GUION_OPENMETEO_HOPSWORKS_FASTAPI.md`; 06→05→07, obtención y servicio de datos; ensayo técnico pendiente.
 
-09, 10 y 13 quedan para repaso. 05d se vio aproximadamente hasta la mitad el 24/11. El siguiente paso es cotejar materiales y cuestionarios en Moodle.
+Los cuadernos 09, 10 y 13 quedan para repaso. El guion del lunes queda como referencia de la sesión impartida.
 
 **Repositorio del alumnado (`31ff9d8f`):** disponibles la ruta 05f, la comparativa AutoML, el cuaderno 13 y el enunciado 10–13. La ruta enlaza al 13 en el repositorio y remite a Moodle para el 10. Los guiones y la planificación quedan en el repositorio docente.
 
 **Lab1 Películas:** presentado; el 25/11 aún no había arrancado oficialmente en clase. Parte del alumnado ya trabajaba por su cuenta. Guion 08 disponible si se retoma; falta confirmar el avance de las parejas.
+
+**Ensayo docente de Lab1 (30/11):** primer cruce real completado; queda revisar coincidencias por título antes de dar por bueno el CSV. Evidencia en `ESTADO_ACTUAL_Y_PENDIENTES.md`.
 
 **Recursos disponibles de la continuación del 25/11:**
 
@@ -49,6 +50,8 @@ Los guiones 04–06 del lunes 23/11 quedan como referencia; no confundirlos con 
 
 - **Comparativa AutoML (otra sesión, sin fecha):** PyCaret, FLAML, scikit-learn + Optuna y AutoGluon con el mismo caso de regresión. [Ejemplo y criterios de elección](03-machine-learning/02-ejemplos/automl-comparativa/README.md); guion docente `03-machine-learning/99-profesor/12-GUION_COMPARAR_APIS_AUTOML.md`. Referencia, PyCaret y FLAML probados sin red; Optuna y AutoGluon pendientes de entorno y ejecución. No sustituye la sesión del martes.
 - Modelado automático con PyCaret: [03-bloque3-pycaret-modelado-automatico.ipynb](03-machine-learning/02-ejemplos/03-bloque3-pycaret-modelado-automatico.ipynb)
+- **Continuación de PyCaret (sin fecha):** clasificación con Bank Marketing, [guía 05g](03-machine-learning/01-teoria/05g-clasificacion-bank-marketing-pycaret.md) y `03-machine-learning/02-ejemplos/14-pycaret-clasificacion-bank-marketing.ipynb`. Ejemplo no evaluable; no sustituye las prácticas existentes ni se añade a la sesión de Ames.
+- **Preparación docente a partir del 2/12:** convertir en cuadernos los esbozos de `03-machine-learning/99-profesor/15-ESBOZOS_HUECOS_SCIKIT_LEARN.md`, empezando por pipelines y preprocesado; después, selección de modelos, clustering y PCA. Scikit-learn para ver el mecanismo; PyCaret como contraste. Sin fecha de impartición; decidir si hacen falta apuntes separados al concretar cada cuaderno.
 - GPU frente a CPU con cuML: [04-cuml-vs-sklearn-demo.ipynb](03-machine-learning/02-ejemplos/04-cuml-vs-sklearn-demo.ipynb)
 - Preparación de datos y marco CRISP-DM: [05-preparacion-datos-ml.md](03-machine-learning/01-teoria/05-preparacion-datos-ml.md), [05a-marco-crisp-dm.md](03-machine-learning/01-teoria/05a-marco-crisp-dm.md)
 - Después del ejemplo de vuelos y meteorología: aplicar la [guía 06](03-machine-learning/01-teoria/06-guia-creacion-datasets-propios.md) al laboratorio propio; [qué hacer con el dataset de películas](03-machine-learning/01-teoria/08-guia-dataset-peliculas-que-hacer.md).

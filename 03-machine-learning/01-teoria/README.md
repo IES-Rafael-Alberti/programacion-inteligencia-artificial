@@ -17,6 +17,8 @@ Documentación de apoyo para la unidad de Machine Learning con scikit-learn y Cu
 | 05c | Medidas de error en clasificación y regresión | `05c-medidas-de-error.md` |
 | 05d | Ingeniería de características | [Guía](05d-ingenieria-de-caracteristicas.md) · [Práctica de vuelos](../02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb) |
 | 05e | Selección de variables | [Guía](05e-seleccion-de-variables.md) · [Práctica de Ames](../02-ejemplos/10-seleccion-variables-ames.ipynb) |
+| 05f | Ruta de trabajo con datos | [Guía](05f-ruta-trabajo-con-datos.md) |
+| 05g | Clasificación con PyCaret: Bank Marketing | [Guía](05g-clasificacion-bank-marketing-pycaret.md) · Cuaderno `02-ejemplos/14-pycaret-clasificacion-bank-marketing.ipynb` |
 | 06 | Guía de creación de datasets propios | `06-guia-creacion-datasets-propios.md` |
 | 07 | Referencia de datasets de películas | `07-referencia-datasets-peliculas.md` |
 | 08 | Guía dataset películas — qué hacer | `08-guia-dataset-peliculas-que-hacer.md` |
