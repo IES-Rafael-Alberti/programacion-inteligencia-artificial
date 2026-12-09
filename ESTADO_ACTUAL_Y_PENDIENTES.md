@@ -5,6 +5,8 @@
 
 ## Seguimiento inmediato SBD → PIA — 01/12/2026
 
+- **Sesión del 9/12 impartida:** el profesor confirma que se trabajó la tarea de selección de modelos con Wine y que parte del alumnado aún debe terminarla. No constan el número de personas ni los apartados pendientes. Siguiente paso: comprobar las entregas pendientes, sin repetir la sesión con todo el grupo.
+
 - **Cotejo 9/12 en Moodle, fase PIA (511270):** 17 envíos de 20 participantes, los 17 pendientes de calificar. No se abrieron entregas ni se comprobó su contenido. No repetir el cuaderno 15 con todo el grupo.
 - [x] **Sesión 9/12 (120 min), preparada localmente:** selección de modelos con Wine. Guion `03-machine-learning/99-profesor/17-GUION_SELECCION_MODELOS_WINE.md`: 15 min de explicación y 15 min de lectura con `03-machine-learning/01-teoria/05j-seleccion-modelos-wine.md`; 90 min con `03-machine-learning/04-evaluacion/08-tarea-seleccion-modelos-wine.md` y cuaderno 16. Cuaderno probado sin red, incluida la variante `N_ITER` de 6 a 3; fuente sin salidas y render comprobado. Cuestionario 07 local e independiente, para después de la tarea.
 - [x] **Moodle 930, UD3 (9/12):** creado [UD3-07: Selección de modelos con Wine](https://educacionadistancia.juntadeandalucia.es/centros/cadiz/mod/quiz/view.php?id=518711), oculto desde el primer guardado. Verificadas las cinco preguntas importadas del GIFT y añadidas al cuestionario, el máximo de 10 y la visibilidad oculta en el curso.

@@ -14,11 +14,11 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 
 ## 2. Inmediato
 
-- **Miércoles 9/12 (16:30–18:30), PIA:** selección de modelos con Wine; `03-machine-learning/99-profesor/17-GUION_SELECCION_MODELOS_WINE.md`. Explicación 15 min, lectura 15 min y tarea 90 min con el cuaderno 16; cuestionario 07 independiente para después. Repaso breve de Titanic sin repetir su tarea. No se da por impartido.
+- **Miércoles 9/12, impartido:** selección de modelos con Wine. El profesor confirma que parte del alumnado aún debe terminar la tarea; no consta qué apartados quedaron pendientes. [Guion de referencia](03-machine-learning/99-profesor/17-GUION_SELECCION_MODELOS_WINE.md).
 
 **Martes 1/12 (2 h), impartido:** se vieron PyCaret con Ames (03) y cuML frente a scikit-learn (04). La GPU no estuvo disponible durante buena parte de la sesión; al final hubo ejecución parcial, sin detalle de celdas.
 
-- **Siguiente paso:** comprobar el punto real de la sesión de Wine cuando se imparta y fijar fechas para clustering y PCA, ya preparados. El cuestionario 05 de pipelines sigue independiente y sin publicar. PyCaret 03/14 y guía 05g están en GitHub del alumnado y Moodle.
+- **Siguiente paso:** comprobar las entregas pendientes de Wine y mantener el plan de clustering y puesta a punto GPU del lunes. PCA sigue sin fecha. El cuestionario 05 de pipelines sigue independiente y sin publicar. PyCaret 03/14 y guía 05g están en GitHub del alumnado y Moodle.
 - **Lunes 14/12 (15:30–18:30), previsto:** introducción breve a clustering y resto para la puesta a punto NVIDIA/CUDA/RAPIDS. Prioridad: ensayo previo en Windows del aula con permisos de alumnado; ruta Linux aparte y clustering en CPU como respaldo. PCA sigue sin fecha. Cerrar primero la preparación de hiperparámetros con cuML opcional, limitado a lo validado en GPU real; después preparar anomalías y aprendizaje semisupervisado.
 - **Miércoles 02/12 (2 h), previsto y no impartido:** reutilizar en el cuaderno 15 el CSV Titanic recuperado en SBD para preprocesado, pipeline y modelo. AWS es la vía principal; si falla, continuar con la copia de respaldo verificada. El plan 06→05→07 queda aplazado.
 - **Moodle:** publicadas, visibles y verificadas las tareas Titanic SBD UD02 `511271` y PIA UD03 `511270`: entrega 02/12 de 15:30 a 17:30 peninsular, sobre 10, hoja sin conexión, rúbricas y `entrega.md`; la de PIA adjunta el cuaderno 15. El cuestionario 05 es independiente y no se publicó en esta operación.
