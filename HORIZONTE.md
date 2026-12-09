@@ -52,7 +52,7 @@ Los guiones 04–06 del lunes 23/11 quedan como referencia; no confundirlos con 
 
 ## 3. Después, dentro de UD3
 
-- **Clustering y PCA (sin fecha):** guiones independientes `03-machine-learning/99-profesor/18-GUION_CLUSTERING.md` y `03-machine-learning/99-profesor/19-GUION_PCA.md`. Comparativa 17 y lectura 05k, tarea Digits, cuaderno 18 y lectura 05l ya en GitHub del alumnado (`5e6c8bf2`), junto a la lectura y el cuaderno de Wine. Cuestionario 09 solo docente. Subida oculta en Moodle pendiente de verificar.
+- **Clustering y PCA (sin fecha):** guiones independientes `03-machine-learning/99-profesor/18-GUION_CLUSTERING.md` y `03-machine-learning/99-profesor/19-GUION_PCA.md`. Comparativa 17 y lectura 05k, práctica Digits, cuaderno 18 y lectura 05l en GitHub del alumnado (`5e6c8bf2`). En Moodle UD3 están verificados en oculto la carpeta de guías y cuadernos (`517827`), la tarea Digits (`517828`) y el cuestionario 09 (`517829`). Pendiente decidir cuándo mostrarlos; no se dan por impartidos.
 
 - **Formato a partir del 1/12:** cuadernos autocontenidos para lectura y ejecución autónomas; el profesor presenta la tarea brevemente y atiende preguntas. Aplicar este formato a los próximos materiales, sin dar por convertidos ni impartidos los ya planificados.
 
