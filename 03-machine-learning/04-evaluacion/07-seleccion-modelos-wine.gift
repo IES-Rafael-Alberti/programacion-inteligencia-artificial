@@ -1,0 +1,30 @@
+// Cuaderno 16. Borrador docente: cinco preguntas de igual peso; máximo previsto en Moodle: 10. Sin importar.
+
+::UD3-16-01::Abre el cuaderno 16 y ejecuta la separación inicial. ¿Qué datos usa cada búsqueda para evaluar sus candidatos? {
+=Solo entrenamiento, dividido en pliegues; la reserva queda fuera de ambas búsquedas.
+~Todos los datos y después se crea una reserva.
+~Solo la reserva, dividida en pliegues.
+~La rejilla usa la reserva y la aleatoria usa entrenamiento.
+}
+
+::UD3-16-02::Al leer la tabla de resultados de validación, ¿qué diferencia hay entre el F1 macro medio y su desviación entre pliegues? {
+=El primero resume el rendimiento medio y la segunda cuánto varió entre pliegues.
+~La media corresponde al conjunto reservado y la desviación al entrenamiento.
+~La desviación indica cuántas clases predice el modelo.
+~Los dos valores miden exactamente lo mismo.
+}
+
+::UD3-16-03::Con seis candidatos y cinco pliegues, ¿cuántas evaluaciones candidato-pliegue hace una búsqueda, sin contar el reajuste final? {
+#30
+}
+
+::UD3-16-04::En el entorno de aula, cambia N_ITER de seis a tres en el ejercicio y reejecuta solo la búsqueda sobre entrenamiento. ¿Qué F1 macro medio muestra ahora la primera fila, redondeado a cuatro decimales? {
+#0.6652:0.00005
+}
+
+::UD3-16-05::Lee ambas tablas tras la modificación. ¿Qué conclusión es válida aunque no cambie la mejor configuración? {
+=Con menos presupuesto se evaluaron menos candidatos; solo la validación permite comparar los que se probaron, sin consultar la reserva para elegir.
+~Si no cambia la mejor configuración, ambas búsquedas probaron necesariamente el mismo dominio completo.
+~El cambio obliga a reevaluar en la reserva y elegir por esa puntuación.
+~La búsqueda que pruebe menos candidatos siempre generaliza mejor.
+}

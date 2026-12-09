@@ -1,0 +1,72 @@
+// [LOCAL] Borrador docente sin importar. Diez preguntas de igual peso; máximo previsto sobre 10.
+// Usar después de ejecutar clustering-digits.ipynb y completar la intervención de la sección 5.
+
+::UD3-CLUSTER-DIGITS-01::Ejecuta la sección 2 del cuaderno. La salida pasa de (1797, 64) a (1797, 12). ¿Qué significa ese cambio para el agrupamiento? {
+~Se reduce el lote de 1797 imágenes a 12 ejemplos representativos.
+=Se conservan las 1797 imágenes; cada una queda descrita por 12 componentes en lugar de 64 píxeles.
+~El número de grupos queda fijado en 12 para todos los métodos.
+~La imagen original se recorta a 12 píxeles antes de dibujarla.
+}
+
+::UD3-CLUSTER-DIGITS-02::Compara la llamada de ajuste de los tres métodos en la sección 3 con las figuras de la sección 4.1. ¿Qué representación se usa para medir similitud y cuál para inspeccionar el trazo? {
+~Cada método mide similitud en una representación distinta; las figuras muestran sus centroides.
+~Todos miden similitud mirando las posiciones de las miniaturas en el lote.
+~Se mide similitud con los dígitos anotados y se dibujan las componentes.
+=Se mide similitud en la misma matriz de 12 componentes; se dibujan los píxeles originales.
+}
+
+::UD3-CLUSTER-DIGITS-03::En la tabla base de la sección 4, DBSCAN muestra una silueta más alta que K-means y Ward. ¿Por qué esa fila no basta para preferir DBSCAN para el piloto? {
+=Su silueta describe solo las imágenes asignadas y su cobertura no llega al mínimo del piloto.
+~La silueta incluye todo el ruido, que se usa como un grupo más.
+~Una silueta más alta demuestra que reconoce mejor el dígito escrito.
+~DBSCAN y los otros métodos se ajustaron en espacios distintos.
+}
+
+::UD3-CLUSTER-DIGITS-04::Al leer la tabla base de la sección 4, ¿en qué se distinguen los denominadores de Cobertura y Mayor grupo? {
+~Las dos columnas se calculan sobre el número de grupos formados.
+~Las dos se calculan siempre sobre el lote completo.
+=La cobertura se calcula sobre todo el lote; el mayor grupo se expresa sobre las imágenes asignadas.
+~La cobertura se calcula sobre las imágenes asignadas; el mayor grupo, sobre el ruido.
+}
+
+::UD3-CLUSTER-DIGITS-05::En la figura de DBSCAN base de la sección 4.1, ¿qué muestra la última fila naranja? {
+~El grupo asignado al dígito de menor frecuencia.
+=El tamaño de la cola sin asignar y ejemplos de imágenes de esa cola.
+~El grupo válido con la mejor silueta individual.
+~La primera fila del lote antes de aplicar PCA, con tres centroides.
+}
+
+::UD3-CLUSTER-DIGITS-06::En la sección 5, al poner 16 en EPS_PRUEBA, ¿qué comparación permite estudiar el efecto de ese único cambio? {
+~Comparar K-means con ocho grupos frente a K-means con dieciséis grupos.
+~Comparar una muestra de 12 imágenes con una muestra de 16 imágenes.
+~Volver a ajustar PCA con 16 componentes y comparar la silueta en dos espacios.
+=Comparar DBSCAN con radios 12 y 16 en las mismas 12 componentes, con el mismo mínimo de muestras.
+}
+
+::UD3-CLUSTER-DIGITS-07::Ejecuta la sección 5 con EPS_PRUEBA en 16. Al comparar solo las dos filas de DBSCAN, ¿qué cambio muestran juntas las columnas Ruido, Cobertura y Silueta? {
+=Disminuye el ruido, sube la cobertura y baja la silueta de las asignadas.
+~Disminuye el ruido y suben tanto la cobertura como la silueta.
+~Aumenta el ruido, baja la cobertura y sube la silueta.
+~No cambian el ruido ni la cobertura; solo disminuye la silueta.
+}
+
+::UD3-CLUSTER-DIGITS-08::Usa la tabla que aparece al ejecutar la variante de la sección 5. ¿Cuál es el motivo por el que cada fila de DBSCAN queda fuera del piloto según los umbrales de la sección 4? {
+~La base falla por concentración y la variante por cobertura.
+~Las dos quedan fuera únicamente por no llegar al mínimo de cobertura.
+=La base no llega al 85 % de cobertura y la variante supera el 40 % permitido para el grupo mayor.
+~Las dos cumplen los umbrales; solo se descartan si las miniaturas tienen dígitos diferentes.
+}
+
+::UD3-CLUSTER-DIGITS-09::En la auditoría opcional de la sección 7, ¿qué compararía el ARI y cuándo se permite consultar esa salida? {
+~Compararía los tiempos de revisión antes de decidir y se usaría para escoger el método.
+=Compararía agrupamiento y dígitos anotados entre las imágenes asignadas, después de escribir la decisión.
+~Mediría qué proporción del lote tiene asignación y reemplazaría a la cobertura antes de decidir.
+~Mediría qué proporción de las imágenes ha clasificado bien el modelo incluyendo el ruido.
+}
+
+::UD3-CLUSTER-DIGITS-10::Para responder a la última cuestión operativa de la sección 6, ¿qué prueba aportaría evidencia de si el método ayuda frente a elegir a mano? {
+~Tomar el valor de silueta como porcentaje de tiempo ahorrado.
+~Comparar el número de grupos con el número de dígitos anotados y dar por probado el ahorro.
+~Mostrar las tres imágenes del grupo mayor y extrapolar el resultado a futuros lotes.
+=Comparar ambos procesos con lotes equivalentes y la misma consigna de revisión, registrando tiempo y variedad de formas encontradas.
+}
