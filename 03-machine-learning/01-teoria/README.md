@@ -19,6 +19,9 @@ Documentación de apoyo para la unidad de Machine Learning con scikit-learn y Cu
 | 05e | Selección de variables | [Guía](05e-seleccion-de-variables.md) |
 | 05f | Ruta de trabajo con datos: del EDA a la evaluación | [Guía](05f-ruta-trabajo-con-datos.md) |
 | 05g | Clasificación con PyCaret: Bank Marketing | [Guía](05g-clasificacion-bank-marketing-pycaret.md) · [Cuaderno 14 en el repositorio](https://github.com/IES-Rafael-Alberti/programacion-inteligencia-artificial/blob/main/03-machine-learning/02-ejemplos/14-pycaret-clasificacion-bank-marketing.ipynb) |
+| 05j | Selección de modelos con Wine | [Lectura](05j-seleccion-modelos-wine.md) · Cuaderno `02-ejemplos/16-seleccion-modelos-wine.ipynb` |
+| 05k | Clustering: comparación de algoritmos | [Lectura](05k-clustering.md) · Cuaderno `02-ejemplos/17-clustering-comparativa.ipynb` |
+| 05l | Reducción de dimensionalidad con PCA | [Lectura](05l-pca-wine.md) · Cuaderno `02-ejemplos/18-pca-wine.ipynb` |
 | 06 | Guía de creación de datasets propios | `06-guia-creacion-datasets-propios.md` |
 | 07 | Referencia de datasets de películas | `07-referencia-datasets-peliculas.md` |
 | 08 | Guía dataset películas — qué hacer | `08-guia-dataset-peliculas-que-hacer.md` |
