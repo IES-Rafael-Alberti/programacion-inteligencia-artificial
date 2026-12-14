@@ -1,8 +1,8 @@
 # Horizonte — Programación de Inteligencia Artificial
 
-**Actualizado:** 01/12/2026.
+**Actualizado:** 15/12/2026.
 
-Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lejos. El detalle está en [ESTADO_ACTUAL_Y_PENDIENTES.md](ESTADO_ACTUAL_Y_PENDIENTES.md); el avance real se anota en `../00-dia-a-dia/DIARIO-2026-11.md`. [NOTAS_PROXIMA_SESION.md](NOTAS_PROXIMA_SESION.md) conserva una sesión de octubre.
+Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lejos. El detalle está en [ESTADO_ACTUAL_Y_PENDIENTES.md](ESTADO_ACTUAL_Y_PENDIENTES.md); el avance real se anota en `../00-dia-a-dia/DIARIO-2026-12.md`. [NOTAS_PROXIMA_SESION.md](NOTAS_PROXIMA_SESION.md) conserva una sesión de octubre.
 
 ## 1. Visto
 
@@ -18,8 +18,8 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 
 **Martes 1/12 (2 h), impartido:** se vieron PyCaret con Ames (03) y cuML frente a scikit-learn (04). La GPU no estuvo disponible durante buena parte de la sesión; al final hubo ejecución parcial, sin detalle de celdas.
 
-- **Siguiente paso:** comprobar las entregas pendientes de Wine y mantener el plan de clustering y puesta a punto GPU del lunes. PCA sigue sin fecha. El cuestionario 05 de pipelines sigue independiente y sin publicar. PyCaret 03/14 y guía 05g están en GitHub del alumnado y Moodle.
-- **Lunes 14/12 (15:30–18:30), previsto:** introducción breve a clustering y resto para la puesta a punto NVIDIA/CUDA/RAPIDS. Prioridad: ensayo previo en Windows del aula con permisos de alumnado; ruta Linux aparte y clustering en CPU como respaldo. PCA sigue sin fecha. Cerrar primero la preparación de hiperparámetros con cuML opcional, limitado a lo validado en GPU real; después preparar anomalías y aprendizaje semisupervisado.
+- **Siguiente paso:** comprobar las entregas pendientes de Wine. El martes 15/12 por la tarde: PCA y clustering en UD3. La franja de PIA del lunes 14/12 quedó ocupada por un hackathon de David (actividad externa, no de PIA), por lo que la previsión del lunes (clustering + puesta a punto GPU) quedó desplazada y PCA/clustering no se impartieron en esa franja. El cuestionario 05 de pipelines sigue independiente y sin publicar. PyCaret 03/14 y guía 05g están en GitHub del alumnado y Moodle.
+- **Martes 15/12 por la tarde (hoy), aún no impartido al registrarse el aplazamiento:** impartir PCA y clustering en UD3. Precauciones GPU que siguen aplicando: ensayo previo en Windows del aula con permisos de alumnado si procede; ruta Linux aparte y clustering en CPU como respaldo; comprobar GPU/controlador antes de reinstalar. Cerrar primero la preparación de hiperparámetros con cuML opcional, limitado a lo validado en GPU real; después preparar anomalías y aprendizaje semisupervisado.
 - **Miércoles 02/12 (2 h), previsto y no impartido:** reutilizar en el cuaderno 15 el CSV Titanic recuperado en SBD para preprocesado, pipeline y modelo. AWS es la vía principal; si falla, continuar con la copia de respaldo verificada. El plan 06→05→07 queda aplazado.
 - **Moodle:** publicadas, visibles y verificadas las tareas Titanic SBD UD02 `511271` y PIA UD03 `511270`: entrega 02/12 de 15:30 a 17:30 peninsular, sobre 10, hoja sin conexión, rúbricas y `entrega.md`; la de PIA adjunta el cuaderno 15. El cuestionario 05 es independiente y no se publicó en esta operación.
 - **SBD:** quedan pendientes la simulación HDFS y Parquet; Boto3 es opcional. RustFS 1.0.7 sustituye a MinIO como candidato local: en manwe se validaron Docker y API S3 (bucket, PUT/GET Titanic, SHA-256 igual y anónimo 403), con salud de consola OK. No se probó la interfaz ni el puesto de aula y no está desplegado.
@@ -53,7 +53,7 @@ Los guiones 04–06 del lunes 23/11 quedan como referencia; no confundirlos con 
 
 ## 3. Después, dentro de UD3
 
-- **Clustering y PCA (sin fecha):** guiones independientes `03-machine-learning/99-profesor/18-GUION_CLUSTERING.md` y `03-machine-learning/99-profesor/19-GUION_PCA.md`. Comparativa 17 y lectura 05k, práctica Digits, cuaderno 18 y lectura 05l en GitHub del alumnado (`5e6c8bf2`). En Moodle UD3 están verificados en oculto la carpeta de guías y cuadernos (`517827`), la tarea Digits (`517828`) y el cuestionario 09 (`517829`). Pendiente decidir cuándo mostrarlos; no se dan por impartidos.
+- **Clustering y PCA (previstos el martes 15/12 por la tarde; aún no impartidos al registrarse el aplazamiento):** guiones independientes `03-machine-learning/99-profesor/18-GUION_CLUSTERING.md` y `03-machine-learning/99-profesor/19-GUION_PCA.md`. Comparativa 17 y lectura 05k, práctica Digits, cuaderno 18 y lectura 05l en GitHub del alumnado (`5e6c8bf2`). En Moodle UD3 están verificados en oculto la carpeta de guías y cuadernos (`517827`), la tarea Digits (`517828`) y el cuestionario 09 (`517829`). Pendiente decidir cuándo mostrarlos; no se dan por impartidos.
 
 - **Formato a partir del 1/12:** cuadernos autocontenidos para lectura y ejecución autónomas; el profesor presenta la tarea brevemente y atiende preguntas. Aplicar este formato a los próximos materiales, sin dar por convertidos ni impartidos los ya planificados.
 
