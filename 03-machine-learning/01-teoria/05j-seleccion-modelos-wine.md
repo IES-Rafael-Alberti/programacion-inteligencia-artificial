@@ -160,3 +160,31 @@ La tabla de la sección 12 del cuaderno es el resumen de referencia: contiene la
 mismas cifras de esta guía más los tamaños exactos de clases en train
 (47/57/38) y test (12/14/10). El cuestionario de repaso se separa del trabajo de
 tarea: no hay que contestarlo dentro de la entrega.
+
+## Ampliación opcional: eliminación sucesiva
+
+Al final del cuaderno hay una búsqueda adicional, independiente de la tarea y
+del cuestionario. `HalvingGridSearchCV` comienza con la misma rejilla de seis
+configuraciones y pocos recursos, descarta una parte de los candidatos tras cada
+ronda y aumenta los recursos para los supervivientes. En el ejemplo el recurso
+es el número de muestras de entrenamiento; el pipeline, el objeto de validación
+cruzada y la métrica F1 macro son los mismos que antes. Se habilita la API
+experimental antes de importarla.
+
+La ejecución muestra los candidatos y recursos reales de cada ronda. El número
+de ajustes es la suma de candidatos por ronda multiplicada por los cinco
+pliegues, sin contar el reajuste final. Puede haber más ajustes que los 30 de
+la rejilla completa, pero muchos usan menos muestras: el ahorro de tiempo es
+aproximado y no está garantizado. Las primeras rondas con pocas muestras pueden
+ser inestables y eliminar una buena configuración. Las puntuaciones tampoco son
+directamente equivalentes a las de una búsqueda con todos los datos en cada
+evaluación. La ampliación no cambia la decisión ya cerrada ni usa test.
+
+`HalvingRandomSearchCV` combina candidatos aleatorios con eliminación sucesiva.
+También hay buscadores externos que admiten estimadores de scikit-learn:
+[GASearchCV](https://sklearn-genetic-opt.readthedocs.io/en/latest/api/gasearchcv.html)
+evoluciona una población de configuraciones, y
+[OptunaSearchCV](https://optuna.readthedocs.io/en/stable/reference/integration.html)
+usa Optuna para proponer configuraciones. Son estrategias distintas de la
+eliminación sucesiva y no son dependencias de esta práctica ni parte de su
+evaluación.

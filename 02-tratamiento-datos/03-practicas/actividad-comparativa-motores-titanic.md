@@ -41,13 +41,71 @@ el profesor repartirá las exposiciones entre sesiones.
 
 | Equipo experto | Recurso | Entorno |
 |---|---|---|
-| Polars | [Notebook Titanic con Polars](eda_titanic_polars.ipynb) | Entorno Pixi `ud2` |
-| DuckDB | [Notebook Titanic con DuckDB](eda_titanic_duckdb.ipynb) | Entorno Pixi `ud2`; SQL |
+| Polars | [Notebook Titanic con Polars](eda_titanic_polars.ipynb) | Python local; Polars |
+| DuckDB | [Notebook Titanic con DuckDB](eda_titanic_duckdb.ipynb) | Python local; SQL |
 | cuDF | [Notebook Titanic con cuDF](eda_titanic_cudf_colab.ipynb) | Google Colab con GPU NVIDIA si está disponible |
 
-El CSV común está en `02-tratamiento-datos/05-recursos/datasets/titanic.csv`.
-Los notebooks locales lo cargan desde el repositorio. En Colab, subid el mismo
-archivo proporcionado en los recursos del curso.
+El profesor proporciona por Moodle un paquete autónomo con esta consigna, los tres
+notebooks, el CSV original y `requirements-titanic-multimotor.txt`. Extraed todos
+los archivos en la misma carpeta. Los notebooks locales ya están preparados para
+cargar `titanic.csv` situado junto a ellos. En Colab, subid el mismo CSV original
+cuando lo solicite el notebook.
+
+## Preparar el entorno local (CPU, recomendado en Windows)
+
+No necesitáis clonar GitHub ni descargar el repositorio completo. Los archivos
+`pixi.toml` y `pixi.lock` de la raíz son herramientas docentes y no son requisitos
+para el alumnado. Con Python **3.12** instalado, abrid PowerShell en la carpeta
+que contiene los archivos de Moodle y ejecutad:
+
+```bash
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python --version
+python -m pip install --upgrade pip
+python -m pip install -r requirements-titanic-multimotor.txt
+jupyter lab
+```
+
+Si PowerShell bloquea la activación, usad el activador de `cmd`:
+
+```bash
+.venv\Scripts\activate.bat
+```
+
+En macOS/Linux, abrid una terminal en esa misma carpeta y ejecutad el equivalente:
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python --version
+python -m pip install --upgrade pip
+python -m pip install -r requirements-titanic-multimotor.txt
+jupyter lab
+```
+
+DuckDB se usa principalmente con SQL; su conversión a pandas mediante `.df()`
+está disponible en el notebook.
+
+## Preparar cuDF en Google Colab
+
+El equipo de cuDF debe abrir Colab, elegir **File > Upload notebook** y subir
+`eda_titanic_cudf_colab.ipynb`. Después elegid **Runtime > Change runtime type**,
+seleccionad **GPU** y ejecutad el preflight del notebook. En el runtime probado
+en clase, cuDF y cuML funcionan sin instalación adicional: si aparece **LISTO**,
+continuad sin instalar paquetes. Cuando lo solicite, subid también el CSV original.
+
+Si hay GPU asignada pero aparece **ERROR DE INSTALACIÓN**, guardad el traceback y
+avisad al profesor; no ejecutéis instaladores por vuestra cuenta ni apiléis
+instalaciones en el mismo runtime. `libcudf.so` es una biblioteca nativa, no una
+ruta del CSV; mezclar versiones RAPIDS puede romper librerías que ya funcionaban.
+Si ya habéis instalado paquetes y el entorno ha dejado de funcionar, guardad el
+cuaderno y avisad al profesor para volver a un runtime GPU limpio. No intentéis
+arreglarlo instalando más paquetes. Sin GPU, marcad **NO EJECUCIÓN DE CUDF**.
+
+`libcudf.so` es una biblioteca nativa, no una ruta de CSV. Versiones RAPIDS
+mezcladas o un runtime contaminado son posibilidades, pero sin el error completo
+no afirméis un diagnóstico ni que esa sea la causa del problema de un estudiante.
 
 ## Análisis común
 

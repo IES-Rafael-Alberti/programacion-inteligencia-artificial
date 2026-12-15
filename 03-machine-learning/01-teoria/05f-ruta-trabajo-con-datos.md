@@ -16,12 +16,12 @@ lo acompaña. Usa los enlaces relativos para saltar rápido a la referencia.
 | Preparación básica (split, imputación, codificación, escalado) | [`05-preparacion-datos-ml.md`](05-preparacion-datos-ml.md) | [`02-bloque2-scikitlearn-modelos-basicos.ipynb`](../02-ejemplos/02-bloque2-scikitlearn-modelos-basicos.ipynb) | Disponible |
 | Medidas de error | [`05c-medidas-de-error.md`](05c-medidas-de-error.md) | Mismo cuaderno 02, secciones de métricas | Disponible |
 | Ingeniería de características | [`05d-ingenieria-de-caracteristicas.md`](05d-ingenieria-de-caracteristicas.md) | [`09-ingenieria-caracteristicas-vuelos.ipynb`](../02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb) | Ya visto en clase |
-| Selección de variables | [`05e-seleccion-de-variables.md`](05e-seleccion-de-variables.md) | `10-seleccion-variables-ames.ipynb` (publicado en Moodle) | Ya visto en clase |
+| Selección de variables | [`05e-seleccion-de-variables.md`](05e-seleccion-de-variables.md) | [`10-seleccion-variables-ames.ipynb`](../02-ejemplos/10-seleccion-variables-ames.ipynb) | Ya visto en clase |
 | Codificación y escalado | [Ingeniería de características, §4–5](05d-ingenieria-de-caracteristicas.md) y esta guía, §6 | [`11-codificacion-y-escalado.ipynb`](../02-ejemplos/11-codificacion-y-escalado.ipynb) | Disponible |
 | Clases desbalanceadas | **Esta guía, §8** | [`12-clases-desbalanceadas.ipynb`](../02-ejemplos/12-clases-desbalanceadas.ipynb) | Disponible |
 | Fuga de datos | [`05d-ingenieria-de-caracteristicas.md`](05d-ingenieria-de-caracteristicas.md), §7 | [`13-fuga-de-datos-vuelos.ipynb`](../02-ejemplos/13-fuga-de-datos-vuelos.ipynb) | Demo ya hecha |
 
-**Para empezar sin buscar datos:** usa el [minicuaderno de EDA de UD2](../../02-tratamiento-datos/02-ejemplos/18_mini_eda_matplotlib_plotly.ipynb), que genera datos sintéticos si no encuentra su CSV. El cuaderno `01-bloque1-pandas-eda-visualizacion.ipynb` espera un `weather.csv` que no está en el repositorio; úsalo solo como referencia o adapta la carga a tus datos.
+**Para empezar sin buscar datos:** usa el [minicuaderno de EDA de UD2](../../02-tratamiento-datos/02-ejemplos/18_mini_eda_matplotlib_plotly.ipynb), que genera datos sintéticos si no encuentra su CSV. El cuaderno [`01-bloque1-pandas-eda-visualizacion.ipynb`](../02-ejemplos/01-bloque1-pandas-eda-visualizacion.ipynb) espera un `weather.csv` que no está en el repositorio; úsalo solo como referencia o adapta la carga a tus datos.
 
 ## 1. EDA y visualización
 
@@ -144,7 +144,7 @@ lo acompaña. Usa los enlaces relativos para saltar rápido a la referencia.
 
 **Material:**
 - [`05e-seleccion-de-variables.md`](05e-seleccion-de-variables.md).
-- Cuaderno 10 (publicado en Moodle).
+- Cuaderno 10.
 
 ## 8. Desbalanceo de clases
 

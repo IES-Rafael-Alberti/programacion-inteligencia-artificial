@@ -14,11 +14,11 @@ Documentación de apoyo para la unidad de Machine Learning con scikit-learn y Cu
 | 05 | Preparación de datos para ML | `05-preparacion-datos-ml.md` |
 | 05a | Marco CRISP-DM para proyectos de datos | `05a-marco-crisp-dm.md` |
 | 05b | Primeros clasificadores: referencia y regresión logística | `05b-primeros-clasificadores.md` |
-| 05c | Medidas de error en clasificación y regresión | [Guía](05c-medidas-de-error.md) |
-| 05d | Ingeniería de características | [Guía](05d-ingenieria-de-caracteristicas.md) · [Cuaderno de vuelos en el repositorio](https://github.com/IES-Rafael-Alberti/programacion-inteligencia-artificial/blob/main/03-machine-learning/02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb) |
-| 05e | Selección de variables | [Guía](05e-seleccion-de-variables.md) |
-| 05f | Ruta de trabajo con datos: del EDA a la evaluación | [Guía](05f-ruta-trabajo-con-datos.md) |
-| 05g | Clasificación con PyCaret: Bank Marketing | [Guía](05g-clasificacion-bank-marketing-pycaret.md) · [Cuaderno 14 en el repositorio](https://github.com/IES-Rafael-Alberti/programacion-inteligencia-artificial/blob/main/03-machine-learning/02-ejemplos/14-pycaret-clasificacion-bank-marketing.ipynb) |
+| 05c | Medidas de error en clasificación y regresión | `05c-medidas-de-error.md` |
+| 05d | Ingeniería de características | [Guía](05d-ingenieria-de-caracteristicas.md) · [Práctica de vuelos](../02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb) |
+| 05e | Selección de variables | [Guía](05e-seleccion-de-variables.md) · [Práctica de Ames](../02-ejemplos/10-seleccion-variables-ames.ipynb) |
+| 05f | Ruta de trabajo con datos | [Guía](05f-ruta-trabajo-con-datos.md) |
+| 05g | Clasificación con PyCaret: Bank Marketing | [Guía](05g-clasificacion-bank-marketing-pycaret.md) · Cuaderno `02-ejemplos/14-pycaret-clasificacion-bank-marketing.ipynb` |
 | 05j | Selección de modelos con Wine | [Lectura](05j-seleccion-modelos-wine.md) · Cuaderno `02-ejemplos/16-seleccion-modelos-wine.ipynb` |
 | 05k | Clustering: comparación de algoritmos | [Lectura](05k-clustering.md) · Cuaderno `02-ejemplos/17-clustering-comparativa.ipynb` |
 | 05l | Reducción de dimensionalidad con PCA | [Lectura](05l-pca-wine.md) · Cuaderno `02-ejemplos/18-pca-wine.ipynb` |
@@ -33,6 +33,6 @@ Documentación de apoyo para la unidad de Machine Learning con scikit-learn y Cu
 ## Notas
 
 - Los capítulos 00-04 son la teoría central de ML (scikit-learn / CuML).
-- Los documentos 05-08 cubren la parte de datos y creación de datasets; `05a` aporta el marco CRISP-DM transversal.
+- Los documentos 05-08 cubren la parte de datos y creación de datasets; `05a` aporta el marco CRISP-DM transversal y `05b`–`05c` acompañan la práctica de clasificación y la lectura de métricas.
 - Los documentos 09-11 son guías de despliegue y herramientas complementarias.
 - Material Office original (docx, pdf, html) en `../90-archivo/`.

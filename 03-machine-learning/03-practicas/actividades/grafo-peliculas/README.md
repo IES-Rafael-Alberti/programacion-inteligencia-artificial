@@ -1,11 +1,12 @@
 # Kit de aula — Dataset de películas como grafo (Neo4j/Cypher)
 
-Ampliación **opcional** de UD3: representar el dataset de películas como grafo de propiedades. La teoría, el modelo y las consultas completas están en el [apéndice de dataset como grafo](../../01-teoria/apendice-dataset-grafos.md). Aquí se prepara su uso en el aula.
+Ampliación **opcional** de UD3: representar el dataset de películas como grafo de propiedades. La teoría, el modelo y las consultas completas para el profesorado están en el [apéndice de dataset como grafo](../../../01-teoria/apendice-dataset-grafos.md). Aquí se prepara su uso en el aula.
 
 ## Contenido publicado
 
 | Archivo | Uso |
 |---|---|
+| `apendice-alumnado.md` | Explicación y guía de consulta para el alumnado; incluir en el paquete de Moodle |
 | `mini-tarea-alumnado.md` | Ficha de la mini-tarea del alumnado (~50 min), auto-verificable |
 | `fixture/movies_graph.csv` | Copia del fixture (8 filas, 4 películas) para importar en el contenedor |
 | `cypher/00-restricciones.cypher` | Restricciones de unicidad (`Movie`, `Genre`, `Director`, `Actor`) |
