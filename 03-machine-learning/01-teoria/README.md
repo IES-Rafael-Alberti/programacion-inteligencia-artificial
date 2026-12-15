@@ -16,7 +16,7 @@ Documentación de apoyo para la unidad de Machine Learning con scikit-learn y Cu
 | 05b | Primeros clasificadores: referencia y regresión logística | `05b-primeros-clasificadores.md` |
 | 05c | Medidas de error en clasificación y regresión | `05c-medidas-de-error.md` |
 | 05d | Ingeniería de características | [Guía](05d-ingenieria-de-caracteristicas.md) · [Práctica de vuelos](../02-ejemplos/09-ingenieria-caracteristicas-vuelos.ipynb) |
-| 05e | Selección de variables | [Guía](05e-seleccion-de-variables.md) · [Práctica de Ames](../02-ejemplos/10-seleccion-variables-ames.ipynb) |
+| 05e | Selección de variables | Guía · Práctica de Ames |
 | 05f | Ruta de trabajo con datos | [Guía](05f-ruta-trabajo-con-datos.md) |
 | 05g | Clasificación con PyCaret: Bank Marketing | [Guía](05g-clasificacion-bank-marketing-pycaret.md) · Cuaderno `02-ejemplos/14-pycaret-clasificacion-bank-marketing.ipynb` |
 | 05j | Selección de modelos con Wine | [Lectura](05j-seleccion-modelos-wine.md) · Cuaderno `02-ejemplos/16-seleccion-modelos-wine.ipynb` |
