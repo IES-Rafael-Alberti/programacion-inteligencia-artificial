@@ -7,6 +7,7 @@
 
 - **PCA y clustering — avance confirmado el 16/12:** se vio la teoría y se encargaron las modificaciones previstas en los cuadernos 17 y 18. Pendiente comprobar el avance del alumnado, sin dar las modificaciones por completadas.
 - **Digits — avance comunicado el 16/12:** se planteó la tarea «Agrupar miniaturas para preparar una revisión visual», basada en `load_digits()` y documentada en `03-machine-learning/03-practicas/clustering-digits/`. No constan ejecución, entregas ni un nuevo cotejo de visibilidad en Moodle.
+- **Cuestionario 09 «Clustering con Digits» (16/12):** el profesor confirma que lo abrió en Moodle (`517829`). Las preguntas se refieren al trabajo de la tarea de Digits. Esta confirmación sustituye el estado histórico de «oculto» del 9/12 para el cuestionario; no acredita intentos, entregas ni cambios de visibilidad en otros recursos.
 
 - **Sesión del 9/12 impartida:** el profesor confirma que se trabajó la tarea de selección de modelos con Wine y que parte del alumnado aún debe terminarla. No constan el número de personas ni los apartados pendientes. Siguiente paso: comprobar las entregas pendientes, sin repetir la sesión con todo el grupo.
 - **14/12, sesión ocupada y aplazamiento:** franja de PIA del lunes 14/12 ocupada por un hackathon de David (externo, no actividad de PIA); no se impartieron PCA/clustering en esa franja; pasan al martes 15/12 por la tarde. Cierre técnico confirmado por el profesor en la noche del 14 al 15: Unison actualizado y Syncthing sincronizado.
