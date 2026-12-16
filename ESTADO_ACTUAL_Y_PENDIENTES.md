@@ -5,6 +5,8 @@
 
 ## Seguimiento inmediato SBD → PIA — 01/12/2026
 
+- **PCA y clustering — avance confirmado el 16/12:** se vio la teoría y se encargaron las modificaciones previstas en los cuadernos 17 y 18. Pendiente comprobar el avance del alumnado, sin dar las modificaciones por completadas.
+
 - **Sesión del 9/12 impartida:** el profesor confirma que se trabajó la tarea de selección de modelos con Wine y que parte del alumnado aún debe terminarla. No constan el número de personas ni los apartados pendientes. Siguiente paso: comprobar las entregas pendientes, sin repetir la sesión con todo el grupo.
 - **14/12, sesión ocupada y aplazamiento:** franja de PIA del lunes 14/12 ocupada por un hackathon de David (externo, no actividad de PIA); no se impartieron PCA/clustering en esa franja; pasan al martes 15/12 por la tarde. Cierre técnico confirmado por el profesor en la noche del 14 al 15: Unison actualizado y Syncthing sincronizado.
 - **Publicación de alumnado 15/12 (`61f0e863`, `origin/main`):** versión docente de 13 materiales ya presentes en el repo público (05j y cuaderno 16 de Wine con la ampliación de eliminación sucesiva, 05f, índices de UD3, `docs/unidades/ud03` y `ud10`, notebooks de pandas/pyarrow, seaborn-Spotify y Altair, comparativa de motores Titanic y cuDF en Colab), con los cuadernos en limpio y `mkdocs build --strict` correcto.

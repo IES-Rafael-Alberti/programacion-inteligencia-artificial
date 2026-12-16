@@ -14,6 +14,8 @@ Este fichero es la vista rápida: qué está dado, qué toca ya y qué queda lej
 
 ## 2. Inmediato
 
+- **Último avance confirmado por el profesor (16/12):** vista la teoría de PCA y clustering; se dejaron al alumnado las modificaciones previstas en los cuadernos 17 y 18. No consta quién las completó. Siguiente paso: revisar las modificaciones y resolver dudas, sin repetir la teoría.
+
 - **Miércoles 9/12, impartido:** selección de modelos con Wine. El profesor confirma que parte del alumnado aún debe terminar la tarea; no consta qué apartados quedaron pendientes. [Guion de referencia](03-machine-learning/99-profesor/17-GUION_SELECCION_MODELOS_WINE.md).
 
 **Martes 1/12 (2 h), impartido:** se vieron PyCaret con Ames (03) y cuML frente a scikit-learn (04). La GPU no estuvo disponible durante buena parte de la sesión; al final hubo ejecución parcial, sin detalle de celdas.
