@@ -1,5 +1,7 @@
 # 🧠 Proyecto de IA — Dataset de películas
 
+> **Versión anterior.** El [enunciado revisado del capstone](capstone_peliculas.md) sustituye este documento. Consulta allí los requisitos, el entregable y la rúbrica actuales de la propuesta.
+
 En este proyecto trabajarás con un **dataset de películas** para recorrer **todas las fases de un proyecto real de Inteligencia Artificial**, desde el análisis de los datos hasta la evaluación de un modelo.
 
 El objetivo no es solo que el código funcione, sino que **entiendas lo que haces y sepas justificarlo**.
