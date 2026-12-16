@@ -5,6 +5,8 @@
 
 ## Seguimiento inmediato SBD → PIA — 01/12/2026
 
+- **Relevo PIA, 16/12:** teoría de PCA y clustering vista; modificaciones de los cuadernos 17 y 18 encargadas, finalización por comprobar. Digits: siete entregas comunicadas por el profesor y cuestionario 09 abierto según su confirmación. Ampliación opcional Wine publicada en GitHub del alumnado (`2f3751c0`); capstone de Películas revisado en el repositorio docente (`5d2d28b1`), no abierto en Moodle. Al retomar, revisar las modificaciones y el avance en Digits; para el capstone, revisar plantillas y cerrar evaluación y entrega antes de publicarlo.
+
 - **PCA y clustering — avance confirmado el 16/12:** se vio la teoría y se encargaron las modificaciones previstas en los cuadernos 17 y 18. Pendiente comprobar el avance del alumnado, sin dar las modificaciones por completadas.
 - **Digits — avance comunicado el 16/12:** se planteó la tarea «Agrupar miniaturas para preparar una revisión visual», basada en `load_digits()` y documentada en `03-machine-learning/03-practicas/clustering-digits/`. No constan ejecución, entregas ni un nuevo cotejo de visibilidad en Moodle.
 - **Cuestionario 09 «Clustering con Digits» (16/12):** el profesor confirma que lo abrió en Moodle (`517829`). Las preguntas se refieren al trabajo de la tarea de Digits. Esta confirmación sustituye el estado histórico de «oculto» del 9/12 para el cuestionario; no acredita intentos, entregas ni cambios de visibilidad en otros recursos.
