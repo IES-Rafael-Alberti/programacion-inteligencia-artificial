@@ -3,6 +3,11 @@
 **Fecha de snapshot:** 2026-12-02
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**
 
+## Taller transversal de IA — 18/12/2026
+
+- [ ] **ACORDADO (18/12/2026, profesor):** preparar un piloto formativo de 90 minutos en PIA sobre cómo delegar trabajo rutinario a la IA sin delegar el criterio, y adaptarlo a SBD y DWES. Mantener el ciclo común: decisión inicial sin IA → delegación acotada → verificación reproducible → transferencia individual sin IA. En PIA se comprueba la validez de una conclusión predictiva; en SBD, el cumplimiento del contrato de datos; en DWES, el cumplimiento del contrato funcional del servidor.
+- **Siguiente paso:** preparar y ensayar el guion del piloto, el caso nuevo de tickets y la ficha de decisiones; concretar después el ejercicio y la comprobación de cada adaptación. La [demo de fuga en vuelos](03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb), ya vista en clase, se reutiliza solo para el arranque. Sin fecha de impartición ni publicación del taller.
+
 ## Seguimiento inmediato SBD → PIA — 01/12/2026
 
 - **Relevo PIA, 16/12:** teoría de PCA y clustering vista; modificaciones de los cuadernos 17 y 18 encargadas, finalización por comprobar. Digits: siete entregas comunicadas por el profesor y cuestionario 09 abierto según su confirmación. Ampliación opcional Wine publicada en GitHub del alumnado (`2f3751c0`); capstone de Películas revisado en el repositorio docente (`5d2d28b1`), no abierto en Moodle. Al retomar, revisar las modificaciones y el avance en Digits; para el capstone, revisar plantillas y cerrar evaluación y entrega antes de publicarlo.
