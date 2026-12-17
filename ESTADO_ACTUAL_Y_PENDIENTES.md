@@ -6,6 +6,7 @@
 ## Taller transversal de IA — 18/12/2026
 
 - [ ] **ACORDADO (18/12/2026, profesor):** preparar un piloto formativo de 90 minutos en PIA sobre cómo delegar trabajo rutinario a la IA sin delegar el criterio, y adaptarlo a SBD y DWES. Mantener el ciclo común: decisión inicial sin IA → delegación acotada → verificación reproducible → transferencia individual sin IA. En PIA se comprueba la validez de una conclusión predictiva; en SBD, el cumplimiento del contrato de datos; en DWES, el cumplimiento del contrato funcional del servidor.
+- **Relevo para casa:** [preparación del 19/12](03-machine-learning/99-profesor/relevo-talleres-ia-2026-12-19.md), con orden de trabajo, evidencia y casos candidatos: tickets en PIA, repetición de un delta en SBD y contrato del alta en el catálogo PHP para DWES. El relevo está redactado; los talleres aún no están preparados ni ensayados.
 - **Siguiente paso:** preparar y ensayar el guion del piloto, el caso nuevo de tickets y la ficha de decisiones; concretar después el ejercicio y la comprobación de cada adaptación. La [demo de fuga en vuelos](03-machine-learning/02-ejemplos/13-fuga-de-datos-vuelos.ipynb), ya vista en clase, se reutiliza solo para el arranque. Sin fecha de impartición ni publicación del taller.
 
 ## Seguimiento inmediato SBD → PIA — 01/12/2026
