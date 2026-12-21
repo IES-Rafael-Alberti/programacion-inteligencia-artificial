@@ -49,6 +49,6 @@ El programa únicamente prepara las particiones y facilita sus rutas; no incluye
 
 ## Condiciones pendientes
 
-El enunciado definitivo, los RA y CE, la rúbrica y sus pesos definitivos, la modalidad, la fecha y el canal de entrega están pendientes de decisión docente. Los criterios de trabajo del recorrido no sustituyen a una rúbrica aprobada ni fijan por sí mismos la evaluación.
+El enunciado definitivo, los RA y CE, la rúbrica detallada, los criterios de calificación, los entregables, las fechas, la modalidad y el canal de entrega están pendientes de decisión docente. Los criterios de trabajo del recorrido no sustituyen a una rúbrica aprobada ni fijan por sí mismos la evaluación.
 
-Como **propuesta provisional del docente**, no publicada ni constitutiva de una rúbrica definitiva, se contempla regresión obligatoria hasta 8 puntos, [clasificación opcional](docs/ampliacion-clasificacion.md) hasta 1 punto y [clustering opcional](docs/ampliacion-clustering.md) hasta 1 punto. Son máximos; los criterios detallados para obtenerlos están pendientes.
+El reparto confirmado es: regresión obligatoria hasta 8 puntos, [clasificación opcional](docs/ampliacion-clasificacion.md) hasta 1 punto y [clustering opcional](docs/ampliacion-clustering.md) hasta 1 punto. Sin realizar ninguna ampliación, la puntuación máxima es 8. Son máximos; la rúbrica detallada y los criterios para obtenerlos siguen pendientes.
