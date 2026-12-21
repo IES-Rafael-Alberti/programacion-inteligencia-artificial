@@ -8,9 +8,9 @@ El objetivo acordado es predecir la **valoración individual observada** de un u
 
 **Paso 1 acordado con el profesor (21/12):** una plataforma desea estimar qué valoración daría un usuario a una película utilizando únicamente información disponible antes de esa valoración. Se compararán las predicciones con valoraciones conocidas para evaluar su error. El acuerdo no convierte esta tarea en una evaluación de ranking ni de las películas que el usuario verá.
 
-**Paso 2 acordado con el profesor (21/12):** examinar qué representa cada fila, la información de usuarios y películas, y la distribución de valoraciones e historiales. Una valoración ausente no equivale a una valoración baja ni a una preferencia negativa. Reservar por fecha validación y test antes del análisis exploratorio; realizar el EDA sobre entrenamiento. Los cortes concretos siguen por decidir.
+**Paso 2 acordado con el profesor (21/12):** examinar qué representa cada fila, la información de usuarios y películas, y la distribución de valoraciones e historiales. Una valoración ausente no equivale a una valoración baja ni a una preferencia negativa. Reservar por fecha validación y test antes del análisis exploratorio; realizar el EDA sobre entrenamiento. Los cortes comunes se indican más abajo.
 
-**Paso 3 acordado con el profesor (21/12):** separar temporalmente entrenamiento, validación y test antes del EDA; justificar qué información está disponible al predecir; ajustar transformaciones y estadísticas solo con entrenamiento; y explicar cómo tratar usuarios o películas sin historial. La validación sirve para comparar y elegir modelos; el test se reserva para el final. Las fechas concretas de los cortes siguen pendientes.
+**Paso 3 acordado con el profesor (21/12):** separar temporalmente entrenamiento, validación y test antes del EDA; justificar qué información está disponible al predecir; ajustar transformaciones y estadísticas solo con entrenamiento; y explicar cómo tratar usuarios o películas sin historial. La validación sirve para comparar y elegir modelos; el test se reserva para el final. Los cortes comunes se indican más abajo.
 
 **Paso 4 acordado con el profesor (21/12):** construir dos referencias a partir de entrenamiento: media global y media por película, recurriendo a la media global para películas sin historial. Para dar el paso por válido, explicar el cálculo, comparar ambas en las mismas valoraciones de validación y justificar qué ocurre con una película nueva. Pistas opcionales: considerar si la media de una película con una sola valoración puede resultar engañosa y cómo acercarla a la media global; no se ha impuesto un método de suavizado.
 
@@ -43,9 +43,11 @@ El profesor consideró viable el primer ajuste. La lectura funcionó en un puest
 
 El uso de clustering, PCA o PyCaret puede considerarse **opcional** si aporta al problema y resulta adecuado al tiempo y los recursos; no debe forzarse su aplicación. La hoja de ruta recoge que se vio teoría de PCA y clustering, pero la finalización de las modificaciones de los cuadernos estaba por comprobar.
 
-## Protocolo temporal a discutir
+## Cortes temporales acordados
 
-El ensayo utilizó entrenamiento anterior a 2022, validación de 2022 y test desde 2023, con cortes al comienzo del año en UTC. **Son cortes propuestos, no definitivos**; el test se reservó sin puntuar. Antes de decidir, comprobar que el protocolo representa el escenario que se quiere estudiar y que los grupos resultantes permiten interpretarlo.
+**Acordado con el profesor (21/12):** utilizar los mismos cortes para toda la clase: entrenamiento antes del 01/01/2022 a las 00:00 UTC; validación desde ese instante hasta antes del 01/01/2023 a las 00:00 UTC; y test desde ese último instante. En el ensayo completo hubo, respectivamente, 30 293 045, 913 105 y 794 054 valoraciones. El test permanece reservado sin puntuar.
+
+El escenario de actualización de los perfiles sigue por concretar:
 
 - Con **perfil congelado**, las estadísticas de películas y usuarios se calculan con entrenamiento y no se actualizan con valoraciones posteriores durante validación o test. Un usuario sin historial en entrenamiento requiere un respaldo explícito; no se le debe excluir para mejorar la métrica.
 - Los agregados, la selección de variables y los parámetros de preprocesado se ajustan exclusivamente con entrenamiento. La validación sí se utiliza para comparar y seleccionar modelos e hiperparámetros; el test permanece reservado para la evaluación final. Tampoco debe usarse información posterior al momento simulado de predicción, incluidas etiquetas o metadatos adquiridos después. Las fichas disponibles actualmente no acreditan por sí solas que sus datos estuvieran disponibles históricamente: comprobar su procedencia temporal o excluir las características cuya disponibilidad no pueda justificarse.
@@ -57,7 +59,7 @@ El ensayo utilizó entrenamiento anterior a 2022, validación de 2022 y test des
 2. **Andamiaje:** ¿cuánto código, preparación de datos y orientación se proporcionará y qué tendrá que resolver el alumnado?
 3. **Metodologías:** ¿qué referencias, comparaciones, métricas o técnicas serán obligatorias y cuáles opcionales?
 4. **Condiciones docentes:** ¿qué modalidad, entregables y rúbrica se adoptarán? También quedan por concretar fecha y canal.
-5. **Partición:** ¿se fijan los cortes propuestos y el perfil congelado, o se define otro protocolo temporal?
+5. **Perfil:** con los cortes ya acordados, ¿se mantiene congelado el perfil durante validación y test o se define y justifica una actualización progresiva?
 
 ## Transición a plantilla
 
