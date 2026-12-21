@@ -18,4 +18,7 @@ Duplica este bloque por puesto y día. No incluyas nombres de personas ni valora
 - Valoraciones de validación de usuarios sin historial:
 - RMSE validación global / usuario / película:
 - Nombre y ubicación de la copia del JSON:
+- Primer modelo: tiempo de ajuste / tiempo de validación / memoria si se observó:
+- Resultado del modelo: RMSE de referencia y personalizado, global / con historial / sin historial:
+- Nombre y ubicación de `resultado-modelo.json`:
 - Incidencias y siguiente paso:

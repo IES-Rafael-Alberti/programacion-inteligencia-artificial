@@ -56,6 +56,30 @@ Referencia de una ejecución anterior en Linux: train 30.293.045, validación 91
 
 Si los recuentos difieren, comprueba el ZIP antes de comparar tiempos. Si el ensayo consume demasiado tiempo o recursos en un puesto típico, prueba después con una muestra reproducible. Si va bien, conserva la edición completa como candidata y mide todavía un ajuste representativo: estas medias no miden el coste de entrenar un modelo más complejo. `LISTA-PROVISIONAL-CAPSTONE.md` recoge la propuesta que se comentará en clase.
 
+## 4. Entrenar el primer modelo personalizado
+
+Si el ensayo anterior ya funcionó en ese puesto, no hace falta repetirlo. Desde la misma carpeta, ejecuta la autoprueba del modelo y luego el ajuste completo.
+
+Windows:
+
+```powershell
+py -3 entrenar_movielens.py --self-test
+py -3 entrenar_movielens.py --dataset ml-32m.zip --output resultado-modelo.json
+```
+
+Linux:
+
+```bash
+python3 entrenar_movielens.py --self-test
+python3 entrenar_movielens.py --dataset ml-32m.zip --output resultado-modelo.json
+```
+
+El modelo parte de la **media suavizada de la película** y añade un ajuste por usuario: cuánto suele puntuar por encima o por debajo de esa referencia. Ambos ajustes se aprenden únicamente de las valoraciones de entrenamiento. Sin historial del usuario, el modelo vuelve a la referencia de la película. Usa los mismos cortes temporales del ensayo anterior y tres pasadas por el ZIP; no requiere GPU. Es un primer modelo, no una prueba del coste de modelos más complejos.
+
+Guarda `resultado-modelo.json`: contiene el tiempo de ajuste y el de validación por separado, así como el error global y el error para usuarios con y sin historial. La comparación se hace con la media por película en las mismas filas de validación. No se puntúa el test final. Si puedes, anota también la memoria máxima observada; para repetir usa otro nombre de salida.
+
+## Lista por puesto
+
 - [ ] Sistema ya arrancado y carpeta local escribible con espacios.
 - [ ] Versión de Python anotada; autoprueba superada.
 - [ ] ZIP original intacto junto al script; ensayo terminado sin conexión.
