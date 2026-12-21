@@ -1,4 +1,4 @@
-# Capstone: predicción de valoraciones de películas
+# Proyecto integrador: análisis de valoraciones de películas
 
 > **Borrador de plantilla no publicado.** Este README orienta sobre el proyecto y su ejecución; no es el enunciado ni una actividad abierta. El futuro enunciado irá en un archivo Markdown con el nombre de la tarea. El profesorado debe revisar y aprobar las condiciones antes de distribuirlo.
 
