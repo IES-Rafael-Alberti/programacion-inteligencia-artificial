@@ -20,6 +20,8 @@ El objetivo acordado es predecir la **valoración individual observada** de un u
 
 **Paso 7 acordado con el profesor (21/12):** una vez fijado el modelo elegido con validación, evaluarlo una sola vez sobre el test reservado. Para dar el paso por válido, mostrar error global y por usuarios con y sin historial, incluyendo tamaños de grupo; comparar con validación y explicar posibles diferencias; e indicar las conclusiones y límites del resultado. Pista opcional: pensar qué podría haber cambiado entre ambos períodos si el resultado empeora. No volver a elegir ni ajustar el modelo con test.
 
+**Paso 8 acordado con el profesor (21/12):** cerrar con una reflexión que resuma qué modelo se eligió y por qué, apoyándose en los resultados; identifique al menos una limitación de los datos y otra de la evaluación; y proponga una mejora o pregunta futura sin presentarla como comprobada. Pista opcional: qué información o evaluación adicional haría falta para pasar a recomendar películas ordenadas.
+
 **Acuerdo transversal (21/12):** cada etapa distinguirá los puntos a cumplir, explícitos y comprobables, de las pistas opcionales para orientar sin imponer una única solución. Lo evaluable deberá figurar en la tarea y su rúbrica; los criterios concretos, pesos y formatos de evidencia aún se tienen que definir.
 
 El profesor consideró viable el primer ajuste. La lectura funcionó en un puesto Windows; el entrenamiento de media por película más sesgo de usuario se ensayó solo en Linux. En validación, el RMSE pasó de 1,010 a 0,986 globalmente y de 0,957 a 0,878 para usuarios con historial; para usuarios sin historial permaneció en 1,034. Es una referencia de viabilidad y comparación, no una solución obligatoria ni una garantía para modelos más costosos o para Windows.
