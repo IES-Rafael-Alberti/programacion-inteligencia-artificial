@@ -1,0 +1,46 @@
+# Propuesta docente: recorrido del capstone Películas
+
+**Para revisión del profesor; no publicar al alumnado.** Este documento propone etapas para una única tarea integradora CRISP-DM hasta evaluación, sin despliegue. No es un enunciado, una rúbrica ni una decisión cerrada. Primero se revisará el recorrido; después se diseñará la plantilla autónoma.
+
+## Alcance y punto de partida
+
+El objetivo acordado es predecir la **valoración individual observada** de un usuario para una película, entre 0,5 y 5 estrellas, con MovieLens 32M completo. Evaluar esas predicciones no demuestra que se haya construido un sistema recomendador completo ni que se ordene bien un catálogo: tampoco mide qué películas verá el usuario.
+
+El profesor consideró viable el primer ajuste. La lectura funcionó en un puesto Windows; el entrenamiento de media por película más sesgo de usuario se ensayó solo en Linux. En validación, el RMSE pasó de 1,010 a 0,986 globalmente y de 0,957 a 0,878 para usuarios con historial; para usuarios sin historial permaneció en 1,034. Es una referencia de viabilidad y comparación, no una solución obligatoria ni una garantía para modelos más costosos o para Windows.
+
+## Recorrido propuesto
+
+| Etapa | Preguntas y actividades posibles | Evidencia observable e hipótesis para discutir |
+|---|---|---|
+| **1. Contexto** | ¿Para quién sería útil estimar una valoración? Delimitar la predicción, su escala y qué queda fuera; identificar riesgos y límites de las valoraciones observadas. | Explicación del objetivo y de sus límites. Hipótesis: conocer la película y el historial previo del usuario ayuda a estimar su valoración. |
+| **2. Comprensión de datos** | Reservar primero validación y test. Analizar **solo entrenamiento**: volumen, escala, fechas, usuarios, películas, frecuencia de interacciones y calidad; distinguir ausencia de datos de una valoración baja. | Resumen y observaciones apoyadas en entrenamiento. Hipótesis: la cantidad de historial por usuario o película afecta al error. |
+| **3. Preparación** | Definir el instante de predicción, partición y variables disponibles; ajustar transformaciones y agregados solo con entrenamiento. Decidir cómo tratar entidades nuevas y valores ausentes. | Explicación reproducible de la partición, las variables y el tratamiento de casos nuevos; comprobaciones de ausencia de fuga. Hipótesis: suavizar estadísticas de entidades poco frecuentes reduce estimaciones extremas. |
+| **4. Referencias simples** | Comparar referencias interpretables, como media global y medias por película o usuario calculadas con entrenamiento, con respaldo para entidades nuevas. | Métricas sobre las mismas filas de validación y explicación de cada respaldo. Hipótesis: una referencia por película mejora la media global, aunque no necesariamente para todos los grupos. |
+| **5. Modelado** | Explorar al menos dos modelos o una comparación de alternativas apropiada y justificable para el problema y los recursos disponibles, sin prescribir algoritmos. Contrastar cada alternativa con las referencias. | Justificación de alternativas, ajustes realizados y resultados comparables. Hipótesis: incorporar información del usuario mejora frente a usar solo información de la película para usuarios con historial. |
+| **6. Validación iterativa** | Comparar en las mismas interacciones y con la misma métrica; estudiar error global y por presencia de historial, tamaños de grupo y casos difíciles. Volver a preparación o modelado cuando esté justificado. | Resultados, recuentos, interpretación y razones de selección. Hipótesis: el resultado global oculta diferencias entre usuarios conocidos y nuevos. |
+| **7. Test final** | Con la elección y el procedimiento fijados, evaluar una única vez sobre el test reservado; no usarlo para escoger ni reajustar. | Resultado global y por grupos, recuentos y comparación con validación, sin convertir el test en otra ronda de selección. |
+| **8. Reflexión** | ¿Qué se aprendió, dónde falla y qué limitaciones tienen los datos y la evaluación? ¿Qué habría que estudiar para pasar a recomendaciones ordenadas? | Conclusiones conectadas con las evidencias, límites y posibles mejoras, sin afirmar capacidades no medidas. |
+
+El uso de clustering, PCA o PyCaret puede considerarse **opcional** si aporta al problema y resulta adecuado al tiempo y los recursos; no debe forzarse su aplicación. La hoja de ruta recoge que se vio teoría de PCA y clustering, pero la finalización de las modificaciones de los cuadernos estaba por comprobar.
+
+## Protocolo temporal a discutir
+
+El ensayo utilizó entrenamiento anterior a 2022, validación de 2022 y test desde 2023, con cortes al comienzo del año en UTC. **Son cortes propuestos, no definitivos**; el test se reservó sin puntuar. Antes de decidir, comprobar que el protocolo representa el escenario que se quiere estudiar y que los grupos resultantes permiten interpretarlo.
+
+- Con **perfil congelado**, las estadísticas de películas y usuarios se calculan con entrenamiento y no se actualizan con valoraciones posteriores durante validación o test. Un usuario sin historial en entrenamiento requiere un respaldo explícito; no se le debe excluir para mejorar la métrica.
+- Los agregados, la selección de variables y los parámetros de preprocesado se ajustan exclusivamente con entrenamiento. La validación sí se utiliza para comparar y seleccionar modelos e hiperparámetros; el test permanece reservado para la evaluación final. Tampoco debe usarse información posterior al momento simulado de predicción, incluidas etiquetas o metadatos adquiridos después. Las fichas disponibles actualmente no acreditan por sí solas que sus datos estuvieran disponibles históricamente: comprobar su procedencia temporal o excluir las características cuya disponibilidad no pueda justificarse.
+- Una actualización progresiva del perfil representaría otro escenario y requeriría su propio protocolo sin usar información futura; no se presupone para esta propuesta.
+
+## Decisiones para el profesor antes de la plantilla
+
+1. **Tiempo y disponibilidad:** ¿qué dedicación y recursos reales estarán disponibles, y qué comprobación adicional de los equipos conviene realizar?
+2. **Andamiaje:** ¿cuánto código, preparación de datos y orientación se proporcionará y qué tendrá que resolver el alumnado?
+3. **Metodologías:** ¿qué referencias, comparaciones, métricas o técnicas serán obligatorias y cuáles opcionales?
+4. **Condiciones docentes:** ¿qué modalidad, entregables y rúbrica se adoptarán? También quedan por concretar fecha y canal.
+5. **Partición:** ¿se fijan los cortes propuestos y el perfil congelado, o se define otro protocolo temporal?
+
+## Transición a plantilla
+
+Tras revisar las etapas y resolver las decisiones anteriores, traducir el recorrido acordado a una plantilla autónoma, adaptando los recursos existentes al nuevo objetivo y sin asumir todavía una estructura concreta. Después habrá que preparar y revisar las condiciones y materiales para el alumnado antes de cualquier publicación.
+
+**Fuentes de trabajo:** sección «Capstone Películas — relevo para 22/12/2026» de [ESTADO_ACTUAL_Y_PENDIENTES.md](../../../../ESTADO_ACTUAL_Y_PENDIENTES.md) y [lista provisional](lista-provisional-capstone-peliculas.md).
