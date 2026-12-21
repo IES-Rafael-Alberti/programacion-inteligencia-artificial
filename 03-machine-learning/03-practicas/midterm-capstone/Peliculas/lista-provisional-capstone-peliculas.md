@@ -11,8 +11,8 @@
 
 ## Por concretar
 
-- El dataset: MovieLens 32M es una candidata, pero aún no se ha probado ni seleccionado.
+- El dataset: MovieLens 32M es una candidata. Se ha comprobado localmente que las valoraciones tienen fecha y admiten una partición cronológica; falta comprobar la viabilidad en el aula antes de elegirla.
 - El repositorio plantilla, todavía por crear.
 - Las condiciones de la tarea, incluidas la fecha, la modalidad y la rúbrica.
 
-Se prevé publicar la tarea mañana; esta lista no acredita que ya se haya publicado ni sustituye al enunciado definitivo.
+La previsión inicial de publicar la tarea el 22 de diciembre está condicionada a que se cierren el dataset, la plantilla y las condiciones de entrega. Esta lista no sustituye al enunciado definitivo.
