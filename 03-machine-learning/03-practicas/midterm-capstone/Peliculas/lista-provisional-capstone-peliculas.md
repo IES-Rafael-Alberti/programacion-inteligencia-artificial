@@ -11,7 +11,7 @@
 
 ## Por concretar
 
-- El dataset: MovieLens 32M es una candidata. Admite una partición cronológica y ha funcionado en un puesto Windows del aula. Falta medir un ajuste representativo para decidir si se usa la edición completa o una muestra reproducible.
+- El dataset de trabajo previsto es MovieLens 32M completo. Admite una partición cronológica; la lectura ha funcionado en un puesto Windows del aula y un primer modelo se ha entrenado en Linux.
 - El repositorio plantilla, todavía por crear.
 - Las condiciones de la tarea, incluidas la fecha, la modalidad y la rúbrica.
 
