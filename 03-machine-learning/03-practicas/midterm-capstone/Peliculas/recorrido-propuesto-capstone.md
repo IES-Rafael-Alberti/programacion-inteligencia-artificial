@@ -6,6 +6,8 @@
 
 El objetivo acordado es predecir la **valoración individual observada** de un usuario para una película, entre 0,5 y 5 estrellas, con MovieLens 32M completo. Evaluar esas predicciones no demuestra que se haya construido un sistema recomendador completo ni que se ordene bien un catálogo: tampoco mide qué películas verá el usuario.
 
+**Paso 1 acordado con el profesor (21/12):** una plataforma desea estimar qué valoración daría un usuario a una película utilizando únicamente información disponible antes de esa valoración. Se compararán las predicciones con valoraciones conocidas para evaluar su error. El acuerdo no convierte esta tarea en una evaluación de ranking ni de las películas que el usuario verá.
+
 El profesor consideró viable el primer ajuste. La lectura funcionó en un puesto Windows; el entrenamiento de media por película más sesgo de usuario se ensayó solo en Linux. En validación, el RMSE pasó de 1,010 a 0,986 globalmente y de 0,957 a 0,878 para usuarios con historial; para usuarios sin historial permaneció en 1,034. Es una referencia de viabilidad y comparación, no una solución obligatoria ni una garantía para modelos más costosos o para Windows.
 
 ## Recorrido propuesto
