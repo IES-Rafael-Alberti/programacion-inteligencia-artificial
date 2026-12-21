@@ -10,6 +10,8 @@ El objetivo acordado es predecir la **valoración individual observada** de un u
 
 **Paso 2 acordado con el profesor (21/12):** examinar qué representa cada fila, la información de usuarios y películas, y la distribución de valoraciones e historiales. Una valoración ausente no equivale a una valoración baja ni a una preferencia negativa. Reservar por fecha validación y test antes del análisis exploratorio; realizar el EDA sobre entrenamiento. Los cortes concretos siguen por decidir.
 
+**Paso 3 acordado con el profesor (21/12):** separar temporalmente entrenamiento, validación y test antes del EDA; justificar qué información está disponible al predecir; ajustar transformaciones y estadísticas solo con entrenamiento; y explicar cómo tratar usuarios o películas sin historial. La validación sirve para comparar y elegir modelos; el test se reserva para el final. Las fechas concretas de los cortes siguen pendientes.
+
 **Acuerdo transversal (21/12):** cada etapa distinguirá los puntos a cumplir, explícitos y comprobables, de las pistas opcionales para orientar sin imponer una única solución. Lo evaluable deberá figurar en la tarea y su rúbrica; los criterios concretos, pesos y formatos de evidencia aún se tienen que definir.
 
 El profesor consideró viable el primer ajuste. La lectura funcionó en un puesto Windows; el entrenamiento de media por película más sesgo de usuario se ensayó solo en Linux. En validación, el RMSE pasó de 1,010 a 0,986 globalmente y de 0,957 a 0,878 para usuarios con historial; para usuarios sin historial permaneció en 1,034. Es una referencia de viabilidad y comparación, no una solución obligatoria ni una garantía para modelos más costosos o para Windows.
