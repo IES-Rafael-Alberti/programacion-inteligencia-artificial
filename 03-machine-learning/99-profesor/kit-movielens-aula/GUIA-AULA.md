@@ -52,7 +52,7 @@ Durante la ejecución, observa si es posible el uso máximo aproximado de memori
 
 El programa hace dos lecturas secuenciales del ZIP, sin cargar todas las valoraciones: entrenamiento antes del 01/01/2022 UTC, validación hasta antes del 01/01/2023 UTC y test desde ese instante. Ajusta las medias de usuario y película con diez observaciones de media global; sin historial usa la media global. Solo calcula RMSE de validación; **no hace predicciones en test**. El recuento de usuarios sin historial cuenta valoraciones de validación, no usuarios distintos.
 
-Referencia de una ejecución anterior en Linux: train 30.293.045, validación 913.105, test 794.054; 616.556 valoraciones de usuarios sin historial; RMSE global 1,085951, usuario 1,062195 y película 1,009815; 148 s. El tiempo y el entorno pueden variar. Windows aún no se ha verificado.
+Referencia de una ejecución anterior en Linux: train 30.293.045, validación 913.105, test 794.054; 616.556 valoraciones de usuarios sin historial; RMSE global 1,085951, usuario 1,062195 y película 1,009815; 148 s. El tiempo y el entorno pueden variar. El profesor confirmó que MovieLens funcionó en un puesto Windows del alumnado; no se dispone de sus mediciones.
 
 Si los recuentos difieren, comprueba el ZIP antes de comparar tiempos. Si el ensayo consume demasiado tiempo o recursos en un puesto típico, prueba después con una muestra reproducible. Si va bien, conserva la edición completa como candidata y mide todavía un ajuste representativo: estas medias no miden el coste de entrenar un modelo más complejo. `LISTA-PROVISIONAL-CAPSTONE.md` recoge la propuesta que se comentará en clase.
 

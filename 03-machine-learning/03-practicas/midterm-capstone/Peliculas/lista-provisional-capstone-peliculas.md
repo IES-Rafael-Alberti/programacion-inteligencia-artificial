@@ -11,7 +11,7 @@
 
 ## Por concretar
 
-- El dataset: MovieLens 32M es una candidata. Se ha comprobado localmente que las valoraciones tienen fecha y admiten una partición cronológica; falta comprobar la viabilidad en el aula antes de elegirla.
+- El dataset: MovieLens 32M es una candidata. Admite una partición cronológica y ha funcionado en un puesto Windows del aula. Falta medir un ajuste representativo para decidir si se usa la edición completa o una muestra reproducible.
 - El repositorio plantilla, todavía por crear.
 - Las condiciones de la tarea, incluidas la fecha, la modalidad y la rúbrica.
 
