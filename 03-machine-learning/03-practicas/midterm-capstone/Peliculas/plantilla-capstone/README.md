@@ -51,4 +51,4 @@ El programa únicamente prepara las particiones y facilita sus rutas; no incluye
 
 El enunciado definitivo, los RA y CE, la rúbrica y sus pesos definitivos, la modalidad, la fecha y el canal de entrega están pendientes de decisión docente. Los criterios de trabajo del recorrido no sustituyen a una rúbrica aprobada ni fijan por sí mismos la evaluación.
 
-Como **propuesta provisional del docente**, no publicada ni constitutiva de una rúbrica definitiva, se contempla regresión obligatoria hasta 8 puntos, clasificación opcional hasta 1 punto y clustering opcional hasta 1 punto. Son máximos; los criterios para obtenerlos están pendientes y el umbral de clasificación no está fijado.
+Como **propuesta provisional del docente**, no publicada ni constitutiva de una rúbrica definitiva, se contempla regresión obligatoria hasta 8 puntos, [clasificación opcional](docs/ampliacion-clasificacion.md) hasta 1 punto y clustering opcional hasta 1 punto. Son máximos; los criterios detallados para obtenerlos están pendientes.

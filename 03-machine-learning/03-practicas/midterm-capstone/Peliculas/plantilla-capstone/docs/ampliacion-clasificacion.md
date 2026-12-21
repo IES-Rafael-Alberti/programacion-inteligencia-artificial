@@ -1,0 +1,34 @@
+# Ampliación opcional: clasificación de valoraciones
+
+> **Borrador para revisión docente.** Esta ampliación no está publicada ni sustituye al enunciado o la rúbrica definitivos.
+
+Esta ampliación puede aportar **hasta 1 punto** dentro del reparto provisional del capstone. Es opcional: sin las dos ampliaciones, la puntuación máxima prevista es 8. Los criterios de calificación detallados, los entregables y las condiciones aún se tienen que concretar.
+
+## Problema
+
+A partir de las **valoraciones observadas** de MovieLens, predice si la valoración de un usuario a una película será:
+
+| Clase | Valoración observada |
+|---|---|
+| Alta | 4 estrellas o más |
+| No alta | Menos de 4 estrellas |
+
+Una valoración ausente no es una valoración negativa: no la conviertas en un ejemplo de la clase «no alta». Este ejercicio no predice qué películas verá el usuario.
+
+Reutiliza la preparación y los cortes temporales comunes. La clasificación añade un objetivo distinto al de regresión; no necesita una segunda descarga ni repetir la preparación de los datos.
+
+## Para completar la ampliación
+
+- [ ] Explicar cómo se construye la etiqueta y mostrar el reparto de clases en entrenamiento.
+- [ ] Construir un clasificador y compararlo en las mismas filas de validación con una referencia sencilla, por ejemplo, predecir siempre la clase más frecuente del entrenamiento.
+- [ ] Entrenar sin usar como entrada la valoración que genera la etiqueta ni información posterior a la predicción. Explicar cómo se previene la fuga, también al generar características.
+- [ ] Elegir una métrica de clasificación, explicar qué mide y por qué es apropiada, comparar el clasificador con la referencia e interpretar el resultado.
+
+Usa validación para elegir el procedimiento. Si se realiza evaluación final, fija antes el modelo de clasificación y evalúalo en el test reservado sin volver a elegirlo con ese resultado; no mezcles esa evaluación con la del modelo de regresión.
+
+## Pistas opcionales
+
+- ¿Acertar muchas valoraciones basta para detectar bien las valoraciones altas si las clases están desequilibradas?
+- Si un usuario no tiene historial de entrenamiento, ¿qué información puede utilizar tu clasificador sin mirar el futuro?
+
+No se exige un algoritmo concreto ni se proporciona una solución en la plantilla. Consulta el [protocolo común](protocolo.md).
