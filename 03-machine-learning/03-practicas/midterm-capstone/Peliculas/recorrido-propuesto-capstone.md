@@ -47,11 +47,10 @@ El uso de clustering, PCA o PyCaret puede considerarse **opcional** si aporta al
 
 **Acordado con el profesor (21/12):** utilizar los mismos cortes para toda la clase: entrenamiento antes del 01/01/2022 a las 00:00 UTC; validación desde ese instante hasta antes del 01/01/2023 a las 00:00 UTC; y test desde ese último instante. En el ensayo completo hubo, respectivamente, 30 293 045, 913 105 y 794 054 valoraciones. El test permanece reservado sin puntuar.
 
-El escenario de actualización de los perfiles sigue por concretar:
+**Escenario principal acordado (21/12): perfiles congelados.** Las estadísticas de películas y usuarios se calculan con entrenamiento y no se actualizan con valoraciones posteriores durante validación ni test. Un usuario sin historial en entrenamiento requiere un respaldo explícito; no se le debe excluir para mejorar la métrica.
 
-- Con **perfil congelado**, las estadísticas de películas y usuarios se calculan con entrenamiento y no se actualizan con valoraciones posteriores durante validación o test. Un usuario sin historial en entrenamiento requiere un respaldo explícito; no se le debe excluir para mejorar la métrica.
 - Los agregados, la selección de variables y los parámetros de preprocesado se ajustan exclusivamente con entrenamiento. La validación sí se utiliza para comparar y seleccionar modelos e hiperparámetros; el test permanece reservado para la evaluación final. Tampoco debe usarse información posterior al momento simulado de predicción, incluidas etiquetas o metadatos adquiridos después. Las fichas disponibles actualmente no acreditan por sí solas que sus datos estuvieran disponibles históricamente: comprobar su procedencia temporal o excluir las características cuya disponibilidad no pueda justificarse.
-- Una actualización progresiva del perfil representaría otro escenario y requeriría su propio protocolo sin usar información futura; no se presupone para esta propuesta.
+- **Ampliación opcional:** estudiar una actualización progresiva de los perfiles. Es un escenario distinto y requiere un protocolo propio: cada predicción solo puede usar información disponible estrictamente antes de ella, sin incorporar su propia valoración ni información futura. Informar los resultados por separado; no usarlos para volver a seleccionar o ajustar el modelo principal con test.
 
 ## Decisiones para el profesor antes de la plantilla
 
@@ -59,7 +58,7 @@ El escenario de actualización de los perfiles sigue por concretar:
 2. **Andamiaje:** ¿cuánto código, preparación de datos y orientación se proporcionará y qué tendrá que resolver el alumnado?
 3. **Metodologías:** ¿qué referencias, comparaciones, métricas o técnicas serán obligatorias y cuáles opcionales?
 4. **Condiciones docentes:** ¿qué modalidad, entregables y rúbrica se adoptarán? También quedan por concretar fecha y canal.
-5. **Perfil:** con los cortes ya acordados, ¿se mantiene congelado el perfil durante validación y test o se define y justifica una actualización progresiva?
+5. **Ampliación:** cómo orientar y evidenciar, si se propone, la actualización progresiva sin fuga ni reutilización del test para seleccionar modelos.
 
 ## Transición a plantilla
 
