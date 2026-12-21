@@ -41,11 +41,16 @@ ajusta nada con ella.
    comparación respalda vuestra predicción y si ese segundo modelo sería
    válido al abrir el ticket. Otra pareja debe poder repetir la comprobación.
 4. **Cierre escrito individual, sin IA:** usando vuestros resultados concretos,
-   explicad qué cambió y por qué. Si en lugar de la apertura se predijera a
-   las dos horas, ¿qué campo nuevo sería válido y cuál seguiría siendo
-   posterior? Indicad para qué población se haría la predicción: los tickets
-   aún abiertos a las dos horas, no necesariamente todos los abiertos.
-   ¿Qué cambiaríais para entrenar y evaluar esa nueva población?
+   explicad qué cambió y por qué. Si el F1 sube de 0,504 a 0,848, ¿por qué
+   no elegiríais ese modelo para clasificar tickets al abrirlos? Señalad dónde
+   comprobasteis cuándo se conoce la valoración de cierre y qué diferencia
+   observasteis entre vuestros dos experimentos.
+
+   Si en lugar de la apertura se predijera a las dos horas, ¿qué campo nuevo
+   sería válido y cuál seguiría siendo posterior? Indicad para qué población se
+   haría la predicción: los tickets aún abiertos a las dos horas, no
+   necesariamente todos los abiertos. ¿Qué cambiaríais para entrenar y evaluar
+   esa nueva población?
 
 ## Bitácora individual
 

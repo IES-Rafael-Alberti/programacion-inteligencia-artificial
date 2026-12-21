@@ -102,6 +102,10 @@ resultado experimental se conserve como evidencia de la fuga.**
 ### 80–90 · CIERRE — Transferencia individual
 
 Responder sin IA a las preguntas escritas de la ficha sobre el trabajo propio.
+Preguntar: «Si el F1 sube de 0,504 a 0,848, ¿por qué no elegirías ese modelo
+para clasificar tickets al abrirlos?». Pedir que localicen dónde comprobaron
+cuándo se conoce la valoración y contrasten sus propios resultados. La puntuación
+más alta procede de una variable que no está disponible al predecir.
 Para la variante de las dos horas: ¿qué campo de seguimiento ya podría
 conocerse, cuál seguiría siendo posterior y qué tickets se evaluarían si el
 aviso solo se emite para los que siguen abiertos? Pedir una justificación con
@@ -117,9 +121,10 @@ propone el cambio, se conserva la verificación y se declara no uso.
 
 **Referencia solo docente:** en `ud3`, desde carpeta plana, se obtuvieron 505
 filas de entrenamiento, 71 excluidas por maduración y 192 de prueba; F1 de
-**0,504** sin fuga y **0,848** con `valoracion_cierre`. No mostrar estas cifras
-antes de que el grupo formule su predicción. El contraste ilustra la fuga en
-datos sintéticos; no valida un modelo para tickets reales.
+**0,504** sin fuga y **0,848** con `valoracion_cierre`. La pregunta de cierre
+incluye estas cifras: pedir al alumnado que no lea ese apartado hasta haber
+formulado su predicción. El contraste ilustra la fuga en datos sintéticos; no
+valida un modelo para tickets reales.
 
 ## 8. Cierre y registro
 

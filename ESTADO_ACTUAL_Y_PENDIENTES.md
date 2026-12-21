@@ -6,6 +6,7 @@
 ## Taller transversal de IA — 18/12/2026
 
 - [x] **PIA · preparación y ensayo técnico (21/12/2026):** [guion docente de 90 min](03-machine-learning/99-profesor/20-GUION_PILOTO_IA_TICKETS.md) y [material de tickets](03-machine-learning/03-practicas/taller-ia-tickets/ACTIVIDAD.md), con CSV sintético reproducible, cuaderno base, bitácora y preguntas individuales escritas. Vuelo es solo recordatorio. Ensayado en `ud3` desde carpeta plana: 768 filas, 72 h de maduración, F1 0,504 sin fuga y 0,848 al añadir la valoración posterior al cierre en una copia de prueba. Sin fecha de aula, publicación al alumnado ni calificación.
+- **Cierre individual ampliado (21/12):** pregunta explícita sobre por qué rechazar el modelo con F1 0,848 al abrir los tickets y dónde se comprobó la disponibilidad de la valoración; incorporada a la ficha y al guion.
 - [ ] **PIA · siguiente paso:** revisión docente y decisión de fecha y canal de distribución. El material preparado no cambia el avance confirmado de PCA, clustering y Digits.
 - [ ] **Adaptaciones acordadas (18/12/2026, profesor):** concretar ejercicio y comprobación en SBD (repetición de un delta) y DWES (contrato del alta del catálogo PHP), según el [relevo del 19/12](03-machine-learning/99-profesor/relevo-talleres-ia-2026-12-19.md). Ciclo común: decisión inicial sin IA → delegación acotada → verificación reproducible → transferencia individual sin IA.
 
