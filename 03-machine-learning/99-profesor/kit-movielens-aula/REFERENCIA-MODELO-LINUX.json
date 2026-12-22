@@ -1,0 +1,80 @@
+{
+  "entorno": {
+    "python": "3.10.12",
+    "sistema_operativo": "Linux-7.2.15-76070215-generic-x86_64-with-glibc2.39"
+  },
+  "protocolo": {
+    "corte_validacion_utc": 1640995200,
+    "corte_test_utc": 1672531200,
+    "lambda_pelicula": 10,
+    "lambda_usuario": 10,
+    "ajuste": "dos ajustes secuenciales",
+    "residuos_usuario": "leave-one-out por fila: excluye la propia valoración de la media de película y de la global",
+    "cronologia_residuos": "no cronológico: cada fila usa el resto del entrenamiento, incluidas filas posteriores",
+    "perfiles": "congelados: calculados solo con entrenamiento, sin actualizar con validación ni test",
+    "lectura_test": "solo la marca temporal para el recuento; las valoraciones de test no se interpretan"
+  },
+  "segundos": {
+    "ajuste": 159.39404234899848,
+    "validacion": 37.399839225001415
+  },
+  "recuentos": {
+    "train": 30293045,
+    "validacion": 913105,
+    "test": 794054
+  },
+  "ajuste_usuario": {
+    "metodo": "leave-one-out por fila: media de película y media global sin la propia valoración",
+    "filas_loo": 30293045,
+    "filas_sin_estimacion_loo": 0,
+    "usuarios_vistos_entrenamiento": 193618,
+    "perfiles_usuario": 193618
+  },
+  "entrenamiento_loo": {
+    "recuento": 30293045,
+    "media_global_loo": {
+      "rmse": 1.058798456562911,
+      "mae": 0.8388417297064389
+    },
+    "base_pelicula_loo": {
+      "rmse": 0.9586530437822876,
+      "mae": 0.7400057130871808
+    }
+  },
+  "validacion": {
+    "global": {
+      "recuento": 913105,
+      "base_pelicula": {
+        "rmse": 1.009815133921254,
+        "mae": 0.7652961324939106
+      },
+      "modelo": {
+        "rmse": 0.9862531834831442,
+        "mae": 0.7423693232817916
+      }
+    },
+    "usuario_con_historial": {
+      "recuento": 296549,
+      "base_pelicula": {
+        "rmse": 0.9565624320901128,
+        "mae": 0.7173432143277281
+      },
+      "modelo": {
+        "rmse": 0.8776090079397285,
+        "mae": 0.646749200772836
+      }
+    },
+    "usuario_sin_historial": {
+      "recuento": 616556,
+      "base_pelicula": {
+        "rmse": 1.0344525260095259,
+        "mae": 0.7883603633655084
+      },
+      "modelo": {
+        "rmse": 1.0344525260095259,
+        "mae": 0.7883603633655084
+      }
+    }
+  },
+  "predicciones_test": 0
+}

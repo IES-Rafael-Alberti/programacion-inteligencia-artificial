@@ -1,0 +1,17 @@
+{
+  "python": "3.10.12",
+  "sistema_operativo": "Linux-7.2.15-76070215-generic-x86_64-with-glibc2.39",
+  "segundos": 108.224,
+  "recuentos": {
+    "train": 30293045,
+    "validacion": 913105,
+    "test": 794054
+  },
+  "validacion_usuarios_sin_historial": 616556,
+  "rmse_validacion": {
+    "media_global": 1.085950680428619,
+    "media_usuario": 1.062195042372293,
+    "media_pelicula": 1.009815133921254
+  },
+  "predicciones_test": 0
+}

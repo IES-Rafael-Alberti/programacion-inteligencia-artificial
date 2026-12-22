@@ -1,0 +1,209 @@
+# Proyecto integrador: análisis de valoraciones de películas
+
+> **BORRADOR DOCENTE PARA REVISIÓN. No publicado ni listo para distribuir.** Están acordados los máximos de los tres bloques, los cinco niveles y sus porcentajes, la formación de grupos mediante sorteo aleatorio de momento, habitualmente en parejas y, si hace falta, en grupos de tres, y la entrega individual en Moodle del enlace al repositorio compartido. Los descriptores de los cinco criterios están aprobados (22/12) y el redondeo de la nota está acordado: decimales en las calificaciones intermedias y redondeo habitual solo en la nota final media que se introduce en plataforma. Las rutas de documentación, el reparto `notebooks/`/`src/` y los contenidos de los tres documentos del análisis quedaron aprobados (22/12); siguen pendientes la comprobación de los entregables con instrucciones ejecutables reales y sus evidencias archivables, el tratamiento de otros incumplimientos, las ponderaciones de CE, la regla operativa completa de nota y otros detalles de evaluación, así como la autorización de publicación. Las casillas describen el trabajo, no conceden puntos automáticamente.
+
+> **Previsión docente:** se prevé presentar el proyecto en Moodle para facilitar su lectura anticipada durante las vacaciones, sin exigir trabajo durante ese período. El plazo de entrega queda pendiente de fijar después de vacaciones. Esta previsión no acredita su publicación ni presentación.
+
+> **Estimación provisional de dedicación, no validada en aula:** aproximadamente 20–40 horas por estudiante para la parte obligatoria, incluyendo preparación, documentación y reflexión individual. Las ampliaciones pueden requerir tiempo adicional. Es un juicio orientativo de planificación, no un plazo ni una exigencia de trabajar durante las vacaciones; depende de la experiencia, la coordinación, el equipo y los problemas que planteen los datos de MovieLens 32M. Se ajustará tras observar al alumnado.
+
+## Objetivo y alcance
+
+Estima la valoración observada que una persona daría a una película, en la escala de 0,5 a 5 estrellas, con **MovieLens 32M completo**, disponible en [GroupLens](https://grouplens.org/datasets/movielens/32m/). Revisa las condiciones y licencia del conjunto. El problema no consiste en predecir qué película verá una persona ni en ordenar un catálogo o evaluar un recomendador completo. Una valoración ausente no equivale a una valoración baja.
+
+La regresión es obligatoria y puede aportar **hasta 8 puntos**. La clasificación y el agrupamiento son ampliaciones independientes y opcionales, de **hasta 1 punto cada una**. Sin ampliaciones, el máximo es 8. Para quien realice su entrega individual, la nota de la tarea se propone como suma de regresión (0–8) + clasificación (0–1) + agrupamiento (0–1), con total entre **0 y 10**; cada bloque opcional no realizado aporta 0. En regresión se han acordado 2 puntos para problema, datos y preparación, 3 para referencias y modelo y 3 para evaluación y reflexión. También están acordados los porcentajes de los niveles y los descriptores de los cinco criterios (22/12): los cinco niveles de problema, datos y preparación, de referencias y modelo y de evaluación y reflexión, y los cinco de clasificación y agrupamiento. Faltan concretar el tratamiento de otros incumplimientos, las ponderaciones de CE y otros detalles de evaluación, por lo que **todavía no existe una regla operativa completa para calcular la nota**.
+
+**Redondeo acordado (22/12):** las calificaciones intermedias conservan sus decimales: puntuaciones de criterios, bloques y suma de la tarea. El redondeo habitual —una fracción igual o superior a 0,5 se aproxima al entero superior— se aplica solamente a la nota final media que se introduce en plataforma. La nota del proyecto es una nota de tarea: no es la nota final del módulo ni del período, que se obtiene después con las medias establecidas. No se fija ninguna regla de nota mínima (como una escala mínima de 1); queda pendiente cómo se trata un cero o la no entrega.
+
+## Datos y protocolo común
+
+Antes de explorar, separa todas las valoraciones por instante **UTC**:
+
+| Conjunto | Intervalo |
+|---|---|
+| Entrenamiento | Antes del 01/01/2022 a las 00:00 UTC |
+| Validación | Desde el 01/01/2022 a las 00:00 UTC, inclusive, hasta antes del 01/01/2023 a las 00:00 UTC |
+| Test | Desde el 01/01/2023 a las 00:00 UTC, inclusive |
+
+Comprueba los límites, la asignación y los recuentos sin explorar la distribución ni consultar resultados de test durante el desarrollo. El conjunto completo es accesible desde el principio: **la reserva de test es metodológica, no una protección física**. Explora solo entrenamiento; ajusta con él transformaciones, estadísticas, agregados y modelos. Mantén los perfiles y estadísticas congelados para validación y test, sin actualizarlos con valoraciones posteriores; el recorrido adicional voluntario de perfiles progresivos se recoge justo debajo.
+
+**Perfiles congelados obligatorios y recorrido adicional de perfiles progresivos (decisión del profesor, 22/12).** Los perfiles y estadísticas congelados —calculados con entrenamiento y sin actualizaciones con validación ni test— son la base común obligatoria del proyecto y deben completarse como se describe en las etapas. Tras completar ese escenario, quien quiera puede abordar un **recorrido adicional voluntario de perfiles progresivos**: recalcular los perfiles utilizando para cada predicción solo la información estrictamente disponible antes de ella —por ejemplo, la disponible hasta el día anterior—, documentando explícitamente ese recorrido. Es una opción más compleja: exige ordenar la disponibilidad de la información y sus actualizaciones, evitar el uso de información futura o de la propia valoración de cada fila y mantener una evaluación coherente en cada punto. Los agregados calculados con todo el conjunto de entrenamiento describen ese período en conjunto: no equivalen a una simulación cronológica fila a fila y no deben presentarse como si cada fila de entrenamiento usara solo su propio pasado. No se anuncian puntos extra por realizar ese recorrido adicional: las ampliaciones puntuadas siguen siendo la clasificación y el agrupamiento, el reparto acordado 8 + 1 + 1 no cambia y no puede usarse el test para volver a seleccionar o ajustar el modelo principal. La evaluación concreta de ese recorrido adicional queda pendiente de decisión.
+
+Justifica la disponibilidad temporal de cada variable: que un metadato figure en una ficha actual no prueba que estuviera disponible en el momento histórico de la predicción; excluye los que no puedas justificar. Distingue los agregados usados para describir entrenamiento de las características utilizadas para ajustar un modelo. Por ejemplo, si se quiere predecir una valoración de 5 estrellas y se utiliza una media que incluye esa misma valoración, la media revela parte de la respuesta: es una **fuga de información**.
+
+Revisa las estadísticas derivadas de valoraciones y explica cómo evitas que cada ejemplo de entrenamiento contribuya a las características utilizadas para predecir su propia valoración. No se exige una técnica concreta. Respeta también los cortes temporales y justifica qué información estaba disponible en cada momento: excluir la valoración de la propia fila no impide por sí solo utilizar valoraciones futuras.
+
+Si identificas y explicas el riesgo de autoetiqueta, pero no consigues resolverlo correctamente, podrás recibir puntuación parcial por el análisis realizado, sin que ello valide el modelo con fuga. Un resultado afectado por esa fuga no es fiable.
+
+Define cómo tratar usuarios y películas sin historial de entrenamiento; no elimines sus valoraciones para mejorar la métrica. Consulta el [protocolo](docs/protocolo.md) y el [recorrido](docs/recorrido.md) para ampliar estas indicaciones.
+
+## Trabajo obligatorio: ocho etapas de regresión
+
+### 1. Comprender el problema
+
+- [ ] Explicar para quién puede ser útil estimar una valoración individual y definir qué se predice.
+- [ ] Delimitar que el resultado no mide la ordenación del catálogo ni predice qué película verá la persona.
+
+### 2. Comprender los datos
+
+- [ ] Reservar validación y test por fecha antes del análisis y explorar únicamente entrenamiento.
+- [ ] Describir qué representa una fila y examinar escala, fechas, usuarios, películas, historiales y calidad de los datos de entrenamiento.
+- [ ] Distinguir una valoración ausente de una baja.
+
+### 3. Preparar los datos
+
+- [ ] Documentar y comprobar los cortes, los recuentos, las variables y su disponibilidad temporal.
+- [ ] Ajustar transformaciones, estadísticas y agregados solo con entrenamiento y congelar los perfiles para validación y test.
+- [ ] Explicar el tratamiento de usuarios y películas sin historial y revisar las estadísticas derivadas de valoraciones: justificar cómo se evita la contribución de cada ejemplo a sus propias características de entrenamiento y cómo se respetan los cortes temporales.
+
+### 4. Construir referencias
+
+- [ ] Construir y explicar una referencia de media global y otra de media por película a partir de entrenamiento.
+- [ ] Usar la media global cuando una película no tenga historial.
+- [ ] Comparar ambas en las mismas valoraciones de validación con la métrica elegida.
+
+### 5. Construir un modelo
+
+- [ ] Construir al menos un modelo que incorpore información del usuario, ajustado solo con entrenamiento.
+- [ ] Explicar la información utilizada y qué ocurre cuando un usuario no tiene historial.
+- [ ] Compararlo con las referencias en las mismas valoraciones de validación y explicar si mejora y en qué casos.
+
+### 6. Validar y elegir
+
+- [ ] Comparar referencias y modelo con las mismas filas y métrica; explicar qué error mide, cómo se interpreta y por qué es adecuada. RMSE es una opción, **no es obligatoria**; otra métrica de error justificada también es válida.
+- [ ] Comunicar el error y el número de valoraciones globalmente y para usuarios con y sin historial de entrenamiento. Si un grupo está vacío, indicarlo sin inventar una métrica.
+- [ ] Explicar si hay mejora y para quién; justificar la elección sin consultar test.
+
+### 7. Evaluar en test
+
+- [ ] Fijar primero el modelo y procedimiento elegidos y evaluar el test **una sola vez**, sin reajustar ni volver a elegir con ese resultado.
+- [ ] Comunicar error y recuentos globales y para usuarios con y sin historial, e indicar los grupos vacíos; comparar con validación.
+- [ ] Explicar posibles diferencias, conclusiones y límites del resultado.
+
+Si se usa test para ajustar o seleccionar un modelo, es un **fallo grave**: el resultado de ese test ya no es una evaluación final fiable. Se valorarán las demás evidencias y la penalización se aplicará dentro del bloque de evaluación y reflexión de regresión, de un máximo de 3 puntos:
+
+- Si se detecta y explica el error, la penalización será de **hasta 0,5 puntos**.
+- Si no se detecta el error o se presenta el resultado como válido, será de **hasta 1 punto**.
+
+Son máximos, no descuentos automáticos: se tendrá en cuenta lo ocurrido y la explicación aportada. No se descontará dos veces por el mismo fallo, la puntuación del bloque no será negativa y no se anulará automáticamente el proyecto.
+
+### 8. Reflexionar
+
+- [ ] Resumir qué modelo se eligió y por qué, apoyándose en los resultados.
+- [ ] Identificar al menos una limitación de los datos y otra de la evaluación.
+- [ ] Proponer una mejora o pregunta futura sin presentarla como comprobada.
+
+## Ampliaciones opcionales
+
+### Clasificación: hasta 1 punto
+
+Predice si una valoración **observada** es alta (4 estrellas o más) o no alta (menos de 4); una valoración ausente no es un ejemplo negativo. Reutiliza los cortes y perfiles comunes.
+
+- [ ] Explicar la etiqueta y mostrar el reparto de clases en entrenamiento.
+- [ ] Construir un clasificador y compararlo con una referencia sencilla en las mismas filas de validación.
+- [ ] Evitar usar como entrada la valoración que genera la etiqueta o información posterior; ninguna característica de una fila puede incluir la propia valoración que genera su etiqueta. Explicar cómo se comprueba, sin exigir una técnica concreta.
+- [ ] Elegir y justificar una métrica de clasificación, comparar e interpretar el resultado.
+
+La evaluación en test de clasificación **es opcional**. Si se realiza, fija antes el modelo de clasificación con validación, evalúalo en el test reservado y no vuelvas a elegirlo con ese resultado. Es una evaluación distinta de la de regresión: ningún resultado de test de regresión o clasificación se utiliza para seleccionar o ajustar modelos o procedimientos de ninguno de los dos problemas. Detalles: [ampliación de clasificación](docs/ampliacion-clasificacion.md). Si la realizas, registra su procedimiento, evidencias e interpretación en `docs/ampliacion-1-resultados.md`.
+
+### Agrupamiento: hasta 1 punto
+
+Agrupa películas con características construidas **solo con valoraciones de entrenamiento**, sin usar validación ni test para construir características o grupos.
+
+- [ ] Explicar las variables elegidas y cómo se obtienen de entrenamiento.
+- [ ] Explicar su preparación y justificar el método de agrupación.
+- [ ] Mostrar el tamaño y las características de cada grupo para compararlos.
+- [ ] Interpretar qué representa cada grupo y sus diferencias, y reconocer al menos una limitación. Si hay películas sin asignar, indicar cuántas y cómo se han tratado.
+
+Los grupos no son automáticamente géneros ni prueban similitud de contenido. Detalles: [ampliación de agrupamiento](docs/ampliacion-clustering.md). Si la realizas, registra su procedimiento, evidencias e interpretación en `docs/ampliacion-2-resultados.md`.
+
+## Pistas opcionales
+
+- Una media calculada con pocas valoraciones puede ser poco representativa; considera cómo tratar esa incertidumbre.
+- Una mejora global puede ocultar un comportamiento diferente para usuarios nuevos.
+- En clasificación, piensa si acertar la clase más frecuente basta cuando las clases están desequilibradas.
+- En agrupamiento, considera el efecto de escalas diferentes y de películas con pocas valoraciones.
+
+## Entrega principal: repositorio y evidencias
+
+De momento, los grupos se formarán mediante **sorteo aleatorio**, habitualmente en parejas y, si hace falta, en grupos de tres. Cada integrante debe entregar personalmente en **Moodle** el enlace al repositorio compartido de su equipo y el identificador del último commit que entrega: la entrega de otra persona del equipo no sustituye la propia. **Sin entrega individual no hay nota.** Esto no significa automáticamente un cero, un suspenso definitivo ni una sanción por retraso; el tratamiento y los plazos están pendientes de concretar. Cada integrante incluirá en el repositorio compartido un documento individual identificado con la explicación de su aportación personal al trabajo del equipo, sus conclusiones, lo que ha aprendido y las dificultades encontradas. Puede incluir también otras reflexiones. Una eventual entrega adicional del documento individual en Moodle está pendiente de decisión. Las rutas de documentación de la siguiente organización —`docs/analisis.md` como índice, `docs/preparacion.md`, `docs/modelado.md`, `docs/evaluacion.md`, `docs/ampliacion-1-resultados.md` y `docs/ampliacion-2-resultados.md` para las evidencias de las ampliaciones que se realicen, `docs/uso-ia.md` para la trazabilidad común del uso de IA y `docs/individual/`— quedaron aprobadas por el profesor el 22/12, junto con el reparto de código: **`notebooks/`** para la exploración, los experimentos y el análisis ejecutable, y **`src/`** solo para el código reutilizable que el equipo decida extraer. La plantilla ya incluye `src/movielens_split.py` para la preparación verificable de los datos. Desarrollar código nuevo en `src/` **no es obligatorio**: el trabajo puede resolverse con cuadernos claros y ejecutables que sigan las instrucciones del `README.md`. Las demás ubicaciones no recogidas en la tabla siguiente siguen siendo una **propuesta para revisión docente**.
+
+Las personas de un mismo equipo pueden recibir notas diferentes. Las reflexiones son personales, aunque pueden compartir conclusiones derivadas del trabajo común: la coincidencia de conclusiones por sí sola no se penaliza. Si se detecta texto sustancialmente copiado, se revisará y se pedirá una explicación antes de aplicar una posible penalización.
+
+Se permite utilizar IA como apoyo. Cada estudiante es responsable de comprender, comprobar y explicar lo que entrega. La reflexión individual debe redactarla cada estudiante a partir de su propia experiencia: no se debe presentar como propio un texto generado por IA.
+
+El equipo documenta en `docs/uso-ia.md` las herramientas de IA y los usos relevantes, las aportaciones incorporadas al trabajo y cómo se verificaron. Cada integrante indica en su documento individual su propio uso o no uso de IA, además de mantener su reflexión personal. Cuando se utilice IA, conserva en el repositorio el prompt inicial relevante y una selección de los prompts que hayan influido en decisiones, código o análisis importantes; para cada uno, indica qué aportó la respuesta y cómo se comprobó. No es necesario guardar todos los prompts ni usar un formato específico. No incluyas claves ni datos sensibles. Esta trazabilidad permite revisar el proceso, pero no garantiza reproducir exactamente las respuestas de la IA.
+
+Una impresión de uso de IA no recorta la calificación por sí sola: la nota no se trunca por esa sola apreciación. La comprensión y el aprendizaje se valoran mediante las evidencias individuales, la reflexión personal y la trazabilidad; si hace falta, se solicitará al estudiante que explique una decisión o un resultado. Lo observado se refleja en los criterios pertinentes de la rúbrica. No se añade un procedimiento obligatorio adicional ni pesos o presunción de uso de IA en la calificación.
+
+El repositorio debe explicar cómo preparar el entorno y obtener los datos, las versiones y configuraciones relevantes, los comandos o cuadernos en orden y cómo generar y verificar los resultados. Si se producen variaciones en los resultados, deben explicarse.
+
+| Ruta desde la raíz — aprobada el 22/12 | Evidencia observable |
+|---|---|
+| `README.md` | Objetivo, organización e instrucciones para preparar el entorno, obtener los datos, ejecutar el trabajo y verificar sus resultados, con sus limitaciones. Debe incluir, además de esas instrucciones técnicas, un enlace al enunciado de la tarea y al índice `docs/analisis.md` del análisis del equipo (mientras ese índice no exista, indícalo como documento pendiente en lugar de enlazarlo). |
+| `docs/analisis.md` | Índice central del análisis, con enlaces a los documentos por bloques. |
+| `docs/preparacion.md` | Etapas 1–3: comprender el problema, comprender los datos y preparar los datos. |
+| `docs/modelado.md` | Etapas 4–5: construir referencias y construir un modelo, con las comparaciones en validación. |
+| `docs/evaluacion.md` | Etapas 6–8: comparación conjunta y elección, evaluación en test y reflexión final. |
+| `notebooks/` y `src/` | Análisis ejecutable: exploración, experimentos y etapas del trabajo en `notebooks/`; en `src/`, únicamente el código reutilizable que el equipo extraiga, junto al `src/movielens_split.py` incluido en la plantilla. Identifica su ubicación y ejecución en la documentación. No es obligatorio desarrollar código nuevo en `src/`: basta con cuadernos claros y ejecutables que sigan el `README.md`. |
+| `docs/ampliacion-1-resultados.md` | Solo si se realiza la ampliación de clasificación: procedimiento, evidencias e interpretación de esa ampliación. Es distinta de la guía `docs/ampliacion-clasificacion.md`, que orienta cómo hacerla. |
+| `docs/ampliacion-2-resultados.md` | Solo si se realiza la ampliación de agrupamiento: procedimiento, evidencias e interpretación de esa ampliación. Es distinta de la guía `docs/ampliacion-clustering.md`, que orienta cómo hacerla. |
+| `docs/uso-ia.md` | Trazabilidad común del equipo sobre el uso de IA: herramientas y usos relevantes, aportaciones incorporadas, cómo se comprobaron y la selección de prompts exigida arriba. |
+| `docs/individual/` | Un documento identificado por cada integrante: su aportación personal al trabajo del equipo, sus conclusiones, lo que ha aprendido y las dificultades encontradas, e incluye la indicación de su uso o no uso de IA. Nombre del archivo: nombre y apellidos del integrante sin tildes ni espacios, separados por guiones (p. ej. `docs/individual/ana-garcia-lopez.md`). |
+
+Las rutas de la tabla quedaron aprobadas el 22/12; lo que sigue pendiente de aprobación es su comprobación en la revisión docente, incluidas las instrucciones ejecutables reales y las evidencias archivables. Las evidencias deben permitir revisar lo realizado y relacionar resultados con el código y los datos utilizados. No se versionan el conjunto original, archivos CSV ni salidas de datos generadas; documenta cómo obtenerlos y prepararlos localmente.
+
+El profesor aprobó (22/12) los contenidos de los tres documentos del análisis; este detalle orienta su elaboración y la revisión de las evidencias, sin que sea necesario duplicar íntegramente el contenido de los cuadernos:
+
+- **`docs/preparacion.md` (etapas 1–3):** el problema (qué valoración se predice y sus límites), los datos (qué contiene una fila, la exploración realizada solo con entrenamiento y su calidad), la preparación (cortes temporales y recuentos, variables construidas y tratamiento de usuarios y películas sin historial) y las comprobaciones (disponibilidad temporal de la información y cómo se aborda la fuga, incluida la autoetiqueta). Se explica qué se hizo, por qué y con qué comprobaciones, con sus resultados y referencias al código que los genera. Se conserva la condición ya acordada: identificar y explicar la fuga de autoetiqueta sin resolverla correctamente permite puntuación parcial por el análisis realizado, sin que ello valide el modelo con fuga ni exija la resolución como requisito nuevo.
+- **`docs/modelado.md` (etapas 4–5):** las dos referencias —media global y media por película, esta última con su alternativa para películas sin historial—, el modelo con información del usuario (variables, preparación y tratamiento de usuarios sin historial) y los resultados y comparaciones en validación, con referencia al código que los genera. La comparación conjunta, la elección del modelo y su justificación permanecen en `docs/evaluacion.md`.
+- **`docs/evaluacion.md` (etapas 6–8):** la validación y la elección (métrica utilizada, comparación conjunta de referencias y modelo en las mismas valoraciones y justificación de la elección) y la evaluación en test, respetando su uso único: resultado final, errores y recuentos globales y por usuarios con y sin historial, comparación con la validación y grupos vacíos indicados sin inventar métrica. También la reflexión final: conclusiones, al menos una limitación de los datos y otra de la evaluación, y una mejora o pregunta futura sin darla por comprobada. Con referencias al código que genera los resultados y las demás condiciones ya acordadas (sin reelegir ni reajustar con test, sin sustituir desgloses por un único número global y sin consultar test para justificar la elección).
+
+Se corregirá el **último commit anterior a la hora de cierre** en la rama elegida. Se utilizará la rama principal; si el equipo quiere que se corrija otra rama, debe avisar de cuál. Los commits posteriores no se corregirán salvo que exista una explicación muy justificada. El identificador entregado ayuda a dejar constancia de la versión, pero no demuestra que se haya subido al repositorio; tampoco la fecha registrada en un commit demuestra por sí sola que estuviera publicado y disponible antes del cierre. El procedimiento verificable para establecer esa disponibilidad y tratar las excepciones está pendiente.
+
+## Correspondencia orientativa de evidencias con RA y CE
+
+RA2: «Desarrolla aplicaciones de Inteligencia artificial utilizando entornos de modelado». Esta correspondencia es cualitativa y **separada de los puntos de la tarea**; las ponderaciones curriculares y los descriptores definitivos de los CE requieren aprobación.
+
+| CE verificable | Evidencias propuestas para revisión |
+|---|---|
+| **RA2.c**: definir el modelo según el problema planteado | Definición del problema, variables disponibles, justificación y selección del modelo en el análisis. |
+| **RA2.d**: implementar la aplicación de IA | Código identificable y documentación de preparación, referencias, modelo y ejecución. |
+| **RA2.e**: evaluar los resultados obtenidos | Métrica justificada, comparaciones de validación, evaluación final de regresión, recuentos, interpretación y límites. |
+
+Estos CE son potenciales: ninguna evidencia ni ampliación los **acredita automáticamente**; su contribución dependerá de la evidencia concreta y de su revisión. Las ponderaciones de Séneca no se transfieren por defecto a los puntos de esta tarea. Habrá que prever revisión de evidencias por persona para cada CE, sin presumir que el producto compartido demuestra por sí solo la aportación individual.
+
+## Rúbrica cualitativa — descriptores de los cinco criterios aprobados (revisión parcial)
+
+Están acordados cinco niveles para cada criterio, incluidas las ampliaciones: **Avanzado (100 %)**, **Adecuado (75 %)**, **En desarrollo (50 %)**, **Muy incompleto (25 %)** y **Sin evidencia evaluable (0 %)**. Se aplica el porcentaje al máximo del criterio. El profesor ha aprobado (22/12) los descriptores de los cinco criterios: los cinco niveles de los tres criterios de regresión y los cinco de clasificación y agrupamiento. Los tres niveles inferiores de los dos primeros criterios se han confirmado con el sentido general de trabajo evaluable pero parcial en 50 % (implementación, preparación o explicación incompletas, con aspectos importantes sin cubrir) y de fragmento o descripción comprobable insuficiente para valorar el proceso completo en 25 %; los descriptores concretos de la tabla ya recogen ese sentido y sus distinciones, por lo que no han requerido cambios. Esta aprobación cubre los descriptores de los criterios, no la revisión completa de la evaluación ni la autorización de publicación.
+
+| Bloque y evidencia | Avanzado (100 %) | Adecuado (75 %) | En desarrollo (50 %) | Muy incompleto (25 %) | Sin evidencia evaluable (0 %) |
+|---|---|---|---|---|---|
+| Regresión: problema, datos y preparación; análisis y código (máximo: 2) | Delimita el problema, documenta cortes, disponibilidad y riesgos, incluidos autoetiqueta y casos sin historial, realiza comprobaciones y justifica cómo ha abordado los riesgos. | Delimita el problema, documenta cortes y preparación, identifica los riesgos principales y realiza comprobaciones básicas, aunque la justificación sea incompleta. | Describe parcialmente el problema o la preparación; faltan comprobaciones o alguna explicación relevante. | Aporta solo una descripción o fragmento comprobable de los datos o la preparación, sin explicar la mayor parte del proceso. | No aporta evidencia evaluable sobre el problema, los datos o su preparación. |
+| Regresión: referencias y modelo; código y análisis (máximo: 3) | Implementa y explica ambas referencias y el modelo con usuario; compara de forma coherente, explica casos sin historial, justifica sus decisiones y explica qué aporta el modelo frente a las referencias. | Implementa las referencias y el modelo y documenta su comparación y tratamiento de casos sin historial de forma comprobable, aunque la justificación sea limitada. | Hay implementación o comparación parcial, con explicaciones o tratamiento incompletos. | Solo aporta algún fragmento comprobable de una referencia o del modelo, sin comparación suficiente. | No aporta implementación ni comparación evaluable. |
+| Regresión: evaluación y reflexión; resultados y análisis (máximo: 3) | Justifica la métrica y la elección del modelo, presenta resultados, recuentos y desgloses, respeta test e interpreta diferencias y limitaciones. | Presenta comparación, elección, test reservado, recuentos y desgloses, aunque alguna justificación o interpretación sea limitada. | Presenta resultados, pero faltan desgloses, justificaciones o reflexiones importantes. | Aporta algún resultado o comentario comprobable, sin evaluación suficiente. | No aporta resultados ni reflexión evaluables. |
+| Clasificación opcional; código y análisis (máximo: 1) | Construye y compara clasificador y referencia, justifica etiqueta y métrica, explica la prevención de fuga e interpreta los resultados. | Construye y compara clasificador y referencia, explica etiqueta, prevención de fuga y métrica, aunque alguna justificación o interpretación sea limitada. | Presenta implementación o comparación parcial, o faltan explicaciones importantes. | Solo aporta un fragmento comprobable de clasificación, sin comparación o explicación suficientes. | No se realiza o no se aporta evidencia evaluable de clasificación. |
+| Agrupamiento opcional; código y análisis (máximo: 1) | Construye grupos solo con entrenamiento, justifica características y método e interpreta los grupos con evidencia y límites. | Construye grupos solo con entrenamiento, explica tamaños y diferencias, interpreta los grupos e indica una limitación, aunque la justificación sea limitada. | Presenta agrupamiento o interpretación parcial. | Solo aporta un fragmento comprobable de agrupamiento, sin descripción o interpretación suficientes de los grupos. | No se realiza o no se aporta evidencia evaluable de agrupamiento. |
+
+Las tres filas de regresión suman un máximo de 8 puntos (2 + 3 + 3). Por ejemplo, en un criterio de 2 puntos los niveles equivalen, respectivamente, a **2 / 1,5 / 1 / 0,5 / 0 puntos**. «Sin evidencia evaluable» distingue la ausencia de evidencia o una evidencia que no permite evaluar el criterio de una evidencia escasa pero comprobable. Un incumplimiento del protocolo es una cuestión distinta y debe identificarse y revisarse sin asignarle automáticamente un nivel. Para el uso de test al ajustar o seleccionar un modelo se aplica lo acordado en el apartado 7, sin bajar automáticamente de nivel y volver a descontar por el mismo fallo; se valoran las demás evidencias. El tratamiento de otros incumplimientos queda pendiente. Si se hace test opcional de clasificación, también debe respetarse su reserva y selección previa. En la nota se aplica lo acordado sobre redondeo: decimales en las calificaciones intermedias y redondeo habitual solo en la nota final media que se introduce en plataforma.
+
+## No se exige
+
+- Una herramienta, biblioteca, algoritmo o métrica de regresión concretos, ni alcanzar una cifra de error predeterminada.
+- Una segunda descarga para las ampliaciones, realizar las ampliaciones o evaluar clasificación en test.
+- Un recomendador completo, ordenación del catálogo, predecir visualizaciones o convertir valoraciones ausentes en negativas.
+- Desarrollar código nuevo en `src/`: el análisis puede resolverse íntegramente con cuadernos claros y ejecutables que sigan las instrucciones del `README.md`.
+- Despliegue, servicio web, base de datos, infraestructura en la nube o un formato adicional de entrega no aprobado.
+- Versionar datos originales, CSV o salidas generadas.
+- Guardar todos los prompts ni incluir claves o datos sensibles para documentar el uso de IA.
+
+## Condiciones pendientes antes de publicar
+
+- Comprobar los entregables y cómo se comprobarán, con instrucciones ejecutables reales y evidencias archivables. Las rutas de documentación, el reparto `notebooks/`/`src/` y los contenidos de los tres documentos del análisis quedaron aprobados el 22/12.
+- Revisar la formulación y la evaluación de la exigencia acordada sobre autoetiqueta en las características de entrenamiento del modelo de regresión, sin imponer una técnica concreta.
+- Decidir la evaluación concreta del recorrido adicional voluntario de perfiles progresivos, sin puntos anunciados por ese recorrido ni cambios en el reparto acordado 8 + 1 + 1.
+- Concretar las posibles preguntas adicionales del documento individual —cuya ruta `docs/individual/` y convención de nombre quedaron aprobadas el 22/12—, decidir si habrá una entrega adicional de ese documento en Moodle y definir el procedimiento verificable de revisión individual por CE.
+- Decidir la visibilidad, la fecha y hora límite, la política de retrasos y reenvíos y el procedimiento de corrección. Concretar un procedimiento verificable para establecer que la versión estaba disponible antes del cierre y para tratar las excepciones; la fecha del commit por sí sola no acredita su publicación.
+- Concretar el tratamiento de otros incumplimientos y decidir las ponderaciones de CE; los descriptores de los cinco criterios ya están aprobados y el redondeo está acordado (decimales en las calificaciones intermedias y redondeo habitual solo en la nota final media que se introduce en plataforma). Queda pendiente cómo se trata un cero o la no entrega y si se fija alguna nota mínima. No confundir esto con los repartos acordados 8 + 1 + 1 y 2 + 3 + 3 ni con los niveles y porcentajes acordados.
+- Estimar y validar el esfuerzo y tiempo disponibles; revisar que el alcance sea viable. La partición se ha probado, pero la viabilidad integral del trabajo y del entorno aún no está probada.
+- Decidir si habrá un cuestionario asociado y, en su caso, su peso.
+- Revisar coherencia curricular, accesibilidad y enlaces, y autorizar expresamente la publicación y distribución.

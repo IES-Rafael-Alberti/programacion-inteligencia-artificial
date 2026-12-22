@@ -1,0 +1,58 @@
+{
+  "entorno": {
+    "python": "3.10.12",
+    "sistema_operativo": "Linux-7.2.15-76070215-generic-x86_64-with-glibc2.39"
+  },
+  "protocolo": {
+    "corte_validacion_utc": 1640995200,
+    "corte_test_utc": 1672531200,
+    "lambda_pelicula": 10,
+    "lambda_usuario": 10,
+    "ajuste": "dos ajustes secuenciales"
+  },
+  "segundos": {
+    "ajuste": 146.60060338199946,
+    "validacion": 45.43891507099943
+  },
+  "recuentos": {
+    "train": 30293045,
+    "validacion": 913105,
+    "test": 794054
+  },
+  "validacion": {
+    "global": {
+      "recuento": 913105,
+      "base_pelicula": {
+        "rmse": 1.009815133921254,
+        "mae": 0.7652961324939106
+      },
+      "modelo": {
+        "rmse": 0.9863016459255297,
+        "mae": 0.7424025048972469
+      }
+    },
+    "usuario_con_historial": {
+      "recuento": 296549,
+      "base_pelicula": {
+        "rmse": 0.9565624320901128,
+        "mae": 0.7173432143277281
+      },
+      "modelo": {
+        "rmse": 0.8777766897997618,
+        "mae": 0.6468513703940088
+      }
+    },
+    "usuario_sin_historial": {
+      "recuento": 616556,
+      "base_pelicula": {
+        "rmse": 1.0344525260095259,
+        "mae": 0.7883603633655084
+      },
+      "modelo": {
+        "rmse": 1.0344525260095259,
+        "mae": 0.7883603633655084
+      }
+    }
+  },
+  "predicciones_test": 0
+}

@@ -2,7 +2,7 @@
 
 > **Borrador para revisión docente.** Esta ampliación no está publicada ni sustituye al enunciado o la rúbrica definitivos.
 
-Esta ampliación puede aportar **hasta 1 punto** dentro del reparto confirmado del capstone. Es opcional: sin realizar ninguna ampliación, la puntuación máxima es 8. La rúbrica detallada, los criterios de calificación, los entregables, las fechas y la modalidad siguen pendientes de concretar.
+Esta ampliación puede aportar **hasta 1 punto** dentro del reparto confirmado del capstone. Es opcional: sin realizar ninguna ampliación, la puntuación máxima es 8. Los descriptores de sus cinco niveles quedaron aprobados (22/12) y están registrados en el borrador del enunciado; si la realizas, registrarás sus evidencias en `docs/ampliacion-1-resultados.md`. Siguen pendientes la publicación, las fechas y los demás detalles de evaluación.
 
 ## Problema
 

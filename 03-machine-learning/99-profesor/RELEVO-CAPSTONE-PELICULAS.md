@@ -1,0 +1,130 @@
+# Relevo del capstone Películas — cambio de ordenador (23/12/2026)
+
+> **Documento docente privado. No publicado, no distribuible al alumnado.**
+> **Fecha:** 23/12/2026. **Objetivo:** permitir continuar el trabajo del capstone en otro ordenador **sin desviaciones**: este documento solo contrasta hechos verificados contra los ficheros actuales y deja las decisiones abiertas donde están. No aprueba, no impone y no fija nada nuevo.
+>
+> **Nota de privacidad:** este documento no contiene nombres, correos, identificadores de alumnado ni notas. Vive en `03-machine-learning/99-profesor/`, carpeta **ignorada por Git** (patrón `*profe*` de `.gitignore`): igual que `PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md`, **no viaja por Git** ni a `origin` ni al remoto docente; solo existe en los árboles de ficheros de los equipos que lo lleven. Jamás debe publicarse en el repositorio público.
+>
+> La fuente de verdad sigue siendo `ESTADO_ACTUAL_Y_PENDIENTES.md` (raíz del módulo). Si algo de este relevo contradice la hoja, manda la hoja.
+
+---
+
+## 1. Estado de transporte — sin afirmar sincronización ni push
+
+Hechos verificados en este equipo con `git status --short` y `git log`, sin hacer `fetch` ni `push`:
+
+- La rama activa es **`teacher`**. El enunciado renombrado, el kit corregido, sus pruebas, las referencias, la propuesta y este relevo se consolidan en el commit que contiene este documento.
+- **Siguen otros cambios previos sin consolidar**, ajenos al alcance de este relevo; no se han descartado ni incluido automáticamente.
+- **No se ha hecho push de este trabajo ni se ha confirmado el estado remoto.** No dar por hecho que el otro ordenador puede recuperarlo con un `pull`.
+- El ZIP no viaja por Git: el profesor ha indicado que se transporta por **Unison**. Antes de trabajar en destino, comprobar rama, commit y hash del ZIP.
+
+## 2. Rama y remotos
+
+Según `ESTRATEGIA_REPOSITORIOS.md` y `git remote -v` (verificado):
+
+- **`teacher`** (rama local, fuente de verdad docente) → remoto **`teacher`**: `https://github.com/IES-Rafael-Alberti/programacion-inteligencia-artificial-docente.git` (repositorio **privado del profesorado**).
+- **`origin`** → `https://github.com/IES-Rafael-Alberti/programacion-inteligencia-artificial.git`: repositorio **público del alumnado**.
+- Regla innegociable: **el repositorio público jamás recibe** `99-profesor/`, `00-planificación/`, la hoja de ruta, la propuesta de evaluación, este relevo, el kit, guiones ni GIFT. La publicación a `origin/main` solo por exportación filtrada y revisada según `ESTRATEGIA_REPOSITORIOS.md`. La rama local `public-students` es instantánea de preparación, no rama de trabajo.
+
+## 3. Copia en disco obsoleta al último control
+
+- El disco duro era el canal de copia de seguridad entre equipos (Unison manual). **Al último control registrado, la copia de disco está obsoleta**: el protocolo de sincronización (`../00-dia-a-dia/PROTOCOLO-SINCRONIZACION.md`, «Incidencia abierta del 25/11») deja constancia de que los repositorios de casa y disco quedaron en estados distintos y por revisar, y no consta en la hoja que se haya conciliado después.
+- Por tanto **no se puede usar el disco como vía de transporte del relevo sin más**: montarlo no equivale a sincronizar. Si se usa, antes ejecutar el protocolo Unison manual (comparar, decidir dirección por fichero, preservar ambas versiones en colisión, revisar Git por repositorio) y registrar qué queda sin conciliar. Verificar en el equipo destino que los ficheros clave de este relevo están presentes y coinciden, sin presuponerlo.
+
+## 4. Restricciones Syncthing (bóveda del día a día)
+
+- La carpeta `00-dia-a-dia/` (en `Modulos/`, fuera de este repositorio) se sincroniza con **Syncthing**, no con Unison: escritorio de casa, móvil y portátil del instituto escriben sobre los mismos ficheros. No renombrar para ordenar y **no borrar un `*.sync-conflict-*` sin compararlo antes**.
+- **La bóveda no ha registrado los acuerdos del capstone del 21–23/12**: sus últimas menciones al capstone son del 16/12. La hoja lo registra como «Bóveda pendiente de actualización». **No escribir en la bóveda** (`POR-DONDE-VAMOS.md`, `TAREAS.md`, diarios) hasta que el profesor confirme que el intercambio de Syncthing entre dispositivos es seguro. Este relevo tampoco la toca.
+- La bóveda lleva solo la línea de estado; el detalle manda en `HORIZONTE.md` y en `ESTADO_ACTUAL_Y_PENDIENTES.md`.
+
+## 5. Ficheros del relevo y transporte
+
+El relevo, la propuesta, los scripts, las pruebas y las referencias se incluyen explícitamente en Git docente pese a las reglas de exclusión. El ZIP y su comprobante siguen fuera de Git y viajan por Unison. Verificar todo en destino:
+
+| Fichero | Papel |
+|---|---|
+| `03-machine-learning/99-profesor/RELEVO-CAPSTONE-PELICULAS.md` | este documento |
+| `03-machine-learning/99-profesor/PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md` | propuesta de evaluación privada (sección 10) |
+| `03-machine-learning/99-profesor/kit-movielens-aula/capstone-movielens-aula.zip` (+ `.sha256`) | kit de aula con el dataset, 238 990 482 bytes (sección 8) |
+| `03-machine-learning/99-profesor/kit-movielens-aula/` (scripts, guías, `REFERENCIA-*.json`, `REGISTRO-AULA.md`) | kit docente; los ficheros de la carpeta **sí** están versionados salvo el ZIP y lo ignorado |
+| `03-machine-learning/99-profesor/kit-movielens-aula/pruebas_entrenar_movielens.py` | 36 pruebas del kit (fuera del ZIP) |
+
+Otros ignorados por Git y relevantes: `Moodle/`, `INFORME_COPIA.md`, `00-planificación/` (salvo excepciones puntuales), `graphify-out/` está versionado pero solo en docente.
+
+## 6. Cronología de las decisiones finales (contrastada con los ficheros actuales)
+
+Todo lo siguiente está registrado en la hoja de ruta y en el borrador del enunciado; se cita, no se reabre:
+
+- **21/12 — Tarea y datos:** una sola tarea integradora antes de redes neuronales, con etapas CRISP-DM 1–8 documentadas; sin despliegue. Dataset MovieLens 32M completo entregado desde el principio (la reserva del test es metodológica, no de acceso). Cortes temporales comunes: entrenamiento antes de 01/01/2022 00:00 UTC, validación hasta antes de 01/01/2023 00:00 UTC, test desde ahí; recuentos del ensayo 30 293 045 / 913 105 / 794 054. Recorrido en 8 pasos con referencias, modelo con información del usuario y evaluación única en test.
+- **22/12 — Perfiles, decisión final del profesor (sustituye la indicación intermedia de elegir un solo camino):** los **perfiles congelados** (calculados solo con entrenamiento, sin actualizar con validación ni test) son la **base común obligatoria**. El recorrido de **perfiles progresivos** (información estrictamente anterior a cada predicción) es **adicional y voluntario, solo después de completar el congelado**, con documentación expresa. **No se anuncian puntos** por el progresivo: las ampliaciones puntuadas siguen siendo clasificación y clustering; no usar test para reelegir o reajustar el modelo principal. Los agregados de todo el entrenamiento no equivalen a simulación histórica fila a fila y no deben presentarse como tal. La evaluación concreta del recorrido adicional queda pendiente de decisión docente. Un eventual reconocimiento discrecional a quien haga ambos es mera consideración del profesor, **no decisión ni promesa**, y solo consta en la hoja. Incorporado al enunciado y a `docs/protocolo.md`.
+- **22/12 — Reparto 8 + 1 + 1:** hasta 8 por el recorrido obligatorio de regresión (2 problema/datos/preparación + 3 referencias/modelo + 3 evaluación/reflexión), hasta 1 por clasificación de valoraciones observadas (umbral acordado: ≥ 4 estrellas «altas») y hasta 1 por clustering de películas con información de entrenamiento. Quien no haga ampliaciones opta como máximo a 8. Descriptores de los cinco criterios aprobados el 22/12, incluidos los tres niveles inferiores de los dos primeros.
+- **22/12 — Preguntas individuales después de la entrega:** el profesor **ya decidió** hacer preguntas a cada estudiante sobre su propio proyecto después de la entrega, durante la ventana de corrección, como verificación de comprensión individual. Pendientes solo **operativa, canal y valor probatorio**. No crea defensa oral con formato fijo ni requisito de entrega nuevo.
+- **22/12 — Fecha pospuesta:** previsión de presentar el proyecto en Moodle para lectura anticipada durante las vacaciones (sin exigir trabajo en ese período) y **fijar el plazo de entrega después de vacaciones**. Sin fecha fijada; pendiente revisar y aprobar el borrador antes de distribuirlo.
+- **22/12 — Nombre del enunciado:** `ProyectoIntegrador_AnalisisValoracionesPeliculas.md`, en `03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/`, nombre exclusivamente ASCII (evita el problema de codificación pendiente en Windows). El README orienta y enlaza, no sustituye al enunciado.
+- **22/12 — Rutas aprobadas:** `docs/analisis.md` (índice), `docs/preparacion.md` (etapas 1–3), `docs/modelado.md` (etapas 4–5 con comparaciones en validación), `docs/evaluacion.md` (etapas 6–8, con la elección), `docs/individual/<nombre-apellidos-sin-tildes-ni-espacios>.md`, `docs/ampliacion-1-resultados.md` y `docs/ampliacion-2-resultados.md` (solo si se hace cada ampliación; sustituyen la idea retirada de `docs/ampliaciones.md`), `docs/uso-ia.md` (trazabilidad común). Código: `notebooks/` para exploración y análisis ejecutable, `src/` solo para código reutilizable extraído (ya incluye `src/movielens_split.py`); no se obliga a código nuevo en `src/`. No versionar MovieLens ni los CSV generados. Los ficheros `docs/…` de entregas del alumnado **no se crean**: son entregas.
+
+## 7. Trabajos realizados y su evidencia
+
+| Trabajo | Evidencia |
+|---|---|
+| Plantilla autónoma verificada (22/12) | `plantilla-capstone/` con `src/movielens_split.py`; 13 pruebas sintéticas OK en Linux; partición re-ejecutada con ruta con espacios (47,10 s, recuentos idénticos); saneamiento documental del 22/12 tarde |
+| Enunciado y rúbrica en borrador (22/12) | `ProyectoIntegrador_AnalisisValoracionesPeliculas.md`: 8 etapas, checklist, rúbrica 8+1+1, correspondencia orientativa RA2.c/d/e; descriptores aprobados |
+| Flujo integral con datos reales (22/12, tarde) | Script auxiliar en `/tmp/opencode/pia-integral-20261222/` (temporal, sección 9): mecánica de los pasos 4–7, **no conforme por autoetiqueta** (sección 8) |
+| Variante LOO y revisión independiente (22/12) | `/tmp/opencode/pia-integral-20261222/flujo_integral_loo.py` + `pruebas_loo.py` (31 pruebas) + `resultado-flujo-integral-loo.json`; nunca abre test |
+| Corrección trasladada al kit (22/12 noche) | `kit-movielens-aula/entrenar_movielens.py` con residuos leave-one-out; revalidación solo train/validación sin abrir test; `REFERENCIA-MODELO-LINUX.json` nuevo |
+| Espionaje de apertura corregido y ZIP regenerado (23/12) | `pruebas_entrenar_movielens.py` corregido (intercepta `io.open` y `builtins.open`); **36 pruebas superadas** (exit 0, re-ejecutadas el 23/12 para este relevo); ZIP regenerado entrada a entrada preservando `ml-32m.zip` byte a byte |
+| Referencias antiguas marcadas | `REFERENCIA-MODELO-LINUX-no-conforme.json` conserva el ajuste antiguo autoetiquetado como histórico; **no confundir** con la referencia vigente |
+
+## 8. Riesgo de autoetiqueta: detectado, corregido en el kit, 36 pruebas
+
+- **Hallazgo (22/12):** en la fase B del flujo integral y en el ajuste del kit, el residuo de entrenamiento se calculaba contra medias de película y global **que incluían la propia fila** — autoetiqueta, exactamente la contribución de cada ejemplo a sus propias características que el enunciado pide evitar y explicar.
+- **Corrección en el kit (22/12 noche):** residuos **leave-one-out por fila** en `entrenar_movielens.py`; casos borde sin datos inventados (película con una sola observación decae en el prior global LOO; entrenamiento de una fila sin media global LOO, contabilizado sin fabricar residuos; usuario visto sin perfil computable recibe ajuste neutro; entrenamiento vacío rechazado). El LOO **no es cronológico** (cada fila usa el resto del entrenamiento, incluidas filas posteriores) y no sustituye al corte temporal; los agregados totales para predecir validación se mantienen (perfiles congelados).
+- **Pruebas:** `pruebas_entrenar_movielens.py` — **36 pruebas superadas** (exit 0, Linux; re-ejecutadas el 23/12). Incluyen LOO verificado número a número contra la variante antigua, test excluido de las estadísticas, y espionaje de apertura que confirma que el programa solo abre el ZIP sintético y ningún fichero de test.
+- **Revalidación con datos reales, solo train/validación, sin abrir test:** recuentos idénticos (30 293 045 / 913 105 / 794 054); RMSE de validación: base 1,009815 (idéntica, no depende del ajuste) y modelo 0,986253; con historial 0,956562 → 0,877609 (296 549); sin historial 1,034453 (616 556, modelo idéntico a base); diagnósticos LOO 1,058798 / 0,958653. Efecto de la corrección pequeño, como se anticipó. Todo en `REFERENCIA-MODELO-LINUX.json` (leído y contrastado para este relevo).
+- Las cifras antiguas del ajuste de usuario (0,986 / 0,878 en validación; 0,943 / 0,860 / 0,968 en test) corresponden al **flujo no conforme** y **no valen como evaluación final fiable**; la referencia antigua se conserva renombrada como `-no-conforme`.
+
+## 9. Datos reales temporales: no garantizados; el equipo destino debe verificar
+
+- `/tmp/opencode/pia-integral-20261222/` (flujo integral, variante LOO, `resultado-flujo-integral.json`, `resultado-flujo-integral-loo.json`, partición) y el directorio del primer ensayo (`/tmp/opencode/pia-movielens.SuhI2G/`) son **temporales, sin versionar y no garantizados**: en este equipo siguen presentes a 23/12, pero cualquier limpieza del sistema los elimina y **no se garantiza que existan ni en este equipo más adelante ni en el destino**.
+- Reglas para el equipo destino: **no asumir que esos datos existen**; no usar los scripts ni los JSON de `/tmp` como base de trabajo sin releerlos; si se necesita regenerar la partición o el flujo, hacerlo desde el ZIP del kit verificando antes su SHA-256; la evidencia durable está en la carpeta del kit (`REFERENCIA-*.json`) y en la plantilla, no en `/tmp`.
+
+## 10. Propuesta de evaluación: privada y **no aprobada**
+
+- `03-machine-learning/99-profesor/PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md` (22/12) es un **documento docente privado** que reúne propuestas pendientes de decisión: regla operativa de nota (2+3+3+1+1 con decimales) y precedencia para evitar doble descuento por uso indebido de test; tratamiento del test de clasificación (opciones A/B/C sin decidir); operativa de la puntuación parcial por autoetiqueta; preguntas post-entrega (canal, momento, valor probatorio); checklist docente de trazabilidad individual; no entrega y cero (opciones sin decidir); ponderaciones de CE.
+- **Nada de su contenido es vinculante** hasta que el profesor lo apruebe expresamente y se registre en la hoja. Los acuerdos vigentes (sección 6) se mantienen tal cual. Este relevo **no adopta ninguna** de esas propuestas.
+
+## 11. Test reservado: ya consultado una vez y **no reutilizar para selección**
+
+- El test **se abrió una sola vez**, en el ensayo integral no conforme del 22/12 (tarde). **No se ejecuta de nuevo**; cualquier revalidación se limita a validación.
+- Sus resultados (RMSE 0,943 global, MAE 0,717; con historial 0,860 sobre 188 022; sin historial 0,968 sobre 606 032) quedan registrados como salida de un flujo **no conforme** y **no valen como evaluación final fiable**.
+- Coherente con lo acordado: el test no puede usarse para **volver a seleccionar ni ajustar** el modelo principal, ni en el recorrido obligatorio ni en el progresivo. En el kit, del test solo se lee la marca temporal para el recuento, nunca sus valoraciones.
+
+## 12. ZIP del kit: hash vigente y **no confundir con antiguos**
+
+Verificados el 23/12 con `sha256sum` y `stat` sobre el fichero actual, y coincidentes con `capstone-movielens-aula.zip.sha256`:
+
+| ZIP | Tamaño | SHA-256 | Estado |
+|---|---|---|---|
+| `capstone-movielens-aula.zip` (regenerado 23/12) | **238 990 482 bytes** | **`2d242c71ba461e21f2b4717ca181062fdbed2c2f44efde3f0baf370aca11a4d2`** | **vigente**: scripts corregidos (LOO), guía y registro actualizados |
+| ZIP del kit anterior (22/12) | 238 983 225 bytes | `ac1cf338…80efb` | **obsoleto**: contenía scripts no conformes; no usar |
+| `ml-32m.zip` oficial GroupLens | 238 950 008 bytes | `e4a68655d7386b8f95f2f2424b2ff975dfdd15ffd59e0d864a14dca43e99d6ee` | dataset original; va **dentro** del kit ZIP intacto byte a byte |
+
+En el equipo destino, antes de usar el kit: `sha256sum -c capstone-movielens-aula.zip.sha256` y comprobar tamaño y hash contra esta tabla. Si no coincide, no es el paquete vigente.
+
+## 13. Próximo paso concreto: decidir la evaluación
+
+El siguiente paso del capstone es la **evaluación**: el profesor revisa la propuesta privada (sección 10) y decide las operativas abiertas — regla operativa de nota y precedencia de la penalización de test; tratamiento del test de clasificación (A/B/C); operativa de la autoetiqueta (descriptores o fracción fija); canal, momento y valor probatorio de las preguntas post-entrega; opción de no entrega/cero junto al procedimiento verificable de disponibilidad; ponderaciones de CE y revisión individual por CE; cuestionario de IA y su peso; otros incumplimientos. Cada decisión que se adopte debe registrarse en `ESTADO_ACTUAL_Y_PENDIENTES.md` y, si cambia texto, en el enunciado, en un turno explícito.
+
+Este relevo **no impose ninguna decisión**: las alternativas y su estado están en la propuesta y en la hoja; nada está aprobado por anticipado.
+
+---
+
+## Checklist mínima al llegar al equipo destino
+
+1. `git switch teacher; git status --short; git log --oneline -3` — comparar con la sección 1; no asumir remotos al día (sin `fetch` previo no se sabe).
+2. Verificar presencia de los ficheros de la sección 5 (no viajan por Git).
+3. `sha256sum -c capstone-movielens-aula.zip.sha256` y tamaño 238 990 482 (sección 12).
+4. Ejecutar `python3 pruebas_entrenar_movielens.py` (36 OK) y las 13 pruebas de la plantilla antes de usar nada.
+5. No abrir `test.csv` ni reutilizar el test para seleccionar o ajustar (sección 11).
+6. No escribir en la bóveda ni usar la copia de disco sin confirmar sincronización (secciones 3 y 4).
+7. Continuar por la evaluación (sección 13), sin aprobar nada por encima del profesor.

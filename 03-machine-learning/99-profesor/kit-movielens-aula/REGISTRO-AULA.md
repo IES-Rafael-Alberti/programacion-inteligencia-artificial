@@ -21,4 +21,5 @@ Duplica este bloque por puesto y día. No incluyas nombres de personas ni valora
 - Primer modelo: tiempo de ajuste / tiempo de validación / memoria si se observó:
 - Resultado del modelo: RMSE de referencia y personalizado, global / con historial / sin historial:
 - Nombre y ubicación de `resultado-modelo.json`:
+- Ajuste de usuario: filas con LOO / sin estimación / usuarios vistos / perfiles (del JSON):
 - Incidencias y siguiente paso:
