@@ -1,6 +1,6 @@
 # Proyecto integrador: análisis de valoraciones de películas
 
-> **Borrador de plantilla no publicado.** Este README orienta sobre el proyecto y su ejecución; no es el enunciado ni una actividad abierta. El futuro enunciado irá en un archivo Markdown con el nombre de la tarea. El profesorado debe revisar y aprobar las condiciones antes de distribuirlo.
+> **Borrador de plantilla no publicado.** Este README orienta sobre el proyecto y su ejecución; no es el enunciado ni una actividad abierta. Existe un [borrador del enunciado con el nombre de la tarea](Proyecto%20integrador%20-%20an%C3%A1lisis%20de%20valoraciones%20de%20pel%C3%ADculas.md). El profesorado debe revisar y aprobar las condiciones antes de distribuirlo.
 
 El proyecto consiste en estimar la valoración individual que una persona daría a una película, en la escala de 0,5 a 5 estrellas, utilizando MovieLens 32M completo. Es un problema de predicción de valoraciones observadas, no de ordenación de películas ni de evaluación de un recomendador completo.
 
@@ -49,6 +49,6 @@ El programa únicamente prepara las particiones y facilita sus rutas; no incluye
 
 ## Condiciones pendientes
 
-El enunciado definitivo, los RA y CE, la rúbrica detallada, los criterios de calificación, los entregables, las fechas, la modalidad y el canal de entrega están pendientes de decisión docente. Los criterios de trabajo del recorrido no sustituyen a una rúbrica aprobada ni fijan por sí mismos la evaluación.
+La aprobación del enunciado, la correspondencia propuesta con RA y CE, la rúbrica detallada, los criterios de calificación, los entregables, las fechas, la modalidad y el canal de entrega están pendientes de decisión docente. Los criterios de trabajo del recorrido no sustituyen a una rúbrica aprobada ni fijan por sí mismos la evaluación.
 
 El reparto confirmado es: regresión obligatoria hasta 8 puntos, [clasificación opcional](docs/ampliacion-clasificacion.md) hasta 1 punto y [clustering opcional](docs/ampliacion-clustering.md) hasta 1 punto. Sin realizar ninguna ampliación, la puntuación máxima es 8. Son máximos; la rúbrica detallada y los criterios para obtenerlos siguen pendientes.
