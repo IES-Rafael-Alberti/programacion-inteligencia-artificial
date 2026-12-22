@@ -1,6 +1,6 @@
 # Estado actual y pendientes — PIA 2026-2027
 
-> **Relevo del capstone (23/12):** el enunciado, el kit corregido, sus pruebas y referencias, la propuesta de evaluación y `03-machine-learning/99-profesor/RELEVO-CAPSTONE-PELICULAS.md` se consolidan en el commit que incorpora esta nota en la rama docente `teacher`. El ZIP actualizado viaja por Unison, no por Git; su copia y su hash deben verificarse. No consta push de este trabajo ni sincronización del disco. Permanecen cambios previos ajenos al capstone sin consolidar.
+> **Relevo del capstone (23/12):** el enunciado, el kit corregido, sus pruebas y referencias, la propuesta de evaluación y `03-machine-learning/99-profesor/RELEVO-CAPSTONE-PELICULAS.md` se consolidaron en `e74c5da5`, subido y verificado en `teacher/main` del remoto docente. El ZIP actualizado viaja por Unison, no por Git; su copia y su hash deben verificarse. No consta sincronización del disco. Permanecen cambios previos ajenos al capstone sin consolidar.
 
 **Snapshot inicial (histórico):** 2026-12-02 — es la fecha del primer volcado, no de la última actualización. Este fichero es la hoja de ruta viva y se actualiza por turnos; prevalece el contenido más reciente.
 **Veredicto general:** **OPERATIVAMENTE TERMINADO / SEMICERRADO**

@@ -9,13 +9,13 @@
 
 ---
 
-## 1. Estado de transporte — sin afirmar sincronización ni push
+## 1. Estado de transporte — Git docente verificado; Unison pendiente
 
 Hechos verificados en este equipo con `git status --short` y `git log`, sin hacer `fetch` ni `push`:
 
-- La rama activa es **`teacher`**. El enunciado renombrado, el kit corregido, sus pruebas, las referencias, la propuesta y este relevo se consolidan en el commit que contiene este documento.
+- La rama activa es **`teacher`**. El enunciado renombrado, el kit corregido, sus pruebas, las referencias, la propuesta y este relevo se consolidaron en `e74c5da5`, subido y comprobado en `teacher/main` del remoto docente.
 - **Siguen otros cambios previos sin consolidar**, ajenos al alcance de este relevo; no se han descartado ni incluido automáticamente.
-- **No se ha hecho push de este trabajo ni se ha confirmado el estado remoto.** No dar por hecho que el otro ordenador puede recuperarlo con un `pull`.
+- El commit principal está en el remoto docente; verificar en destino que se recupera ese commit y las actualizaciones posteriores de este relevo.
 - El ZIP no viaja por Git: el profesor ha indicado que se transporta por **Unison**. Antes de trabajar en destino, comprobar rama, commit y hash del ZIP.
 
 ## 2. Rama y remotos
