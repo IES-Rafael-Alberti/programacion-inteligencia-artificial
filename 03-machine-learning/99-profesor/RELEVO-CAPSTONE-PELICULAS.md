@@ -1,5 +1,7 @@
 # Relevo del capstone Películas — cambio de ordenador (23/12/2026)
 
+> **Actualización al retomar en `manwe` (23/12):** `teacher` en `3f7b86ff` y ZIP vigente cotejado por SHA-256 y tamaño. El profesor confirmó la actualización de la bóveda y Unison, y aprobó solo los §§ 2.1–2.2 de la propuesta: suma de los cinco criterios con decimales y, para el uso indebido del test de regresión, nivel con las demás evidencias seguido de una sola deducción (hasta 0,5 o 1; mínimo 0 en el bloque). Se ha incorporado al borrador. El siguiente punto sigue siendo el test de clasificación, aplazado junto con el resto. Las secciones inferiores describen el relevo original; prevalece esta actualización y la hoja de ruta. Sin publicación ni reapertura del test.
+
 > **Documento docente privado. No publicado, no distribuible al alumnado.**
 > **Fecha:** 23/12/2026. **Objetivo:** permitir continuar el trabajo del capstone en otro ordenador **sin desviaciones**: este documento solo contrasta hechos verificados contra los ficheros actuales y deja las decisiones abiertas donde están. No aprueba, no impone y no fija nada nuevo.
 >

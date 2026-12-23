@@ -2,6 +2,7 @@
 
 > **Documento privado del profesor. No publicado, no distribuible al alumnado.**
 > **Fecha:** 22/12/2026. **Estado:** propuestas para revisión y decisión docente. Nada de lo que aquí se propone como *propuesta* está aprobado mientras el profesor no lo confirme y no se registre en la hoja de ruta.
+> **Actualización 23/12:** el profesor aprobó únicamente los apartados 2.1 y 2.2: suma de los cinco criterios con decimales y precedencia de la deducción por uso indebido del test de regresión. Al fijar el nivel se valoran las demás evidencias sin validar el resultado contaminado; después se aplica una sola deducción, de hasta 0,5 si detecta y explica el error o hasta 1 si no lo detecta o presenta el resultado como válido, con mínimo 0 en el bloque. La clasificación (2.3) queda aplazada y las demás propuestas no se aprueban por esta decisión. El texto original siguiente se conserva como propuesta histórica.
 >
 > **Qué es y qué no es este documento:**
 > - **No altera** el enunciado en borrador `03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/ProyectoIntegrador_AnalisisValoracionesPeliculas.md` ni ninguno de los archivos de la plantilla. El enunciado es la fuente de los acuerdos; aquí solo se contrasta con él y se proponen operativas pendientes.
