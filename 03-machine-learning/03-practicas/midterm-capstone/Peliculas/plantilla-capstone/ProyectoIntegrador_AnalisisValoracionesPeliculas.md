@@ -152,6 +152,8 @@ El repositorio debe explicar cómo preparar el entorno y obtener los datos, las 
 
 Las rutas de la tabla quedaron aprobadas el 22/12; lo que sigue pendiente de aprobación es su comprobación en la revisión docente, incluidas las instrucciones ejecutables reales y las evidencias archivables. Las evidencias deben permitir revisar lo realizado y relacionar resultados con el código y los datos utilizados. No se versionan el conjunto original, archivos CSV ni salidas de datos generadas; documenta cómo obtenerlos y prepararlos localmente.
 
+Esta plantilla con la estructura aprobada existe hoy **solo en el repositorio docente**; el repositorio plantilla de GitHub **aún no se ha creado ni publicado**, y su creación, organización y visibilidad están pendientes de decisión.
+
 El profesor aprobó (22/12) los contenidos de los tres documentos del análisis; este detalle orienta su elaboración y la revisión de las evidencias, sin que sea necesario duplicar íntegramente el contenido de los cuadernos:
 
 - **`docs/preparacion.md` (etapas 1–3):** el problema (qué valoración se predice y sus límites), los datos (qué contiene una fila, la exploración realizada solo con entrenamiento y su calidad), la preparación (cortes temporales y recuentos, variables construidas y tratamiento de usuarios y películas sin historial) y las comprobaciones (disponibilidad temporal de la información y cómo se aborda la fuga, incluida la autoetiqueta). Se explica qué se hizo, por qué y con qué comprobaciones, con sus resultados y referencias al código que los genera. Se conserva la condición ya acordada: identificar y explicar la fuga de autoetiqueta sin resolverla correctamente permite puntuación parcial por el análisis realizado, sin que ello valide el modelo con fuga ni exija la resolución como requisito nuevo.
@@ -164,13 +166,15 @@ Se corregirá el **último commit anterior a la hora de cierre** en la rama eleg
 
 RA2: «Desarrolla aplicaciones de Inteligencia artificial utilizando entornos de modelado». Esta correspondencia es cualitativa y **separada de los puntos de la tarea**; las ponderaciones curriculares y los descriptores definitivos de los CE requieren aprobación.
 
-| CE verificable | Evidencias propuestas para revisión |
-|---|---|
-| **RA2.c**: definir el modelo según el problema planteado | Definición del problema, variables disponibles, justificación y selección del modelo en el análisis. |
-| **RA2.d**: implementar la aplicación de IA | Código identificable y documentación de preparación, referencias, modelo y ejecución. |
-| **RA2.e**: evaluar los resultados obtenidos | Métrica justificada, comparaciones de validación, evaluación final de regresión, recuentos, interpretación y límites. |
+**Regla de atribución (24/12):** el repositorio aporta la evidencia del equipo; el documento individual y el cuestionario posterior a la entrega permiten atribuirla y comprobar qué demuestra cada estudiante. El cuestionario no suma puntos por CE por defecto: una respuesta se registra como evidencia solo si demuestra algo pertinente.
 
-Estos CE son potenciales: ninguna evidencia ni ampliación los **acredita automáticamente**; su contribución dependerá de la evidencia concreta y de su revisión. Las ponderaciones de Séneca no se transfieren por defecto a los puntos de esta tarea. Habrá que prever revisión de evidencias por persona para cada CE, sin presumir que el producto compartido demuestra por sí solo la aportación individual.
+| CE verificable | Evidencia del equipo (repositorio) | Qué se pide como evidencia individual |
+|---|---|---|
+| **RA2.c**: definir el modelo según el problema planteado | Definición del problema, variables disponibles, justificación y selección del modelo en el análisis. | Justificar la elección del modelo frente a una alternativa, en función de lo que se quiere predecir y de la información disponible. |
+| **RA2.d**: implementar la aplicación de IA | Código identificable y documentación de preparación, referencias, modelo y ejecución. | Señalar una aportación concreta al código o al cuaderno y mostrar cómo se comprobó su funcionamiento. Explicar el código del equipo ayuda a contrastar, pero no sustituye por sí solo la evidencia de implementación. |
+| **RA2.e**: evaluar los resultados obtenidos | Métrica justificada, comparaciones de validación, evaluación final de regresión, recuentos, interpretación y límites. | Interpretar un resultado concreto del proyecto, distinguir qué se decidió en validación y qué se comprobó en la evaluación final, y señalar un límite de la conclusión. |
+
+Estos CE son potenciales: ninguna evidencia ni ampliación los **acredita automáticamente**; su contribución dependerá de la evidencia concreta y de su revisión. Las ponderaciones de Séneca no se transfieren por defecto a los puntos de esta tarea. Durante la corrección se registrará la acreditación en **una fila por estudiante y CE** —referencia a la evidencia, estado y, si falta algo, qué debe aportar—, de modo que la puntuación de la rúbrica quede separada de la acreditación individual, sin repartir los puntos de la tarea por CE.
 
 ## Rúbrica cualitativa — descriptores de los cinco criterios aprobados (revisión parcial)
 
