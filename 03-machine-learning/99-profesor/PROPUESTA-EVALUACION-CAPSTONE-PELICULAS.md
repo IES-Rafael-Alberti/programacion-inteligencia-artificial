@@ -2,7 +2,7 @@
 
 > **Documento privado del profesor. No publicado, no distribuible al alumnado.**
 > **Fecha:** 22/12/2026. **Estado:** propuestas para revisión y decisión docente. Nada de lo que aquí se propone como *propuesta* está aprobado mientras el profesor no lo confirme y no se registre en la hoja de ruta.
-> **Actualización 23/12:** el profesor aprobó únicamente los apartados 2.1 y 2.2: suma de los cinco criterios con decimales y precedencia de la deducción por uso indebido del test de regresión. Al fijar el nivel se valoran las demás evidencias sin validar el resultado contaminado; después se aplica una sola deducción, de hasta 0,5 si detecta y explica el error o hasta 1 si no lo detecta o presenta el resultado como válido, con mínimo 0 en el bloque. La clasificación (2.3) queda aplazada y las demás propuestas no se aprueban por esta decisión. El texto original siguiente se conserva como propuesta histórica.
+> **Actualización 23/12:** el profesor aprobó únicamente los apartados 2.1 y 2.2: suma de los cinco criterios con decimales y precedencia de la deducción por uso indebido del test de regresión. Al fijar el nivel se valoran las demás evidencias sin validar el resultado contaminado; después se aplica una sola deducción, de hasta 0,5 si detecta y explica el error o hasta 1 si no lo detecta o presenta el resultado como válido, con mínimo 0 en el bloque. La clasificación (2.3) quedó aplazada entonces; véase la decisión posterior de 24/12. Las demás propuestas no se aprueban por esta decisión. El texto original siguiente se conserva como propuesta histórica.
 >
 > **Qué es y qué no es este documento:**
 > - **No altera** el enunciado en borrador `03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/ProyectoIntegrador_AnalisisValoracionesPeliculas.md` ni ninguno de los archivos de la plantilla. El enunciado es la fuente de los acuerdos; aquí solo se contrasta con él y se proponen operativas pendientes.
@@ -62,11 +62,13 @@ El hallazgo registrado en la hoja: los descriptores del bloque de evaluación y 
 
 **Tradeoff del procedimiento propuesto:** es coherente con la redacción actual («se valoran las demás evidencias») y no toca el enunciado; a cambio, obliga a documentar en la corrección por qué el nivel no incorporó el fallo de test (trazabilidad del graduidor, sección 6). Si no se aprueba, queda como está la hoja: riesgo de interpretación abierto, pendiente de decisión docente.
 
-### 2.3. Test de clasificación: cómo tratar un uso indebido (propuesta con opciones, no decisión)
+### 2.3. Test de clasificación: decisión aprobada (24/12)
+
+El test es opcional para entregar la ampliación. Solo se opta a **1/1** con nivel avanzado y evaluación válida en test; sin test o con test inválido, máximo **0,75/1**, aplicando la rúbrica a las evidencias fiables. La explicación del fallo cuenta como comprensión; nunca se validan métricas contaminadas. No hay deducción adicional ni efecto sobre regresión. Las opciones siguientes son históricas, no la decisión adoptada.
 
 La hoja señala que la penalización graduada está redactada **solo para el bloque de evaluación de regresión**, mientras el enunciado exige también respetar la reserva y selección previa del test de clasificación (evaluación opcional, bloque de máximo 1).
 
-Opciones, sin decidir ninguna:
+Opciones históricas, anteriores a la decisión:
 
 - **Opción A — Analogía graduada dentro del bloque de clasificación:** aplicar el mismo sentido (hasta 0,5 del bloque si se detecta y explica; hasta 1 si no se detecta o se presenta como válido, con tope en el máximo del bloque de 1). *Ventaja:* simetría conceptual con lo acordado en regresión. *Inconveniente:* en un bloque de 1 punto la misma penalización absoluta pesa más que en uno de 3; habría que confirmar que el profesor acepta esa proporción.
 - **Opción B — Mismo tope absoluto:** aplicar hasta 0,5/1 puntos de penalización a la nota total de la tarea cuando haya uso indebido del test de clasificación, independiente del bloque. *Ventaja:* refleja la gravedad del fallo con independencia de que la ampliación valga 1 punto. *Inconveniente:* crea una deducción fuera de cualquier bloque, algo que el marco acordado no contempla hoy.
@@ -157,7 +159,7 @@ Cualquier opción exige además resolver el procedimiento verificable de disponi
 
 ---
 
-## 9. Contraste documento ↔ hoja de ruta (sin cambios silenciosos)
+## 9. Contraste documento ↔ hoja de ruta (actualizado parcialmente)
 
 Comprobación de coherencia entre el enunciado en borrador («documento») y `ESTADO_ACTUAL_Y_PENDIENTES.md` («hoja»), limitada a lo que afecta a este documento de propuestas:
 
@@ -170,18 +172,18 @@ Comprobación de coherencia entre el enunciado en borrador («documento») y `ES
 | IA sin recorte por impresión | Registrado en «Entrega principal» | Registrado (entrada de redondeo y uso de IA) | ✔ coinciden |
 | Sin entrega individual no hay nota, sin cero automático | Registrado en «Entrega principal» | Registrado (entrada de entrega y modalidad) | ✔ coinciden; tratamiento del cero/no entrega pendiente en ambas fuentes |
 | CE separados de los puntos | Registrado en la sección de RA y CE | Registrado en pendientes (ponderaciones de CE, revisión individual por CE) | ✔ coinciden |
-| Test de clasificación (reserva y penalización) | Enunciado exige respetar su reserva; la penalización graduada está redactada solo para regresión | Hallazgo registrado en la hoja | ⚠ gap real ya registrado; este documento ofrece opciones (2.3), no decide |
+| Test de clasificación | Opcional; nivel avanzado y test válido para optar a 1; sin test o inválido, máximo 0,75 | Decisión aprobada y registrada | ✔ coinciden; sin deducción adicional ni efecto sobre regresión |
 | Perfiles progresivos llamados «ampliación» sin puntos | No recogidos como ampliación evaluable en el enunciado | Hallazgo registrado en la hoja | ⚠ fuera del alcance de este documento: exige decisión docente sobre el enunciado, no operativa de nota |
 | Mecanismo de diferenciación de notas entre integrantes | Enunciado declara que pueden diferir, sin mecanismo | Hallazgo registrado en la hoja | ⚠ las preguntas post-entrega (sección 5) y la checklist (sección 6) son piezas propuestas, no el mecanismo acordado |
 
-**Conclusión del contraste:** no hay contradicción escrita concluyente entre documento y hoja; los ⚠ corresponden a hallazgos ya registrados en la hoja, no a descubrimientos nuevos de este turno. Este documento no modifica textos de ninguna de las dos fuentes: si el profesor adopta alguna propuesta, los cambios correspondientes en el enunciado y en la hoja deben hacerse y registrarse de forma explícita en otro turno.
+**Conclusión del contraste:** el test de clasificación quedó resuelto el 24/12; los demás hallazgos señalados conservan su estado anterior y requieren revisión según corresponda.
 
 ---
 
-## 10. Decisiones pendientes que este documento deja abiertas (resumen)
+## 10. Estado de decisiones y pendientes (resumen)
 
-1. **Regla operativa de nota:** aprobar (o no) la estructura de cálculo de la sección 2.1 y la precedencia de 2.2.
-2. **Test de clasificación:** elegir entre las opciones A, B o C de 2.3, o mantener el hallazgo sin resolver.
+1. **Regla operativa de nota:** §§ 2.1 y 2.2 aprobados; quedan pendientes otras operativas.
+2. **Test de clasificación:** resuelto según la decisión del § 2.3; siguiente punto: autoetiqueta.
 3. **Autoetiqueta:** aprobar la lectura por descriptores de la sección 3 o decidir una fracción fija.
 4. **Preguntas post-entrega:** si se realizan, canal, momento y valor probatorio; sin defensa oral impuesta ni peso asignado.
 5. **No entrega / cero:** elegir opción y definir el procedimiento verificable de disponibilidad antes del cierre.
@@ -192,9 +194,9 @@ Comprobación de coherencia entre el enunciado en borrador («documento») y `ES
 
 ---
 
-## Bloque para incorporar a `ESTADO_ACTUAL_Y_PENDIENTES.md`
+## Bloque histórico propuesto para la hoja (22/12; no incorporar)
 
-*(La edición de la hoja corresponde a otro agente con exclusividad en este turno; este bloque se devuelve exacto para su incorporación. No se ha editado la hoja.)*
+*(Registro histórico sustituido por las decisiones posteriores de los §§ 2.1–2.3 y por la hoja vigente.)*
 
 ```markdown
 - [~] **Documento docente de propuestas para cerrar la evaluación del capstone (22/12):** creado `03-machine-learning/99-profesor/PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md`, privado, sin alterar el enunciado en borrador ni aprobar criterios. Contrastado el enunciado con esta hoja: sin contradicciones escritas concluyentes; los hallazgos previos quedan como están. Contiene: marco acordado citado tal cual (8+1+1, 2+3+3, niveles 100/75/50/25/0, redondeo, entrega individual, IA sin recorte por impresión); propuesta de regla operativa de nota con precedencia de dos pasos para la penalización de test (fijar nivel con las demás evidencias y aplicar después la deducción) para evitar doble descuento; opciones A/B/C sin decidir para un uso indebido del test de clasificación; lectura operativa de la puntuación parcial por autoetiqueta dentro del criterio de problema, datos y preparación, sin validar resultados con fuga; aplicativa del acuerdo de IA (explicación individual y reflejo en criterios, sin recorte por impresión); propuesta de preguntas sobre el proyecto propio después de la entrega, sin imponer defensa oral ni peso; opciones A/B/C sin decidir para no entrega y cero; checklist docente de trazabilidad individual por CE. Todas las propuestas quedan marcadas como pendientes de aprobación docente.

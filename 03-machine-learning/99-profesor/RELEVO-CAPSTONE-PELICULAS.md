@@ -1,6 +1,8 @@
 # Relevo del capstone Películas — cambio de ordenador (23/12/2026)
 
-> **Actualización al retomar en `manwe` (23/12):** `teacher` en `3f7b86ff` y ZIP vigente cotejado por SHA-256 y tamaño. El profesor confirmó la actualización de la bóveda y Unison, y aprobó solo los §§ 2.1–2.2 de la propuesta: suma de los cinco criterios con decimales y, para el uso indebido del test de regresión, nivel con las demás evidencias seguido de una sola deducción (hasta 0,5 o 1; mínimo 0 en el bloque). Se ha incorporado al borrador. El siguiente punto sigue siendo el test de clasificación, aplazado junto con el resto. Las secciones inferiores describen el relevo original; prevalece esta actualización y la hoja de ruta. Sin publicación ni reapertura del test.
+> **Decisión posterior (24/12):** test de clasificación opcional para entregar; solo con nivel avanzado y test válido se opta a 1/1. Sin test o con test inválido, máximo 0,75, aplicando la rúbrica a evidencias fiables y reconociendo la explicación del fallo como comprensión, sin validar métricas contaminadas, sin deducción adicional ni afectar regresión. Siguiente punto: operativa de autoetiqueta. Sin publicación ni apertura de test.
+
+> **Actualización al retomar en `manwe` (23/12, histórica):** `teacher` en `3f7b86ff` y ZIP vigente cotejado por SHA-256 y tamaño. El profesor confirmó la actualización de la bóveda y Unison, y aprobó solo los §§ 2.1–2.2 de la propuesta: suma de los cinco criterios con decimales y, para el uso indebido del test de regresión, nivel con las demás evidencias seguido de una sola deducción (hasta 0,5 o 1; mínimo 0 en el bloque). Se ha incorporado al borrador. Entonces se aplazó el test de clasificación; véase la decisión posterior. Las secciones inferiores describen el relevo original; prevalece esta actualización y la hoja de ruta. Sin publicación ni reapertura del test.
 
 > **Documento docente privado. No publicado, no distribuible al alumnado.**
 > **Fecha:** 23/12/2026. **Objetivo:** permitir continuar el trabajo del capstone en otro ordenador **sin desviaciones**: este documento solo contrasta hechos verificados contra los ficheros actuales y deja las decisiones abiertas donde están. No aprueba, no impone y no fija nada nuevo.
@@ -90,9 +92,9 @@ Todo lo siguiente está registrado en la hoja de ruta y en el borrador del enunc
 - `/tmp/opencode/pia-integral-20261222/` (flujo integral, variante LOO, `resultado-flujo-integral.json`, `resultado-flujo-integral-loo.json`, partición) y el directorio del primer ensayo (`/tmp/opencode/pia-movielens.SuhI2G/`) son **temporales, sin versionar y no garantizados**: en este equipo siguen presentes a 23/12, pero cualquier limpieza del sistema los elimina y **no se garantiza que existan ni en este equipo más adelante ni en el destino**.
 - Reglas para el equipo destino: **no asumir que esos datos existen**; no usar los scripts ni los JSON de `/tmp` como base de trabajo sin releerlos; si se necesita regenerar la partición o el flujo, hacerlo desde el ZIP del kit verificando antes su SHA-256; la evidencia durable está en la carpeta del kit (`REFERENCIA-*.json`) y en la plantilla, no en `/tmp`.
 
-## 10. Propuesta de evaluación: privada y **no aprobada**
+## 10. Propuesta de evaluación: privada y parcialmente aprobada
 
-- `03-machine-learning/99-profesor/PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md` (22/12) es un **documento docente privado** que reúne propuestas pendientes de decisión: regla operativa de nota (2+3+3+1+1 con decimales) y precedencia para evitar doble descuento por uso indebido de test; tratamiento del test de clasificación (opciones A/B/C sin decidir); operativa de la puntuación parcial por autoetiqueta; preguntas post-entrega (canal, momento, valor probatorio); checklist docente de trazabilidad individual; no entrega y cero (opciones sin decidir); ponderaciones de CE.
+- `03-machine-learning/99-profesor/PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md` (22/12) es un **documento docente privado**: ya están aprobadas la suma y la precedencia para regresión (§§ 2.1–2.2), y el test de clasificación (§ 2.3). Quedan pendientes la operativa de la puntuación parcial por autoetiqueta; preguntas post-entrega (canal, momento, valor probatorio); checklist docente de trazabilidad individual; no entrega y cero (opciones sin decidir); ponderaciones de CE.
 - **Nada de su contenido es vinculante** hasta que el profesor lo apruebe expresamente y se registre en la hoja. Los acuerdos vigentes (sección 6) se mantienen tal cual. Este relevo **no adopta ninguna** de esas propuestas.
 
 ## 11. Test reservado: ya consultado una vez y **no reutilizar para selección**
@@ -113,11 +115,11 @@ Verificados el 23/12 con `sha256sum` y `stat` sobre el fichero actual, y coincid
 
 En el equipo destino, antes de usar el kit: `sha256sum -c capstone-movielens-aula.zip.sha256` y comprobar tamaño y hash contra esta tabla. Si no coincide, no es el paquete vigente.
 
-## 13. Próximo paso concreto: decidir la evaluación
+## 13. Próximo paso concreto: operativa de autoetiqueta
 
-El siguiente paso del capstone es la **evaluación**: el profesor revisa la propuesta privada (sección 10) y decide las operativas abiertas — regla operativa de nota y precedencia de la penalización de test; tratamiento del test de clasificación (A/B/C); operativa de la autoetiqueta (descriptores o fracción fija); canal, momento y valor probatorio de las preguntas post-entrega; opción de no entrega/cero junto al procedimiento verificable de disponibilidad; ponderaciones de CE y revisión individual por CE; cuestionario de IA y su peso; otros incumplimientos. Cada decisión que se adopte debe registrarse en `ESTADO_ACTUAL_Y_PENDIENTES.md` y, si cambia texto, en el enunciado, en un turno explícito.
+El siguiente paso es decidir la **operativa de la autoetiqueta** (descriptores o fracción fija). Ya se aprobaron la suma, la precedencia para regresión y el tratamiento del test de clasificación (§§ 2.1–2.3). Permanecen abiertas las demás cuestiones de la propuesta, entre ellas: canal, momento y valor probatorio de las preguntas post-entrega; opción de no entrega/cero junto al procedimiento verificable de disponibilidad; ponderaciones de CE y revisión individual por CE; cuestionario de IA y su peso; otros incumplimientos. Cada decisión que se adopte debe registrarse en `ESTADO_ACTUAL_Y_PENDIENTES.md` y, si cambia texto, en el enunciado, en un turno explícito.
 
-Este relevo **no impose ninguna decisión**: las alternativas y su estado están en la propuesta y en la hoja; nada está aprobado por anticipado.
+Las demás alternativas y su estado están en la propuesta y en la hoja; no se aprueban por anticipado.
 
 ---
 

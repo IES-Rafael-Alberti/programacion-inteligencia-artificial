@@ -24,6 +24,8 @@ Reutiliza la preparación y los cortes temporales comunes. La clasificación añ
 - [ ] Entrenar sin usar como entrada la valoración que genera la etiqueta ni información posterior a la predicción. Explicar cómo se previene la fuga, también al generar características.
 - [ ] Elegir una métrica de clasificación, explicar qué mide y por qué es apropiada, comparar el clasificador con la referencia e interpretar el resultado.
 
+El test de clasificación es **opcional para entregar la ampliación**. Solo se opta a **1 punto** si se alcanza el nivel avanzado y se realiza una evaluación válida en test. Sin test o con test inválido, el máximo de clasificación es **0,75 puntos**; se aplica la rúbrica a las evidencias fiables, sin validar métricas contaminadas. Explicar el fallo se reconoce como comprensión, sin deducción adicional ni efecto sobre la puntuación de regresión.
+
 Usa validación para elegir el procedimiento. Si se realiza evaluación final, fija antes el modelo de clasificación y evalúalo en el test reservado sin volver a elegirlo con ese resultado; no mezcles esa evaluación con la del modelo de regresión.
 
 ## Pistas opcionales
