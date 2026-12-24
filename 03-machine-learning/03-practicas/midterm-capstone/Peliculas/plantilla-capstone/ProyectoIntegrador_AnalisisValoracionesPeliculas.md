@@ -32,7 +32,7 @@ Justifica la disponibilidad temporal de cada variable: que un metadato figure en
 
 Revisa las estadísticas derivadas de valoraciones y explica cómo evitas que cada ejemplo de entrenamiento contribuya a las características utilizadas para predecir su propia valoración. No se exige una técnica concreta. Respeta también los cortes temporales y justifica qué información estaba disponible en cada momento: excluir la valoración de la propia fila no impide por sí solo utilizar valoraciones futuras.
 
-Si identificas y explicas el riesgo de autoetiqueta, pero no consigues resolverlo correctamente, podrás recibir puntuación parcial por el análisis realizado, sin que ello valide el modelo con fuga. Un resultado afectado por esa fuga no es fiable.
+Si identificas y explicas el riesgo de autoetiqueta, pero no consigues resolverlo correctamente, ese análisis se valora dentro del criterio de problema, datos y preparación según sus descriptores y las demás evidencias, sin puntos fijos por ese análisis. Las métricas y comparaciones contaminadas por la fuga no son evidencias válidas; se valoran las evidencias fiables y no se aplica una deducción adicional por ese mismo fallo.
 
 Define cómo tratar usuarios y películas sin historial de entrenamiento; no elimines sus valoraciones para mejorar la métrica. Consulta el [protocolo](docs/protocolo.md) y el [recorrido](docs/recorrido.md) para ampliar estas indicaciones.
 
@@ -199,7 +199,6 @@ Las tres filas de regresión suman un máximo de 8 puntos (2 + 3 + 3). Por ejemp
 ## Condiciones pendientes antes de publicar
 
 - Comprobar los entregables y cómo se comprobarán, con instrucciones ejecutables reales y evidencias archivables. Las rutas de documentación, el reparto `notebooks/`/`src/` y los contenidos de los tres documentos del análisis quedaron aprobados el 22/12.
-- Revisar la formulación y la evaluación de la exigencia acordada sobre autoetiqueta en las características de entrenamiento del modelo de regresión, sin imponer una técnica concreta.
 - Decidir la evaluación concreta del recorrido adicional voluntario de perfiles progresivos, sin puntos anunciados por ese recorrido ni cambios en el reparto acordado 8 + 1 + 1.
 - Concretar las posibles preguntas adicionales del documento individual —cuya ruta `docs/individual/` y convención de nombre quedaron aprobadas el 22/12—, decidir si habrá una entrega adicional de ese documento en Moodle y definir el procedimiento verificable de revisión individual por CE.
 - Decidir la visibilidad, la fecha y hora límite, la política de retrasos y reenvíos y el procedimiento de corrección. Concretar un procedimiento verificable para establecer que la versión estaba disponible antes del cierre y para tratar las excepciones; la fecha del commit por sí sola no acredita su publicación.

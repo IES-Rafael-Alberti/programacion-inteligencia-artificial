@@ -78,17 +78,17 @@ Opciones históricas, anteriores a la decisión:
 
 ---
 
-## 3. Autoetiqueta: operativa de la puntuación parcial (PENDIENTE DE APROBACIÓN)
+## 3. Autoetiqueta: operativa de la puntuación parcial (APROBADA 24/12)
 
-Lo acordado: identificar y explicar la fuga de autoetiqueta sin resolverla correctamente permite **puntuación parcial por el análisis realizado**, sin validar un modelo con fuga y sin exigir la resolución como requisito nuevo. La hoja marca como hallazgo que falta la operativa de calificación (cómo se gradúa y su interacción con los descriptores).
+Lo acordado: identificar y explicar la fuga de autoetiqueta sin resolverla correctamente permite **puntuación parcial por el análisis realizado**, sin validar un modelo con fuga y sin exigir la resolución como requisito nuevo. El profesor aprobó el 24/12 la lectura por descriptores siguiente, sin puntos fijos.
 
-**Propuesta de lectura operativa (sin puntos nuevos):**
+**Lectura operativa aprobada (sin puntos nuevos):**
 
 1. **El análisis de autoetiqueta se valora dentro del criterio de problema, datos y preparación (máximo 2).** El descriptor ya recoge «incluidos autoetiqueta y casos sin historial» en el nivel Avanzado: quien identifica y explica el riesgo aunque no lo resuelva correctamente puede alcanzar el nivel que sus demás comprobaciones y justificaciones respalden, valorando el análisis como evidencia del criterio.
-2. **El resultado afectado no se valida:** las métricas o comparaciones contaminadas por la fuga de autoetiqueta no pueden usarse como base para alcanzar niveles altos en referencias y modelo, ni en evaluación y reflexión. En la corrección se marcarán como no fiables; el resto de evidencias (otras comparaciones, desgloses, reflexión sobre la limitación) sí se valoran.
-3. **Sin descuento adicional por la fuga en sí:** el fallo de resolverla no se penaliza como «otro incumplimiento» en esta propuesta; la consecuencia es únicamente que lo afectado no es fiable y no suma como evidencia de calidad. Si el profesor quisiera un tratamiento distinto, entraría en la decisión pendiente de «otros incumplimientos».
+2. **El resultado afectado no se valida:** las métricas o comparaciones contaminadas por la fuga de autoetiqueta no son evidencias válidas en referencias y modelo ni en evaluación y reflexión. En la corrección se marcarán como no fiables; el resto de evidencias (otras comparaciones, desgloses, reflexión sobre la limitación) sí se valoran.
+3. **Sin descuento adicional por la fuga en sí:** el fallo de resolverla no se penaliza como «otro incumplimiento» en esta operativa; la consecuencia es únicamente que lo afectado no es fiable y no suma como evidencia de calidad.
 
-**Tradeoff:** esta lectura no fija una fracción de puntos explícita (p. ej. «0,5 del criterio por el análisis»); esa concreción daría previsibilidad al alumnado pero añadiría un número no acordado, y el enunciado deliberadamente no fijó puntos específicos. Queda como decisión abierta: operativa por descriptores (esta propuesta) frente a fracción fija por decidir.
+No se fija una fracción de puntos por este análisis; se aplican los descriptores existentes y se valoran las evidencias fiables.
 
 ---
 
@@ -105,16 +105,16 @@ Lo acordado no recorta ni trunca la nota por la impresión de uso de IA. Lo que 
 
 ---
 
-## 5. Preguntas sobre el proyecto propio después de la entrega (propuesta, sin imponer defensa ni peso)
+## 5. Preguntas sobre el proyecto propio después de la entrega (decididas; operativa pendiente)
 
-**Propuesta:** poder formular a cada estudiante preguntas sobre **su propio proyecto** después de la entrega, durante la ventana de corrección, como herramienta de verificación de la comprensión individual.
+**Decisión del 22/12:** formular a cada estudiante preguntas sobre **su propio proyecto** después de la entrega, durante la ventana de corrección, como herramienta de verificación de la comprensión individual.
 
 - **Base ya acordada:** el enunciado ya prevé pedir al estudiante que explique una decisión o un resultado. Estas preguntas serían la forma operativa de esa previsión, no un añadido nuevo de evaluación.
 - **Alcance propuesto:** preguntas solo sobre lo entregado por el equipo y el documento individual del estudiante (su aportación, sus conclusiones, sus dificultades). Reutilizable el espíritu del banco de preguntas de la defensa oral antigua (`DefensaOralPeliculas.md`, referida al capstone anterior de dataset de películas: no es el enunciado vigente ni debe copiarse tal cual).
 - **Lo que esta propuesta NO hace:** no impone una defensa oral con formato, duración ni guion fijos; no asigna peso ni puntos a las preguntas; no convierte la contestación en requisito de entrega. Si el profesor decidiera después que una defensa o un cuestionario puntúan, sería una decisión nueva con registro en la hoja.
 - **Tradeoff:** las preguntas individuales son la herramienta más directa para individualizar la nota en equipos (hallazgo de la hoja sobre el mecanismo de diferenciación), pero exigen disponibilidad del profesor tras el plazo y una regla clara de qué ocurre si alguien no contesta; esa regla tampoco se fija aquí.
 
-**Decisión pendiente:** si se realizan, su canal (presencial, telemático, escrito), su momento dentro de la corrección y qué valor probatorio se da a la respuesta para la revisión individual por CE.
+**Decisión pendiente:** su canal (presencial, telemático, escrito), su momento dentro de la corrección y qué valor probatorio se da a la respuesta para la revisión individual por CE.
 
 ---
 
@@ -168,7 +168,7 @@ Comprobación de coherencia entre el enunciado en borrador («documento») y `ES
 | 8 + 1 + 1 y 2 + 3 + 3 | Registrados y marcados como acordados | Registrados con fecha 22/12 | ✔ coinciden |
 | Niveles 100/75/50/25/0 y descriptores aprobados | Registrados en la rúbrica del borrador | Registrados (entradas de niveles y confirmación) | ✔ coinciden |
 | Penalización test 0,5/1 sin doble descuento | Registrada en etapa 7 y nota de la rúbrica | Registrada (entrada de uso de test) | ✔ coinciden; el riesgo de doble descuento por descriptores está registrado como hallazgo en la hoja y se aborda en 2.2 |
-| Autoetiqueta parcial sin validar modelo | Registrada en protocolo y `docs/preparacion.md` | Registrada (entrada de puntuación parcial) | ✔ coinciden; falta la operativa (sección 3 de este documento y hallazgo ya registrado) |
+| Autoetiqueta parcial sin validar modelo | Registrada en protocolo y `docs/preparacion.md` | Registrada (entrada de puntuación parcial) | ✔ coinciden; operativa por descriptores aprobada (§ 3) |
 | IA sin recorte por impresión | Registrado en «Entrega principal» | Registrado (entrada de redondeo y uso de IA) | ✔ coinciden |
 | Sin entrega individual no hay nota, sin cero automático | Registrado en «Entrega principal» | Registrado (entrada de entrega y modalidad) | ✔ coinciden; tratamiento del cero/no entrega pendiente en ambas fuentes |
 | CE separados de los puntos | Registrado en la sección de RA y CE | Registrado en pendientes (ponderaciones de CE, revisión individual por CE) | ✔ coinciden |
@@ -176,16 +176,16 @@ Comprobación de coherencia entre el enunciado en borrador («documento») y `ES
 | Perfiles progresivos llamados «ampliación» sin puntos | No recogidos como ampliación evaluable en el enunciado | Hallazgo registrado en la hoja | ⚠ fuera del alcance de este documento: exige decisión docente sobre el enunciado, no operativa de nota |
 | Mecanismo de diferenciación de notas entre integrantes | Enunciado declara que pueden diferir, sin mecanismo | Hallazgo registrado en la hoja | ⚠ las preguntas post-entrega (sección 5) y la checklist (sección 6) son piezas propuestas, no el mecanismo acordado |
 
-**Conclusión del contraste:** el test de clasificación quedó resuelto el 24/12; los demás hallazgos señalados conservan su estado anterior y requieren revisión según corresponda.
+**Conclusión del contraste:** el test de clasificación y la operativa de autoetiqueta quedaron resueltos el 24/12; los demás hallazgos señalados conservan su estado anterior y requieren revisión según corresponda.
 
 ---
 
 ## 10. Estado de decisiones y pendientes (resumen)
 
 1. **Regla operativa de nota:** §§ 2.1 y 2.2 aprobados; quedan pendientes otras operativas.
-2. **Test de clasificación:** resuelto según la decisión del § 2.3; siguiente punto: autoetiqueta.
-3. **Autoetiqueta:** aprobar la lectura por descriptores de la sección 3 o decidir una fracción fija.
-4. **Preguntas post-entrega:** si se realizan, canal, momento y valor probatorio; sin defensa oral impuesta ni peso asignado.
+2. **Test de clasificación:** resuelto según la decisión del § 2.3.
+3. **Autoetiqueta:** resuelta por descriptores según la sección 3, sin puntos fijos.
+4. **Siguiente punto: preguntas individuales post-entrega:** ya decididas; concretar canal, momento y valor probatorio, sin defensa oral impuesta ni peso asignado.
 5. **No entrega / cero:** elegir opción y definir el procedimiento verificable de disponibilidad antes del cierre.
 6. **Ponderaciones de CE** y procedimiento verificable de revisión individual por CE.
 7. **Cuestionario asociado al uso de IA** y su peso.
