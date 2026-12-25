@@ -1,26 +1,27 @@
-# Graph Report - PIA  (2026-11-18)
+# Graph Report - PIA  (2026-12-22)
 
 ## Corpus Check
-- 651 files · ~963,301 words
+- 717 files · ~1,053,400 words
 - Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 607 file(s) not represented in the graph (top: .ipynb 337, .log 175, .gift 25)
 
 ## Summary
-- 4243 nodes · 5547 edges · 471 communities (382 shown, 89 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 243 edges (avg confidence: 0.83)
+- 4820 nodes · 6294 edges · 508 communities (390 shown, 118 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 286 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `497fdab2`
+- Built from commit: `d60219b6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- build_dataset.py
+- Guía práctica: Verificación e Instalación de Drivers NVIDIA y CUDA Toolkit
 - demo_embeddings.py
 - Planificación Curso Siguiente (progresión MLOps)
 - Apéndice para el alumnado — Consultar un dataset de películas como grafo
 - Guion de la octava clase de PIA — pandas desde cero y recordatorio final de R
-- Capstone Dataset de Películas (CRISP-DM)
+- 3. Tabla de equivalencias
 - Glosario UD4 - Fundamentos de Redes Neuronales
 - transformerPytorch.py
 - Mapa del ecosistema moderno de IA (2026)
@@ -31,9 +32,9 @@
 - TensorFlow bajo nivel (capítulo)
 - Proyecto de IA con datos meteorológicos
 - Evaluación — UD10 Series Temporales
-- ejemplo_mamba_1_traduccion_en_es.py
+- ejemplo_mamba_3_clasificacion_intenciones.py
 - Plan IA Simbólica / Neuro-Simbólica (curricular)
-- Demo técnica: RAG con PageIndex sin chunking clásico
+- Unidad 5: Herramientas Cloud para IA (sesión)
 - Tarea: Implementación del Transformer en otra librería
 - Guion de la tercera clase de PIA — estructuras adicionales y POO
 - Transformer
@@ -48,25 +49,25 @@
 - Documentación de notebooks del bloque de serving y orquestación
 - Ejemplo de comparativa de herramientas cloud para IA
 - ejemplo_lfm_3_clasificacion_intenciones.py
-- gradient_descent_animation.py
+- Seleccionar modelos: dos búsquedas y una reserva
 - series_temporales/generador_consumo.py
 - 02 Tratamiento de Datos - Teoría (Índice)
 - MLflow Platform
-- Guía del Proyecto Final — PIA
+- README PIA 2026-2027
 - Almacenamiento para IA (teoría)
 - Taller «hazlo tú» — Instalar, configurar y probar entornos de Python
 - F0 — El Gap de Producción
 - Entornos de Python: qué herramienta elegir
 - Álgebra lineal avanzada con NumPy
-- build_capstone_dataset.py
+- Ingeniería de características: qué información le das al modelo
 - Guion de la segunda clase de PIA — continuación de UD1
 - Construir dataset de películas (Lab1)
 - Compute Cloud para IA (teoría)
-- Chuleta rápida de modelos para Ollama
+- Serving de modelos abiertos (teoría)
 - Recuperación avanzada para RAG (teoría)
 - Tarea: Ampliación de Vocabulario y Comparación con Transformers Pre-entrenados
 - UD7 — Convergencia de Herramientas IA README
-- UD2 — Tratamiento de Datos
+- pandas
 - Casos prácticos de NumPy
 - Rúbrica del Proyecto Final UD7
 - Orquestación y agentes (teoría)
@@ -75,7 +76,7 @@
 - Guion de primera clase — PIA — 29 de septiembre de 2026
 - UD9 — GPU Avanzado README
 - Deep Learning y modelos globales
-- check_public_unit_links.py
+- Embeddings
 - Evaluación — UD9 GPU Avanzado
 - UD8 — Visión por Computadora y XAI README
 - Revisión de cobertura frente al Real Decreto
@@ -96,7 +97,7 @@
 - Liquid Foundation Models (LFM)
 - Guia Comparativa de Arquitecturas Secuenciales
 - Data Preparation / Feature Engineering
-- Contrato del dataset docente movies.csv
+- Selección de variables: elegir sin perder
 - Entorno conda pia-ud
 - Pipeline tf.data
 - PyTorchRegressor
@@ -105,47 +106,47 @@
 - Tarea: Implementación del Transformer en otra librería
 - DSPy Framework
 - LlamaIndex
-- sys
+- crear_notebooks_taller.py
 - features.py
 - Obtención y procesamiento de datos
 - Forecasting como regresión
 - Portal público PIA (índice)
 - Guion de la séptima clase de PIA — instalar R en VS Code, comparativa y repaso de pandas
-- Kit de aula — Dataset de películas como grafo
-- Decisión — Itinerario R laboral
+- 6. Desarrollo lineal
+- Evaluar modelos: métricas y protocolo
 - Deep Learning con JAX (Flax/Equinox)
 - Deep Learning con PyTorch
 - Sesión de 3 h — Seaborn, Plotly y EDA con Titanic
 - backpropagationRNAscratch.py
 - LangChain
-- ejemplo_mamba_2_generacion_decoder_only.py
+- mamba_blocks.py
 - Guía de Presentación y Evaluación Final
 - Baselines y evaluación
 - Transformers en series temporales
 - Seaborn
 - Índice scikit-learn y CuML
-- backPropScratch.py
+- .train
 - Evaluación y observabilidad de LLM (teoría)
 - F3 — Experimentación y Registro con MLflow
-- export_models.py
+- automl_comun.py
 - Explicabilidad
-- mamba_blocks.py
+- Enunciado IA Vision Challenge — Chihuahua vs Muffin
 - LiquidBlock (Gated Short Convolution)
-- crear_notebooks_taller.py
+- MovieLensSplitTests
 - Análisis y visualización
 - Concepto de serie temporal
 - Feature Engineering
 - ia_clasica_minimax.py
 - cuDF
 - Proyecto de Creación de Dataset Meteorológico
-- Herramientas reales de Ciencia de Datos y Machine Learning
+- movielens_split.py
 - Comparativa de EDA: NumPy, Pandas, DuckDB y cuDF
 - Prácticas UD9: GPU Avanzado
-- Guion de la quinta clase de PIA — retomar NumPy avanzado y puente a pandas
+- ensayo_movielens.py
 - Gradiente descendente
 - JAX
 - Backpropagation
-- Feature Store (teoría)
+- ejemplo_transformers_3_reformulacion.py
 - 20 — Pandas 3: novedades y nueva forma de trabajar
 - DSPy
 - LlamaIndex
@@ -160,15 +161,15 @@
 - Piloto 2 h — Matplotlib con caso real
 - Seguimiento del curso PIA 2026-2027
 - Arrays NumPy
-- irisPytorch-rapids.py
+- torch
 - Introducción a redes recurrentes y LSTM (UD4)
 - Deep Learning con PyTorch Lightning
-- lfm_blocks.py
+- ejemplo_lfm_1_traduccion_en_es.py
 - Guía: instalar R, configurar VS Code y usar notebooks con R
-- Unidad 5: Herramientas Cloud para IA (sesión)
+- Frameworks de ML en la nube (teoría)
 - Función de pérdida
-- 5. Conexión con UD5 y UD6
-- RAG (Retrieval-Augmented Generation)
+- 4. Guía de conducción
+- Guion 11 — Open-Meteo → Hopsworks → FastAPI: obtener y servir datos
 - Arquitectura LFM (hibrida: liquid blocks + GQA)
 - Continuación — 2026-07-05 (regla operativa)
 - Python
@@ -181,45 +182,45 @@
 - Continuación — 2026-07-31 (duplicados en la adquisición real del capstone)
 - Deep Learning con Keras 3
 - Procesamiento de secuencias con RNN y CNN
-- 05-cloud-mlops README
+- ESTADO_ACTUAL_Y_PENDIENTES.md
 - Continuación — 2026-07-31 (validación Streamlit/Pixi)
 - Lunes — cierre cooperativo de Titanic y entrada a ML (3 h)
-- F5 — Serving y APIs para Modelos de IA
+- Recorrido lineal (80 min)
 - F6 — Agentes y RAG en Producción
 - Elegir el gráfico
-- os
+- build_dataset.py
 - Transfer learning en visión
 - Redes Convolucionales Temporales (TCN)
 - Decisiones sobre material archivado
 - collections
 - Bloque 16: Pandas avanzado y visualización
-- Fuentes de datos abiertas para películas
+- F5 — Serving y APIs para Modelos de IA
 - De grafo Neo4j a tabla para ML
 - Normas de entregas y uso de IA
 - Tarea EDA-DataPrep-Clasificación
 - Sobreajuste, subajuste, sesgo y varianza
 - 3. Clase en orden: qué hacen, qué explicas y cuándo parar
 - Used Cars: regresión tabular
+- 01-GUION_LUNES_CIERRE_MOTORES_ENTRADA_ML_3H.md
+- Protocolo de datos y evaluación
 - iris_ml_workflow.py
-- F4 — Orquestación con Prefect
-- pandas
 - Continuación — 2026-08-01 (cierre transversal de normas y portada)
 - Mini-tareas de Visión por Computador (Entrega Clase 1)
 - Continuación — 2026-08-18 (ruta programática de grafos y cierre del punto UD4)
 - Construir y comunicar
-- Continuación — 2026-07-31 (coherencia transaccional del snapshot)
+- entrenar_movielens.py
 - Fundamentos de Python
 - UD1 Fundamentos de Python
 - EDA Visual – Cuaderno de Prácticas Integradas
 - Altair
 - Bloque 17: Visualización avanzada y mini-EDA
-- split.py
+- argparse
 - Guía de proyecto de tratamiento de datos con Python, Pixi y conda
 - Actividad House Prices Kaggle
 - Práctica UD4: Fashion-MNIST binario y multiclase
 - Resultado real de la sexta clase y preparación de la siguiente (2 h) — 2026-10-21
 - Continuación — 2026-07-22 (auditoría de `environment.yml`)
-- extract.py
+- prepare_oxford_flowers102.py
 - Deep learning frameworks practicals
 - TensorFlow Playground experiments
 - Introducción al NLP clásico
@@ -227,9 +228,9 @@
 - Benchmarks y optimización GPU
 - Continuación — 2026-07-25 (auditoría Lab1 Poetry)
 - Continuación — 2026-08-18 (consolidación del apéndice de grafos)
-- Instrucciones de trabajo del repositorio PIA
+- Preparación de datos sin fuga
 - Continuación — 2026-08-18 (kit de aula del apéndice de grafos)
-- ejemplo_mamba_3_clasificacion_intenciones.py
+- Recorrido lineal (40 min)
 - 2. Catálogo de materiales docentes
 - Evaluación Base UD1
 - Ejemplos frecuentes con Pandas
@@ -249,17 +250,17 @@
 - Checklist de entrega de UD3
 - Rúbrica del dataset personalizado
 - Rúbrica alineada a RA/CE para P1, P2, P3 y GPU
-- scikit-learn y CuML
-- Continuación — 2026-07-31 (validación FastAPI/Pixi)
-- Continuación — 2026-07-31 (bloqueos de revisión UD3/Pixi)
+- datos-vuelos-meteo/README.md
+- Continuación — 2026-07-28 (entorno Pixi aislado para P2/PyCaret)
+- Agrupar sin etiquetas: doce métodos de clustering
 - Decisión previa: instalar R y usar notebooks R en VS Code, sin RStudio
 - Actividad cooperativa: EDA de Titanic con tres motores
 - Entregas y correcciones — material interno del profesorado
 - Entrega — Comparativa cooperativa de motores Titanic
-- ejemplo_transformers_3_reformulacion.py
+- fastapi/main.py
 - Continuación — 2026-07-06 (commits temáticos)
 - Temario de NumPy combinado
-- Continuación — 2026-07-28 (FLAML experimental en UD3)
+- metricas.py
 - Entrega — Taller de entornos de Python
 - Euromillones y límites del aprendizaje automático
 - Black Friday: recurso opcional
@@ -277,7 +278,7 @@
 - Dataset ASIRRA (gatos vs perros)
 - Segmentación de instancias
 - comprueba_paquete_conda.sh
-- Caso — Informe de personal
+- Comparativa de APIs de AutoML sobre `load_diabetes`
 - Clasificación binaria Chihuahua vs Muffin
 - Rúbrica IA Vision Challenge
 - f-strings
@@ -306,7 +307,7 @@
 - Altair (Polars .plot)
 - hvPlot (Polars)
 - Plotly
-- generar_datos_demo.py
+- export_models.py
 - Rúbrica itinerario opcional R
 - TmdbClient
 - Feature Store
@@ -316,18 +317,18 @@
 - Backpropagation y regla de la cadena
 - Cierre — 2026-08-12 (variante Python del apéndice de grafos)
 - Continuación — 2026-08-01 (saneamiento previo al traslado)
-- 4. Guía de conducción
-- esqueletoAWS.py
-- Embeddings
+- Caso — Informe de personal
+- Guion de la quinta clase de PIA — retomar NumPy avanzado y puente a pandas
+- ejemplo_mamba_4_reformulacion.py
 - Fashion MNIST Flask instructions
 - Fashion MNIST Flask requirements
-- ejemplo_lfm_1_traduccion_en_es.py
+- ejemplo_mamba_1_traduccion_en_es.py
 - Implementación Fashion-MNIST con servidor
-- ejemplo_lfm_4_reformulacion.py
-- Pandas (core obligatorio)
+- Recorrido de trabajo: ocho etapas
+- Ruta de trabajo con datos: del EDA a la evaluación
 - Deep learning all environment
 - Deep learning environments templates
-- ejemplo_mamba_4_reformulacion.py
+- Tarea Transformers PyTorch — Entrega y Criterios
 - 📘 Introducción a NumPy
 - Presentaciones del piloto de Matplotlib
 - Exploración de datos de viviendas
@@ -336,11 +337,11 @@
 - Métricas en PyTorch y Keras
 - Cloud and MLOps evaluation
 - Multi-Head Attention projection
-- Continuación — 2026-07-29 (portabilidad de rutas del capstone)
+- Continuación — 2026-07-28 (FLAML experimental en UD3)
 - Teoría de Visión y XAI
-- MultivariateTimeSeriesDataset
+- Decisión — Itinerario R laboral
 - Vision competition task
-- Time Delay Embedding y lags
+- Guion — Auditar una propuesta de IA con tickets (PIA · UD3)
 - Taller de series temporales
 - get_observation / obs binario de 11
 - Estado actual y pendientes — PIA 2026-2027
@@ -349,42 +350,47 @@
 - 1. Candidatos a material docente
 - ia_clasica_busqueda.py
 - 1. Candidatos a material docente
-- Enunciado IA Vision Challenge — Chihuahua vs Muffin
+- Titanic: del almacenamiento al pipeline
 - Estrategia de repositorios y ramas — PIA
-- Tarea Transformers PyTorch — Entrega y Criterios
+- Guion 12 — Cuatro API para un mismo problema de regresión
 - Modelos GPT-5.4: diferencias y recomendación de uso
 - Prompt para reorganizar material docente de Programación de Inteligencia Artificial
 - Normas base — Trabajo en equipo, coevaluación y entregas
 - 08 - De NumPy a JAX: ampliación del cálculo numérico
-- metricas.py
-- fastapi/main.py
+- MetricsCollector
+- 6. Desarrollo lineal
 - NumPy avanzado: arrays como datos estructurados
-- Introducción al Procesamiento de Lenguaje Natural
+- HORIZONTE.md
 - Funciones universales y estadística avanzada con NumPy
 - torch_utils_data
-- LiquidSeq2Seq
+- Feature Store (teoría)
 - clean.py
-- MambaSeq2Seq
+- Publicación de recursos de clase — PIA
 - Prompt 3 — Comparación y selección multi-curso antes de reorganizar
 - Plantilla — Declaración de uso de IA
+- Chuleta rápida de modelos para Ollama
 - 3. Planificación Detallada por Fase
 - Prompt 1 — Primer barrido de inventario con GPT-5.4 mini
+- Continuación — 2026-07-06 (UD2 R opcional)
 - Entrada y salida de datos con NumPy
-- pathlib
 - 6. Gestión del Aula
-- fill_in_missing_values.py
+- Material reutilizable de 25-26 — PIA UD5 (cloud y MLOps)
+- publicar_recursos.py
 - Política de uso de IA — PIA
 - Orientación a objetos en Python
+- Ensayo de MovieLens 32M en el aula
 - Guía Docente — UD7 Convergencia de Herramientas IA
 - Prompt 2 — Consolidación final de inventario con GPT-5.5
 - Checklist de publicación Moodle — UD0 y UD1 — PIA 2026/2027
 - RA_CE-Programacion_IA.md
 - Radar de avances en IA para adaptar el curso
 - Prompts base para futuras reformas de módulos
+- gradient_descent_animation.py
 - Rendimiento y vectorización con NumPy
+- Extraer variables: PCA con los datos de Wine
 - Prompt para inventariar material docente de un módulo
 - Presentación del curso: Programación de Inteligencia Artificial
-- Handoff PIA — R (instalación VS Code), comparativa y repaso de pandas (2026-10-21)
+- Guion — AutoML con PyCaret y cuML vs scikit-learn (UD3)
 - Skill Registry — 00-planificación
 - Configuracion del calificador Moodle - PIA 2026/2027
 - Matriz de cobertura y seguimiento individual RA/CE - PIA 2026/2027
@@ -392,14 +398,15 @@
 - Configuracion del diagnostico inicial - PIA 2026/2027
 - Ponderacion de RA para Seneca - PIA 2026/2027
 - 7. Recomendaciones Pedagógicas
-- Accesos rápidos al curso PIA
+- extract.py
+- fill_in_missing_values.py
 - Cierre de sesión — 2026-07-06
 - Continuación — 2026-07-02 (normalización sin semanas)
-- Continuación — 2026-07-06 (UD2 R opcional)
+- Preparación de los talleres de IA — sábado 19 de diciembre
 - 2. Estructura de la Unidad
 - 4. Evaluación y Calificación
 - 8. Material de Aula
-- Convergent ML stack
+- UD2 — Tratamiento de Datos
 - Cierre de sesión — 2026-07-07
 - Cierre de sesión — 2026-07-07 (commits y push)
 - Cierre de sesión — 2026-07-11 (revisión de estado)
@@ -418,11 +425,10 @@
 - Continuación — 2026-07-06 (ampliación mínima R UD2)
 - Continuación — 2026-07-06 (`boston-housing`)
 - Continuación — 2026-07-06 (cierre técnico UD4)
-- Continuación — 2026-07-06 (diagnóstico de suficiencia R)
+- Continuación — 2026-07-06 (recursos UD4)
 - Continuación — 2026-07-06 (evaluación UD4)
 - Continuación — 2026-07-06 (prueba CE ficticia)
 - Continuación — 2026-07-06 (R UD2: evaluación y soluciones)
-- Continuación — 2026-07-06 (recursos UD4)
 - Continuación — 2026-07-06 (regla anti-pendientes obsoletos)
 - Continuación — 2026-07-06 (seguimiento de curso)
 - Continuación — 2026-07-06 (seguimiento por CE)
@@ -431,29 +437,38 @@
 - Continuación — 2026-07-07 (RA1 lenguajes y formatos)
 - Continuación — 2026-07-07 (revisión cobertura Real Decreto)
 - Continuación — 2026-07-07 (UD12 evidencia de negocio y automatización)
+- 6. Desarrollo lineal
 - Continuación — 2026-07-14 (validación visual del seguimiento)
 - Continuación — 2026-07-21 (normas comunes de entrega y uso de IA)
 - Continuación — 2026-07-22 (piloto Pixi)
 - Continuación — 2026-07-22 (piloto uv)
 - Continuación — 2026-07-25 (decisión Poetry/Pixi)
+- 04-GUION_CRISP_DM_TITANIC.md
 - Continuación — 2026-07-25 (prototipo Pixi del repositorio)
 - Continuación — 2026-07-25 (retirada de Poetry en Lab1)
 - Continuación — 2026-07-27 (CRISP-DM y prevención de fuga de datos en UD3)
-- Continuación — 2026-07-28 (entorno Pixi aislado para P2/PyCaret)
+- Preparación para el taller de GPU — lunes 14 de diciembre
 - Continuación — 2026-07-25 (migración inicial de Lab1 a Pixi)
+- 05-GUION_CRISP_DM_AMES.md
+- Continuación — 2026-07-06 (diagnóstico de suficiencia R)
 - Continuación — 2026-07-30 (migración de guías UD3 a Pixi)
 - Continuación — 2026-07-31 (P3 ejecutado con el snapshot real)
-- CapstoneDatasetContractTests
+- write_outputs
+- application.py
 - Continuación — 2026-07-31 (navegación pública P0)
 - Continuación — 2026-07-31 (P2 ejecutado con el snapshot real)
+- Continuación — 2026-07-29 (P3 ejecutable de extremo a extremo)
 - Continuación — 2026-07-31 (pipeline reproducible del dataset del capstone)
 - Continuación — 2026-07-31 (primer snapshot real del capstone)
-- Continuación — 2026-07-29 (P3 ejecutable de extremo a extremo)
+- Continuación — 2026-07-29 (portabilidad de rutas del capstone)
+- Horizonte — Programación de Inteligencia Artificial
 - Continuación — 2026-08-01 (ruta canónica de UD4)
 - Continuación — 2026-08-01 (ruta canónica de UD8)
 - Continuación — 2026-08-01 (rutas canónicas de UD2, UD5, UD6 y UD10)
 - Continuación — 2026-08-01 (traslado al destino final)
 - Broadcasting
+- UD3 — Esbozos para completar el recorrido de scikit-learn
+- Primeros clasificadores: de una referencia a la regresión logística
 - Continuación — 2026-06-29 (UD6)
 - Continuación — 2026-07-01
 - Continuación — 2026-07-01 (READMEs evaluación)
@@ -462,37 +477,56 @@
 - Continuación — 2026-07-23 (manual inicial de Pixi)
 - Continuación — 2026-07-25 (auditoría de documentación Poetry)
 - Continuación — 2026-07-28 (Capstone P2: flujo anti-fuga)
+- seleccion_vs_pca_wine.md
 - Continuación — 2026-07-31 (ruta CPU/GPU de UD9)
+- .fit
+- Lab1 Películas — Descargas de IMDb y atribución
+- Guion — Clustering: comparar métodos antes de decidir
+- Guion — PCA: reducir dimensiones sin perder de vista qué se pierde
 - Historial previo (2026-06-27 a 2026-06-28; sustituido por el estado y pendientes posteriores)
 - Revisión — 2026-08-10 (bases de datos de grafos)
 - nlp-spacy-ud4/README.md
+- Time Delay Embedding y lags
 - UDs_old/README.md
 - Imports
-- Funciones pequenas
+- Pandas (core obligatorio)
+- Guion — Selección de modelos con Wine
+- joblib
+- Introducción al Procesamiento de Lenguaje Natural
+- Continuación — 2026-07-31 (validación FastAPI/Pixi)
+- entrega.md
+- Entrega — Sesión Titanic
+- 03 — PyCaret: estimación del precio de viviendas
+- NLP 05 — Embeddings de frases y búsqueda semántica
+- Convergent stack cheatsheet
+- Propuesta docente: recorrido del capstone Películas
+- 5. Conexión con UD5 y UD6
+- demo.py
+- Registro del ensayo MovieLens
 
 ## God Nodes (most connected - your core abstractions)
-1. `Estado actual y pendientes — PIA 2026-2027` - 154 edges
+1. `Estado actual y pendientes — PIA 2026-2027` - 166 edges
 2. `Planificación Curso Siguiente (progresión MLOps)` - 24 edges
 3. `UD2 — Tratamiento de Datos` - 24 edges
 4. `00 — Guía de la unidad: Tratamiento de datos` - 23 edges
-5. `Unidad 5: Herramientas Cloud para IA (sesión)` - 21 edges
-6. `Optimizadores para redes neuronales (teoría)` - 19 edges
-7. `Portal público PIA (índice)` - 19 edges
-8. `2. Catálogo de materiales docentes` - 18 edges
-9. `Guion de la octava clase de PIA — pandas desde cero y recordatorio final de R` - 18 edges
-10. `F5 — Serving y APIs para Modelos de IA` - 18 edges
+5. `Unidad 5: Herramientas Cloud para IA (sesión)` - 22 edges
+6. `Normas de entregas y uso de IA` - 20 edges
+7. `Optimizadores para redes neuronales (teoría)` - 19 edges
+8. `Portal público PIA (índice)` - 19 edges
+9. `MovieLensSplitTests` - 18 edges
+10. `2. Catálogo de materiales docentes` - 18 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Pandas` --semantically_similar_to--> `pandas`  [INFERRED] [semantically similar]
-  02-tratamiento-datos/README.md → 03-machine-learning/03-practicas/laboratorios/Lab3/CreacionDatasetPropioBigData.md
-- `Ampliación GPU opcional (cuDF/cuML)` --semantically_similar_to--> `Aceleración GPU con cuDF y cuML`  [INFERRED] [semantically similar]
-  03-machine-learning/03-practicas/midterm-capstone/Meteorologia/README.md → 09-gpu-avanzado/03-practicas/00-guia-proyecto-gpu.md
-- `JIT en JAX` --semantically_similar_to--> `Compilador JIT de grafo`  [INFERRED] [semantically similar]
-  09-gpu-avanzado/04-evaluacion/README.md → 04-deep-learning/01-teoria/02-frameworks-deep-learning/tensorflow-avanzado/TensorFlow_BajoNivel.md
-- `cuDF / RAPIDS (GPU NVIDIA)` --semantically_similar_to--> `cuDF`  [INFERRED] [semantically similar]
-  02-tratamiento-datos/README.md → 09-gpu-avanzado/04-evaluacion/README.md
-- `Keras / PyTorch` --semantically_similar_to--> `Keras (API de alto nivel)`  [INFERRED] [semantically similar]
-  08-vision-xai/03-practicas/vision-tareas-ud4/fase2_transfer_learning_pack/enunciado.md → 04-deep-learning/01-teoria/02-frameworks-deep-learning/tensorflow-avanzado/TensorFlow_BajoNivel.md
+- `Estructura` --references--> `clip()`  [INFERRED]
+  01-fundamentos-python/99-profesor/04-GUION_CUARTA_CLASE_PIA_UD1.md → 03-machine-learning/99-profesor/kit-movielens-aula/entrenar_movielens.py
+- `Hecho` --references--> `write_outputs()`  [INFERRED]
+  ESTADO_ACTUAL_Y_PENDIENTES.md → 03-machine-learning/03-practicas/laboratorios/Lab1/mi_dataset_peliculas/src/mi_dataset_peliculas/build_capstone_dataset.py
+- `3. Aplicar límites y reglas elemento a elemento` --references--> `clip()`  [INFERRED]
+  01-fundamentos-python/01-teoria/10-numpy-casos-practicos.md → 03-machine-learning/99-profesor/kit-movielens-aula/entrenar_movielens.py
+- `10. Ejercicios` --references--> `clip()`  [INFERRED]
+  01-fundamentos-python/01-teoria/13-numpy-ufuncs-estadistica-avanzado.md → 03-machine-learning/99-profesor/kit-movielens-aula/entrenar_movielens.py
+- `3. Redondeo y límites: `round`, `floor`, `ceil`, `clip`` --references--> `clip()`  [INFERRED]
+  01-fundamentos-python/01-teoria/13-numpy-ufuncs-estadistica-avanzado.md → 03-machine-learning/99-profesor/kit-movielens-aula/entrenar_movielens.py
 
 ## Import Cycles
 - None detected.
@@ -560,59 +594,59 @@
 - **Stack Convergente de Herramientas** — 07_convergencia_herramientas_01_teoria_01_gap_produccion_dvc, 07_convergencia_herramientas_01_teoria_01_gap_produccion_mlflow, 07_convergencia_herramientas_01_teoria_01_gap_produccion_prefect, 07_convergencia_herramientas_01_teoria_01_gap_produccion_fastapi, 07_convergencia_herramientas_01_teoria_01_gap_produccion_crewai, 07_convergencia_herramientas_01_teoria_01_gap_produccion_evidently, 07_convergencia_herramientas_01_teoria_01_gap_produccion_llamaindex, 07_convergencia_herramientas_01_teoria_01_gap_produccion_guardrails_ai, 07_convergencia_herramientas_01_teoria_01_gap_produccion_shap [INFERRED 0.95]
 - **IA Vision Challenge Chihuahua vs Muffin teaching pack** — 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_muffin_vs_chihuahua_entrega_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_enunciado_chihuahua_vs_muffin_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_niveles_dificultad_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_propuesta_duracion_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_rubrica_chihuahua_vs_muffin_doc, 08_vision_xai_03_practicas_vision_tareas_ud4_chihuahua_vs_muffin_challenge_pack_trucos_docencia_challenge_doc [INFERRED 0.95]
 
-## Communities (471 total, 89 thin omitted)
+## Communities (508 total, 118 thin omitted)
 
-### Community 0 - "build_dataset.py"
-Cohesion: 0.13
-Nodes (19): build_lab1_dataset(), main(), DataFrame, Build the exploratory Lab1 dataset independently from the capstone., Acquire and merge the small title-based dataset studied in Lab1., get_api_keys(), Local configuration for movie-data API clients. Secrets are deliberately read…, Return the locally configured TMDB and OMDb credentials. ``.env`` is local and… (+11 more)
+### Community 0 - "Guía práctica: Verificación e Instalación de Drivers NVIDIA y CUDA Toolkit"
+Cohesion: 0.09
+Nodes (22): 1. Concepto previo fundamental: Driver vs CUDA Toolkit, 2. Fase de comprobación previa, 3.1. Drivers NVIDIA en Windows, 3.2. CUDA Toolkit en Windows, 3. Instalación en Windows 10 / 11, 4.1. Distribuciones basadas en Debian / Ubuntu (`.deb` vía repositorios oficiales NVIDIA), 4.2. Distribuciones basadas en Red Hat / Fedora / Rocky / openSUSE (`.rpm`), 4.3. Método Universal: Instalador independiente `.run` (Cualquier distribución Linux) (+14 more)
 
 ### Community 1 - "demo_embeddings.py"
-Cohesion: 0.21
-Nodes (17): build_cooccurrence_matrix(), build_vocabulary(), compute_pmi(), Matriz de co-ocurrencia, Demo: Embeddings sin Redes Neuronales (SVD + PMI), get_embeddings(), main(), PMI (Pointwise Mutual Information) (+9 more)
+Cohesion: 0.18
+Nodes (10): build_cooccurrence_matrix(), build_vocabulary(), compute_pmi(), Matriz de co-ocurrencia, Demo: Embeddings sin Redes Neuronales (SVD + PMI), get_embeddings(), main(), PMI (Pointwise Mutual Information) (+2 more)
 
 ### Community 2 - "Planificación Curso Siguiente (progresión MLOps)"
 Cohesion: 0.06
-Nodes (75): Laboratorio Puente: De Playground a Código Real, Backpropagation, Capacidad de Representación, CNN y Visión por Computador, Frontera de Decisión, Keras, PyTorch, Rúbrica Laboratorio 3: De Playground a Código Real (+67 more)
+Nodes (70): Laboratorio Puente: De Playground a Código Real, Capacidad de Representación, CNN y Visión por Computador, Frontera de Decisión, Keras, PyTorch, Rúbrica Laboratorio 3: De Playground a Código Real, Superficie de Pérdida (+62 more)
 
 ### Community 3 - "Apéndice para el alumnado — Consultar un dataset de películas como grafo"
-Cohesion: 0.14
-Nodes (13): 1. Comprueba el grafo, 2. Datos y modelo, 3. Consultas de ejemplo, 4. Exporta una tabla de características, 5. Límites de esta representación, Apéndice para el alumnado — Consultar un dataset de películas como grafo, Continúa con la actividad, Directores y número de películas (+5 more)
+Cohesion: 0.10
+Nodes (23): 1. Comprueba el grafo, 2. Datos y modelo, 3. Consultas de ejemplo, 4. Exporta una tabla de características, 5. Límites de esta representación, Apéndice para el alumnado — Consultar un dataset de películas como grafo, Continúa con la actividad, Directores y número de películas (+15 more)
 
 ### Community 4 - "Guion de la octava clase de PIA — pandas desde cero y recordatorio final de R"
 Cohesion: 0.09
 Nodes (21): 10. Recordatorio de R y comparativa (148–158 min), 11. Mini-práctica, ticket y entrega (158–180 min), 12. Cierre y ajuste al ritmo, 1. Decisión de alcance: R al final, solo 10 minutos, 1b. Método de la sesión: notebook en directo con predicción antes de ejecutar (vigente), 1c. Estructura de cada bloque: teoría breve → notebook → «hazlo tú» (5 min), 1d. Cuaderno «hazlo tú»: evidencia de asistencia y atención, 2. Material que conviene abrir antes de clase (+13 more)
 
-### Community 5 - "Capstone Dataset de Películas (CRISP-DM)"
-Cohesion: 0.20
-Nodes (12): Capstone Dataset de Películas (CRISP-DM), DATASET_CONTRACT.md, CRISP-DM, Defensa oral individual, EDA (Práctica 1), Ampliación GPU (cuDF/cuML), Modelo final sin PyCaret, Modelado exploratorio con PyCaret (+4 more)
+### Community 5 - "3. Tabla de equivalencias"
+Cohesion: 0.12
+Nodes (16): 1. Para qué sirve, 2. Convención de marcado en guiones y prácticas, 3.1. Emulación de AWS, 3.2. Almacenamiento, 3.3. Bases de datos, 3.4. Procesamiento y analítica, 3.5. Cómputo e infraestructura, 3.6. IA y machine learning (+8 more)
 
 ### Community 6 - "Glosario UD4 - Fundamentos de Redes Neuronales"
 Cohesion: 0.08
-Nodes (36): UD4 - Deep Learning aplicado, Backpropagation, Batch, Gradiente descendente, Learning rate, Función de pérdida, Gradiente descendente estocástico (SGD), Tensor (+28 more)
+Nodes (10): UD4 - Deep Learning aplicado, Batch, Tensor, Glosario UD4 - Fundamentos de Redes Neuronales, Batch (lote), Epoch (época), Perceptrón multicapa (MLP), Neurona artificial (+2 more)
 
 ### Community 7 - "transformerPytorch.py"
 Cohesion: 0.16
-Nodes (6): DecoderLayer, EncoderLayer, MultiHeadAttention, PositionalEncoding, PositionWiseFeedForward, copy
+Nodes (5): DecoderLayer, EncoderLayer, MultiHeadAttention, PositionalEncoding, PositionWiseFeedForward
 
 ### Community 8 - "Mapa del ecosistema moderno de IA (2026)"
 Cohesion: 0.08
-Nodes (37): An Image Is Worth 16×16 Words: Transformers for Image Recognition (Google, 2021), CNN (arquitectura convolucional: AlexNet, VGG, ResNet, EfficientNet), Más allá de las CNN: evolución de los modelos de visión artificial, Liquid Foundation Models (LFM), Mamba, Sesgos inductivos (localidad, compartición de pesos, invariancia traslacional), State-Space Models (SSM), Vision Transformer (ViT) (+29 more)
+Nodes (34): An Image Is Worth 16×16 Words: Transformers for Image Recognition (Google, 2021), CNN (arquitectura convolucional: AlexNet, VGG, ResNet, EfficientNet), Más allá de las CNN: evolución de los modelos de visión artificial, Liquid Foundation Models (LFM), Mamba, State-Space Models (SSM), Vision Transformer (ViT), 00 — Introducción a la Visión por Computador Clásica (+26 more)
 
 ### Community 9 - "ejemplo_transformers_1_traduccion_en_es.py"
 Cohesion: 0.10
-Nodes (16): build_vocab(), collate_batch(), DecoderLayer, encode(), EncoderLayer, greedy_translate(), load_parallel_data(), main() (+8 more)
+Nodes (15): build_vocab(), collate_batch(), DecoderLayer, encode(), EncoderLayer, greedy_translate(), load_parallel_data(), main() (+7 more)
 
 ### Community 10 - "comparativa.py"
 Cohesion: 0.08
-Nodes (24): ClasificacionDataset, Config, load_clasificacion_data(), load_seq2seq_data(), main(), plot_comparison(), PositionalEncoding, print_summary() (+16 more)
+Nodes (13): ClasificacionDataset, Config, load_clasificacion_data(), load_seq2seq_data(), main(), plot_comparison(), PositionalEncoding, print_summary() (+5 more)
 
 ### Community 11 - "ejemplo_transformers_4_encoder_only_clasificacion.py"
 Cohesion: 0.10
-Nodes (16): build_label_vocab(), build_vocab(), ClassificationDataset, collate_batch(), encode(), EncoderLayer, EncoderOnlyClassifier, load_dataset() (+8 more)
+Nodes (15): build_label_vocab(), build_vocab(), ClassificationDataset, collate_batch(), encode(), EncoderLayer, EncoderOnlyClassifier, load_dataset() (+7 more)
 
 ### Community 12 - "ejemplo_transformers_2_generacion_decoder_only.py"
 Cohesion: 0.10
-Nodes (14): build_char_vocab(), CharDataset, DecoderOnlyLayer, DecoderOnlyTransformer, encode_text(), generate_text(), load_text(), main() (+6 more)
+Nodes (13): build_char_vocab(), CharDataset, DecoderOnlyLayer, DecoderOnlyTransformer, encode_text(), generate_text(), load_text(), main() (+5 more)
 
 ### Community 13 - "TensorFlow bajo nivel (capítulo)"
 Cohesion: 0.09
@@ -620,27 +654,27 @@ Nodes (30): Autodiff en modo reverso, AutoGraph / @tf.function, Grafo de computa
 
 ### Community 14 - "Proyecto de IA con datos meteorológicos"
 Cohesion: 0.20
-Nodes (10): FLAML: AutoML ligero, Holdout estratificado antes del AutoML, PyCaret (herramienta P2), Trazas MLflow (mlruns), PyCaret AutoML sobre Used Cars, Ampliación GPU opcional (cuDF/cuML), Práctica 1: EDA meteorológico, Práctica 2: Modelado exploratorio PyCaret (+2 more)
+Nodes (9): FLAML: AutoML ligero, PyCaret (herramienta P2), Trazas MLflow (mlruns), PyCaret AutoML sobre Used Cars, Ampliación GPU opcional (cuDF/cuML), Práctica 1: EDA meteorológico, Práctica 2: Modelado exploratorio PyCaret, Práctica 3: Modelo final sin AutoML (+1 more)
 
 ### Community 15 - "Evaluación — UD10 Series Temporales"
 Cohesion: 0.05
-Nodes (57): Mecanismos de atención, BERT, Char-RNN (Shakespeare), NLP: RNNs y Atención (UD4 teoría), GPT, Biblioteca Transformers de Hugging Face, Blog char-rnn de Andrej Karpathy (2015), NMT codificador-decodificador (+49 more)
+Nodes (56): Mecanismos de atención, BERT, Char-RNN (Shakespeare), NLP: RNNs y Atención (UD4 teoría), GPT, Biblioteca Transformers de Hugging Face, Blog char-rnn de Andrej Karpathy (2015), NMT codificador-decodificador (+48 more)
 
-### Community 16 - "ejemplo_mamba_1_traduccion_en_es.py"
-Cohesion: 0.23
-Nodes (11): build_vocab(), collate_batch(), encode(), greedy_translate(), load_parallel_data(), main(), Dataset, Ejemplo 1 Mamba: Seq2Seq Traducción Inglés -> Español… (+3 more)
+### Community 16 - "ejemplo_mamba_3_clasificacion_intenciones.py"
+Cohesion: 0.07
+Nodes (17): build_label_vocab(), build_vocab(), ClassificationDataset, collate_batch(), encode(), evaluate(), load_dataset(), main() (+9 more)
 
 ### Community 17 - "Plan IA Simbólica / Neuro-Simbólica (curricular)"
 Cohesion: 0.05
-Nodes (48): AlphaFold (DeepMind), Representación del conocimiento / grafos, Enfoque didáctico FP / CE IA+BigData, IA neuro-simbólica, IA simbólica (reglas, lógica, ontologías), Motores de inferencia, Lógica proposicional y de primer orden, Plan IA Simbólica / Neuro-Simbólica (curricular) (+40 more)
+Nodes (43): AlphaFold (DeepMind), Representación del conocimiento / grafos, IA neuro-simbólica, IA simbólica (reglas, lógica, ontologías), Motores de inferencia, Lógica proposicional y de primer orden, Plan IA Simbólica / Neuro-Simbólica (curricular), Redes neuronales (límites) (+35 more)
 
-### Community 18 - "Demo técnica: RAG con PageIndex sin chunking clásico"
+### Community 18 - "Unidad 5: Herramientas Cloud para IA (sesión)"
 Cohesion: 0.17
-Nodes (24): 12-recuperacion-avanzada-rag.md, 13-ejemplos-stacks-ia.md, 14-guion-clase-recuperacion-stacks.md, Chroma / almacenamiento vectorial, Chunking / fragmentación, Demo técnica: RAG sencillo para clase, Carpeta documentos_demo (proyecto/evaluacion/faq), LlamaIndex (+16 more)
+Nodes (25): 12-recuperacion-avanzada-rag.md, 13-ejemplos-stacks-ia.md, 14-guion-clase-recuperacion-stacks.md, Unidad 5: Herramientas Cloud para IA (sesión), Chroma / almacenamiento vectorial, Chunking / fragmentación, Demo técnica: RAG sencillo para clase, Carpeta documentos_demo (proyecto/evaluacion/faq) (+17 more)
 
 ### Community 19 - "Tarea: Implementación del Transformer en otra librería"
 Cohesion: 0.12
-Nodes (23): 003-Transformers-Anexo-LecturaGuiada-PyTorch.md (lectura guiada), Atención multicabeza (mecanismo), Codificación posicional (mecanismo), Tarea: Análisis y Modificación de un Transformer en PyTorch, Embeddings, Arquitectura encoder-decoder, Hiperparámetros del Transformer (num_heads, d_model, d_ff), Máscara causal del decoder (mecanismo) (+15 more)
+Nodes (20): 003-Transformers-Anexo-LecturaGuiada-PyTorch.md (lectura guiada), Tarea: Análisis y Modificación de un Transformer en PyTorch, Embeddings, Arquitectura encoder-decoder, Hiperparámetros del Transformer (num_heads, d_model, d_ff), Transformer en PyTorch (transformerPytorch.py), Tarea: Implementación del Transformer en otra librería, Tarea: Portar Transformer a otra librería - Instrucciones de Entrega (+12 more)
 
 ### Community 20 - "Guion de la tercera clase de PIA — estructuras adicionales y POO"
 Cohesion: 0.12
@@ -652,7 +686,7 @@ Nodes (13): Encoder y Decoder, Transformer, Multi-Head Attention, Q K V, Scaled 
 
 ### Community 22 - "Optimizadores para redes neuronales (teoría)"
 Cohesion: 0.06
-Nodes (41): Comparativa de frameworks de deep learning (2025), JAX, Keras 3, ONNX (Open Neural Network Exchange), PyTorch, TensorFlow, Introducción a JAX, Programación funcional e inmutabilidad en JAX (+33 more)
+Nodes (39): Comparativa de frameworks de deep learning (2025), JAX, Keras 3, ONNX (Open Neural Network Exchange), PyTorch, TensorFlow, Introducción a JAX, Introducción a Keras (+31 more)
 
 ### Community 23 - "Índice bloque UD4 práctica (Keras/PyTorch/JAX)"
 Cohesion: 0.21
@@ -660,7 +694,7 @@ Nodes (13): Comparativa Keras vs PyTorch vs JAX, JAX, Keras, PyTorch, TPUs / inv
 
 ### Community 24 - "Transformers 10: Traducción Inglés-Español"
 Cohesion: 0.14
-Nodes (20): Transformers 10: Traducción Inglés-Español, Script ejemplo_transformers_1_traduccion_en_es.py, Greedy decoding, Dataset mini_trad_es_en_ampliado.tsv, Decoder-only, Transformers 11: Generación de texto Decoder-Only, Máscara causal, Corpus mini_estilo_quijote.txt (+12 more)
+Nodes (18): Transformers 10: Traducción Inglés-Español, Script ejemplo_transformers_1_traduccion_en_es.py, Greedy decoding, Dataset mini_trad_es_en_ampliado.tsv, Decoder-only, Transformers 11: Generación de texto Decoder-Only, Máscara causal, Corpus mini_estilo_quijote.txt (+10 more)
 
 ### Community 25 - "Manual práctico de Pixi para PIA"
 Cohesion: 0.13
@@ -674,13 +708,9 @@ Nodes (12): 1. Material que se entrega y objetivo visible, 2. Preparación antes
 Cohesion: 0.14
 Nodes (20): Agente y entorno (RL), CartPole, Factor de descuento (gamma), Aprendizaje por Refuerzo (teoría), MDP (Proceso de Decisión de Markov), Política (pi) y ciclo de Bellman, Función de valor V(s) y Q-valor, Snake con RL (pyglet, gymnasium, Q-Table, DQN) (+12 more)
 
-### Community 28 - "RedNeuronalVisual"
-Cohesion: 0.18
-Nodes (9): Gradiente descendente: actualizar pesos y sesgos, Un paso completo de entrenamiento con explicaciones, Entrenamiento completo, Función de activación sigmoid, Propagación hacia adelante, Error cuadrático medio (MSE), capas: lista con número de neuronas por capa Ej: [2, 3, 1] = 2 entradas, 3…, Propagación hacia atrás del error (+1 more)
-
 ### Community 29 - "ejemplo_lfm_2_generacion_decoder_only.py"
-Cohesion: 0.14
-Nodes (14): build_char_vocab(), CharDataset, encode_text(), generate_text(), load_text(), main(), Dataset, Ejemplo 2 LFM: Generación de texto estilo Quijote (Decoder-Only)… (+6 more)
+Cohesion: 0.12
+Nodes (9): build_char_vocab(), CharDataset, encode_text(), generate_text(), load_text(), main(), sample_next_token(), train_model() (+1 more)
 
 ### Community 30 - "Documentación de notebooks del bloque de serving y orquestación"
 Cohesion: 0.12
@@ -692,15 +722,15 @@ Nodes (17): Anthropic, AWS EC2, Categoría Compute Cloud, Ejemplo de comparativa
 
 ### Community 32 - "ejemplo_lfm_3_clasificacion_intenciones.py"
 Cohesion: 0.17
-Nodes (15): build_label_vocab(), build_vocab(), ClassificationDataset, collate_batch(), encode(), evaluate(), load_dataset(), main() (+7 more)
+Nodes (12): build_label_vocab(), build_vocab(), ClassificationDataset, collate_batch(), encode(), evaluate(), load_dataset(), main() (+4 more)
 
-### Community 33 - "gradient_descent_animation.py"
-Cohesion: 0.20
-Nodes (7): df(), f(), update(), Guarda métricas a JSON, cargar_resultados(), csv, matplotlib_animation
+### Community 33 - "Seleccionar modelos: dos búsquedas y una reserva"
+Cohesion: 0.10
+Nodes (18): 1. Qué significa seleccionar un modelo, 2. El pipeline antifuga: el escalado va dentro, 3. Mismos pliegues y F1 macro: las reglas de la comparación, 4. Grid 6 frente a Random 6: mismo presupuesto, dominios distintos, 5. Cambiar el presupuesto: de 6 a 3 candidatos, 6. La reserva final no se usa para elegir, 7. Mapa rápido del cuaderno y del cierre, Ampliación opcional: eliminación sucesiva (+10 more)
 
 ### Community 34 - "series_temporales/generador_consumo.py"
 Cohesion: 0.11
-Nodes (25): ConfiguracionConsumo, generar_consumo_electrico(), generar_eventos(), generar_meteorologia(), DataFrame, DatetimeIndex, Generadores de datos sintéticos para el taller de series temporales. El…, Genera una serie sintética de consumo eléctrico horario. Parámetros… (+17 more)
+Nodes (8): ConfiguracionConsumo, generar_consumo_electrico(), generar_eventos(), generar_meteorologia(), ConfiguracionConsumo, generar_consumo_electrico(), generar_eventos(), generar_meteorologia()
 
 ### Community 35 - "02 Tratamiento de Datos - Teoría (Índice)"
 Cohesion: 0.14
@@ -710,13 +740,13 @@ Nodes (16): 02 Tratamiento de Datos - Teoría (Índice), Altair y hvPlot, cuDF /
 Cohesion: 0.16
 Nodes (16): MLflow: documentación práctica, Experimentos, MLflow Platform, Model Registry, Model Serving, Tracking de RAG y LLM, Runs, TensorBoard (+8 more)
 
-### Community 37 - "Guía del Proyecto Final — PIA"
-Cohesion: 0.17
-Nodes (20): Banco de Ejemplos de Proyecto Final — PIA, Familias de proyecto (8 familias recomendadas), Regla común: 2 fuentes + integración + IA/ML + salida útil, Checkpoints CP0–CP7 del proyecto final, Checkpoints del Proyecto Final — PIA, Evaluación del Proyecto Final — PIA, Mapa de Mini-Proyectos — PIA, Modelo de dos carriles (mini-proyectos + proyecto final progresivo) (+12 more)
+### Community 37 - "README PIA 2026-2027"
+Cohesion: 0.06
+Nodes (39): Cursos de AWS Academy, Cómo llega la invitación, El curso principal: Machine Learning Foundations, Learner Lab: el laboratorio libre, Otros cursos, por si os interesan, Banco de Ejemplos de Proyecto Final — PIA, Familias de proyecto (8 familias recomendadas), Checkpoints CP0–CP7 del proyecto final (+31 more)
 
 ### Community 38 - "Almacenamiento para IA (teoría)"
 Cohesion: 0.32
-Nodes (8): Almacenamiento para IA (teoría), Delta Lake, Apache Iceberg, lakeFS, Lakehouse, MinIO, Object Storage, Parquet
+Nodes (7): Almacenamiento para IA (teoría), Delta Lake, Apache Iceberg, lakeFS, MinIO, Object Storage, Parquet
 
 ### Community 39 - "Taller «hazlo tú» — Instalar, configurar y probar entornos de Python"
 Cohesion: 0.08
@@ -724,7 +754,7 @@ Nodes (26): 0. Preparar la mesa de trabajo, 1.1. Instalar o comprobar Python, ve
 
 ### Community 40 - "F0 — El Gap de Producción"
 Cohesion: 0.23
-Nodes (15): Caso UD7: Clasificador de Incidencias Técnicas, Mapa de Evaluación RA/CE (RA3 60% / RA4 40%), UD7 Mapa RA/CE (RA3 + RA4), RA3 — Convergencia Tecnológica, RA4 — Automatización Industrial y de Negocio, DVC, Evidently, F0 — El Gap de Producción (+7 more)
+Nodes (12): Caso UD7: Clasificador de Incidencias Técnicas, Mapa de Evaluación RA/CE (RA3 60% / RA4 40%), UD7 Mapa RA/CE (RA3 + RA4), RA3 — Convergencia Tecnológica, RA4 — Automatización Industrial y de Negocio, DVC, Evidently, F0 — El Gap de Producción (+4 more)
 
 ### Community 41 - "Entornos de Python: qué herramienta elegir"
 Cohesion: 0.11
@@ -734,45 +764,41 @@ Nodes (18): 10. Errores típicos, 11. Checklist antes de instalar algo, 1. El pr
 Cohesion: 0.15
 Nodes (13): 10. Errores frecuentes, 11. Ejercicios, 1. Por qué álgebra lineal en NumPy, 2. Productos de matriz y vector: `dot` / `matmul` / `@`, 3. Normas y distancia, 4. Resolver sistemas lineales: `solve`, 5. Inversa, determinante y traza, 6. Autovalores y autovectores: `eig` (+5 more)
 
-### Community 43 - "build_capstone_dataset.py"
-Cohesion: 0.26
-Nodes (11): build_manifest(), Any, Path, Build the local, validated movies.csv snapshot used by the UD3 capstone., Create manifest data for the exact snapshot bytes written to disk., Write snapshot and manifest from prepared temporary files. Each target is…, Resolve output paths and reject destinations outside the repository., sha256() (+3 more)
+### Community 43 - "Ingeniería de características: qué información le das al modelo"
+Cohesion: 0.15
+Nodes (13): 10. Dónde se usa en el curso, 1. Qué es y qué no es ingeniería de características, 2. Fechas y horas, 3. Ratios y agregados, 4. Categóricas: one‑hot frente a ordinal, 5. Escalado: cuándo importa y cuándo no, 6. Desbalanceo, 7. Fugas típicas al crear variables (+5 more)
 
 ### Community 44 - "Guion de la segunda clase de PIA — continuación de UD1"
 Cohesion: 0.15
 Nodes (12): Ampliación para quien ya domina el bloque, Bloque central: funciones, Cierre y continuidad, Comprobación guiada, Criterio de salida, Guion de la segunda clase de PIA — continuación de UD1, Mini-reto: resumen de notas, Preparación previa (+4 more)
 
 ### Community 45 - "Construir dataset de películas (Lab1)"
-Cohesion: 0.18
-Nodes (13): Creación Dataset (ruta duplicada), config.py (get_api_keys), CRISP-DM (trazabilidad mínima), Dataset de películas, get_popular_movies (TMDB), Construir dataset de películas (Lab1), OMDb API, TMDB API (+5 more)
+Cohesion: 0.05
+Nodes (43): Creación Dataset (ruta duplicada), config.py (get_api_keys), CRISP-DM (trazabilidad mínima), Dataset de películas, get_popular_movies (TMDB), Construir dataset de películas (Lab1), OMDb API, TMDB API (+35 more)
 
 ### Community 46 - "Compute Cloud para IA (teoría)"
 Cohesion: 0.14
-Nodes (14): Compute Cloud para IA (teoría), Azure ML, Google Colab, IaaS, Lambda Labs, Paperspace, Amazon SageMaker, Vertex AI (+6 more)
+Nodes (11): Compute Cloud para IA (teoría), Azure ML, Google Colab, Lambda Labs, Paperspace, Amazon SageMaker, Vertex AI, MLOps (teoría) (+3 more)
 
-### Community 47 - "Chuleta rápida de modelos para Ollama"
-Cohesion: 0.10
-Nodes (21): vLLM, Serving de modelos abiertos (teoría), BentoML, Ollama, Ray Serve, Serving e inferencia, Text Generation Inference, Triton Inference Server (+13 more)
+### Community 47 - "Serving de modelos abiertos (teoría)"
+Cohesion: 0.14
+Nodes (13): vLLM, Serving de modelos abiertos (teoría), BentoML, Ollama, Ray Serve, Text Generation Inference, Triton Inference Server, vLLM (+5 more)
 
 ### Community 48 - "Recuperación avanzada para RAG (teoría)"
-Cohesion: 0.20
-Nodes (16): Haystack, Bases vectoriales y recuperación (teoría), Chroma, FAISS, Búsqueda híbrida, Pinecone, Qdrant, Recuperación avanzada para RAG (teoría) (+8 more)
+Cohesion: 0.19
+Nodes (10): Haystack, Bases vectoriales y recuperación (teoría), Chroma, FAISS, Pinecone, Qdrant, Recuperación avanzada para RAG (teoría), PageIndex (+2 more)
 
 ### Community 49 - "Tarea: Ampliación de Vocabulario y Comparación con Transformers Pre-entrenados"
 Cohesion: 0.20
-Nodes (14): Tarea: Ampliación de Vocabulario y Comparación con Transformers Pre-entrenados, ejemplo_transformers_1_traduccion_en_es.py (Encoder-Decoder), ejemplo_transformers_2_generacion_decoder_only.py (Decoder-only), ejemplo_transformers_3_reformulacion.py (Encoder-Decoder), ejemplo_transformers_4_encoder_only_clasificacion.py (Encoder-only), Ampliación de vocabulario, Tarea: Ampliación de Vocabulario - Instrucciones de Entrega, Comparación con modelo pre-entrenado (+6 more)
+Nodes (13): Tarea: Ampliación de Vocabulario y Comparación con Transformers Pre-entrenados, ejemplo_transformers_1_traduccion_en_es.py (Encoder-Decoder), ejemplo_transformers_2_generacion_decoder_only.py (Decoder-only), ejemplo_transformers_3_reformulacion.py (Encoder-Decoder), ejemplo_transformers_4_encoder_only_clasificacion.py (Encoder-only), Ampliación de vocabulario, Tarea: Ampliación de Vocabulario - Instrucciones de Entrega, Comparación con modelo pre-entrenado (+5 more)
 
 ### Community 50 - "UD7 — Convergencia de Herramientas IA README"
 Cohesion: 0.05
-Nodes (45): Mini API FastAPI, Artefactos exportados (joblib/keras/json), copy_to_api_models(), USO_EXPORTACION — script de exportación de modelos, export_lstm_assets(), export_tfidf_assets(), Serving y orquestación — Fase 1, DSPy (intro) (+37 more)
-
-### Community 51 - "UD2 — Tratamiento de Datos"
-Cohesion: 0.14
-Nodes (17): 00 — Guía de la unidad: Tratamiento de datos, Matplotlib (core obligatorio), Seaborn (core obligatorio), Manual de Matplotlib para EDA, Matplotlib, Checklist de Entrega UD2, Arquitectura Streamlit y FastAPI, Proyecto de IA con Pixi (+9 more)
+Nodes (43): Mini API FastAPI, Artefactos exportados (joblib/keras/json), copy_to_api_models(), USO_EXPORTACION — script de exportación de modelos, export_lstm_assets(), export_tfidf_assets(), Serving y orquestación — Fase 1, DSPy (intro) (+35 more)
 
 ### Community 52 - "Casos prácticos de NumPy"
-Cohesion: 0.17
-Nodes (12): 1. Leer formas antes de operar, 2. Centrar y escalar columnas, 3. Aplicar límites y reglas elemento a elemento, 4. Filtrar, contar y resumir, 5. Construir combinaciones mediante `newaxis`, 6. Elegir una operación estadística, 7. Generación aleatoria reproducible, 8. Correlación no significa causalidad (+4 more)
+Cohesion: 0.18
+Nodes (11): 1. Leer formas antes de operar, 2. Centrar y escalar columnas, 4. Filtrar, contar y resumir, 5. Construir combinaciones mediante `newaxis`, 6. Elegir una operación estadística, 7. Generación aleatoria reproducible, 8. Correlación no significa causalidad, Casos prácticos de NumPy (+3 more)
 
 ### Community 53 - "Rúbrica del Proyecto Final UD7"
 Cohesion: 0.14
@@ -780,7 +806,7 @@ Nodes (14): Tests de drift KS / PSI, Evaluación del proyecto integrado final de
 
 ### Community 54 - "Orquestación y agentes (teoría)"
 Cohesion: 0.12
-Nodes (17): APIs de LLM en la nube (teoría), Anthropic, Cohere, Embeddings, Google AI, OpenAI API, Orquestación y agentes (teoría), AutoGen (+9 more)
+Nodes (15): APIs de LLM en la nube (teoría), Anthropic, Cohere, Embeddings, Google AI, OpenAI API, Orquestación y agentes (teoría), AutoGen (+7 more)
 
 ### Community 55 - "2. Catálogo de materiales docentes"
 Cohesion: 0.05
@@ -802,9 +828,9 @@ Nodes (17): Prefect, Agente virtual, Airflow, Bloque 04-06 — Agentes y Automat
 Cohesion: 0.28
 Nodes (8): Cross-Learning, Deep Learning y modelos globales, LSTM, MLP, 07_deep_learning_intro.ipynb, PyTorch Lightning, Tensor 3D Batch-Secuencia-Features, TimeSeriesDataset con ventanas
 
-### Community 60 - "check_public_unit_links.py"
-Cohesion: 0.14
-Nodes (20): mkdocs build --strict, Workflow MkDocs Deploy (GitHub Actions), clean_title(), on_config(), Path, scan_files(), scan_unit(), should_exclude_path() (+12 more)
+### Community 60 - "Embeddings"
+Cohesion: 0.40
+Nodes (10): TF-IDF, NLP Fase 2 — Deep Learning (Embeddings + LSTM), Embeddings, LSTM, BERT, NLP Fase 3 — Transformers (BERT) y Comparativa, Self-attention, Transfer learning (+2 more)
 
 ### Community 61 - "Evaluación — UD9 GPU Avanzado"
 Cohesion: 0.30
@@ -840,7 +866,7 @@ Nodes (12): API local de Ollama, Ollama: documentación práctica, Ollama con ML
 
 ### Community 69 - "Guion de la sexta clase de PIA — R, comparativa, EDA NumPy y pandas"
 Cohesion: 0.10
-Nodes (20): 10. Cierre y ajuste al ritmo, 1. Decisión de alcance, 2. Material que conviene abrir antes de clase, 3. Ritmo de 180 minutos, 4. EDA NumPy: una pregunta y un recorrido breve, 5. Puente: los mismos empleados, ahora con etiquetas (85–100 min), 6. Indexación con intención (110–140 min), 7. Filtrar y transformar (140–160 min) (+12 more)
+Nodes (19): 10. Cierre y ajuste al ritmo, 1. Decisión de alcance, 2. Material que conviene abrir antes de clase, 3. Ritmo de 180 minutos, 4. EDA NumPy: una pregunta y un recorrido breve, 5. Puente: los mismos empleados, ahora con etiquetas (85–100 min), 6. Indexación con intención (110–140 min), 8. Ampliación si queda margen: ausentes y resumen por grupo (+11 more)
 
 ### Community 70 - "Stack Convergente de Herramientas IA (UD7)"
 Cohesion: 0.18
@@ -848,22 +874,22 @@ Nodes (12): Estrategia de Alertas (Info/Warning/Critical), Concept Drift, Data D
 
 ### Community 71 - "Mamba (Selective SSM)"
 Cohesion: 0.18
-Nodes (12): Mamba (Selective SSM), Implementaciones Didacticas vs Librerias Oficiales, Hugging Face Transformers, LFM2, mamba-ssm, mambapy, LFM2 Technical Report (arXiv:2511.23404), Parametro dt (tiempo de retencion) (+4 more)
+Nodes (11): Mamba (Selective SSM), Hugging Face Transformers, LFM2, mamba-ssm, mambapy, LFM2 Technical Report (arXiv:2511.23404), Parametro dt (tiempo de retencion), HybridMamba (+3 more)
 
 ### Community 72 - "Polars"
 Cohesion: 0.12
-Nodes (18): FireDucks (anexo/curiosidad), Introducción a Pandas, Apache Arrow, Motor NumPy, Pandas, Motor PyArrow, Introducción a Polars, Apache Arrow (Polars) (+10 more)
+Nodes (17): FireDucks (anexo/curiosidad), Introducción a Pandas, Apache Arrow, Motor NumPy, Pandas, Motor PyArrow, Introducción a Polars, Apache Arrow (Polars) (+9 more)
 
 ### Community 73 - "UD2 Módulo PIA: Pandas, Polars y visualización (2025)"
 Cohesion: 0.18
-Nodes (11): UD2 Módulo PIA: Pandas, Polars y visualización (2025), IBM: Python vs. R, KDnuggets: Polars for Pandas Users, Pandas What's New in 2.0.0, Polars User Guide: Visualization, Real Python: How to Work With Polars LazyFrames, cuDF (GPU), Polars lazy / query plan (+3 more)
+Nodes (10): UD2 Módulo PIA: Pandas, Polars y visualización (2025), IBM: Python vs. R, KDnuggets: Polars for Pandas Users, Pandas What's New in 2.0.0, Polars User Guide: Visualization, Real Python: How to Work With Polars LazyFrames, cuDF (GPU), Pandas 2.x (+2 more)
 
 ### Community 74 - "Preparación del entorno R"
 Cohesion: 0.36
-Nodes (11): Preparación del entorno R, R Markdown / Quarto (informes reproducibles), tidyverse (ecosistema R), Chuleta R para estudiantes que vienen de Python (Pandas → dplyr), dplyr (R), Pandas (Python), Patrón de tuberías dplyr (filter-select-mutate-group-summarise), Dataset Titanic (titanic.csv) (+3 more)
+Nodes (10): Preparación del entorno R, R Markdown / Quarto (informes reproducibles), tidyverse (ecosistema R), Chuleta R para estudiantes que vienen de Python (Pandas → dplyr), dplyr (R), Pandas (Python), Dataset Titanic (titanic.csv), Comparativa operativa — Pandas ↔ dplyr (+2 more)
 
 ### Community 75 - "Backpropagation"
-Cohesion: 0.50
+Cohesion: 0.40
 Nodes (5): Backpropagation visual, Backpropagation, Receta de backpropagation, Imágenes y backpropagation, Regla de la cadena
 
 ### Community 76 - "Manual práctico de conda para PIA"
@@ -884,11 +910,11 @@ Nodes (11): Arbol de Decision de Arquitectura, Flash Attention, gMLP, Guia Compa
 
 ### Community 80 - "Data Preparation / Feature Engineering"
 Cohesion: 0.12
-Nodes (17): EDA Exhaustivo: Pasos Detallados, AUC-ROC, Class weights, Análisis Exploratorio de Datos (EDA), Datasets desbalanceados, SMOTE, Tomek Links / NearMiss, Preparación de Datos para Machine Learning (+9 more)
+Nodes (15): EDA Exhaustivo: Pasos Detallados, AUC-ROC, Class weights, Datasets desbalanceados, SMOTE, Tomek Links / NearMiss, Preparación de Datos para Machine Learning, Data leakage (+7 more)
 
-### Community 81 - "Contrato del dataset docente movies.csv"
-Cohesion: 0.18
-Nodes (12): Contrato del dataset docente movies.csv, Emparejamiento exclusivo por imdb_id, movies.manifest.json (evidencia versionable), OMDb API (enriquecimiento y etiqueta), TMDB API v3 (discover/movie), Validación automática del snapshot, Práctica 1: EDA del dataset de películas, Contrato de datos del capstone (+4 more)
+### Community 81 - "Selección de variables: elegir sin perder"
+Cohesion: 0.10
+Nodes (20): 1. Por qué no se usan todas las columnas, 2.1. Varianza casi nula (`VarianceThreshold`), 2.2. Correlación entre predictoras, 2.3. Filtros estadísticos (`chi2`, `f_regression`, `mutual_info`), 2.4. ¿Por qué quedan unas columnas y otras no? Un filtro lineal paso a paso, 2. Filtros: mirar cada variable por separado, 3.1. Regularización L1 (Lasso), 3.2. Importancia de bosques (+12 more)
 
 ### Community 82 - "Entorno conda pia-ud"
 Cohesion: 0.20
@@ -897,10 +923,6 @@ Nodes (10): Guía de TensorFlow (Standalone), TensorFlow, TensorFlow Lite, Tenso
 ### Community 83 - "Pipeline tf.data"
 Cohesion: 0.20
 Nodes (10): TensorFlow Data API manual, Datasets para visión y transfer learning, Keras frente a PyTorch en visión, Redes neuronales convolucionales, Carga y preprocesamiento con TensorFlow, Red convolucional, Protocol Buffers, tf.data Dataset (+2 more)
-
-### Community 84 - "PyTorchRegressor"
-Cohesion: 0.25
-Nodes (4): PyTorchRegressor, WiderModel, BaseEstimator, RegressorMixin
 
 ### Community 85 - "activationFunctions.py"
 Cohesion: 0.33
@@ -912,7 +934,7 @@ Nodes (10): Haystack, Herramientas de IA para Programacion, Instructor, LangGrap
 
 ### Community 87 - "Tarea: Implementación del Transformer en otra librería"
 Cohesion: 0.22
-Nodes (10): Ejemplos Transformers de la UD4 (traducción, generación, reformulación, clasificación), Encoder-Decoder Architecture, Tarea Transformer Portado Entrega, Flax (JAX), Keras (TensorFlow), Multi-Head Attention, Positional Encoding, PyTorch Lightning (+2 more)
+Nodes (7): Ejemplos Transformers de la UD4 (traducción, generación, reformulación, clasificación), Tarea Transformer Portado Entrega, Flax (JAX), Keras (TensorFlow), PyTorch Lightning, Tarea: Implementación del Transformer en otra librería, UD6 — LLM y Agentes
 
 ### Community 88 - "DSPy Framework"
 Cohesion: 0.24
@@ -922,13 +944,13 @@ Nodes (10): MCP (Model Context Protocol), 95_dspy_intro.ipynb, 98_dspy_mcp.ipynb
 Cohesion: 0.20
 Nodes (10): Chroma, FAISS y Qdrant, Chat engine, Chunking, LlamaIndex: documentación práctica, Embeddings, Evaluación de RAG, LlamaIndex, Loaders (+2 more)
 
-### Community 90 - "sys"
-Cohesion: 0.14
-Nodes (12): capstone_record(), merge_tmdb_omdb(), Any, Transform API responses into the capstone's deliberately small schema., Merge TMDB summaries with OMDb title results for the Lab1 exercise. Title…, Create one record without retaining identifiers or post-release ratings. The…, Lab1DatasetContractTests, patch (+4 more)
+### Community 90 - "crear_notebooks_taller.py"
+Cohesion: 0.08
+Nodes (28): code(), extra_cells(), main(), md(), build_01(), build_02(), build_03(), build_04() (+20 more)
 
 ### Community 91 - "features.py"
 Cohesion: 0.27
-Nodes (10): encode_categorical(), engineer_temporal_features(), engineer_text_features(), main(), DataFrame, features.py — Ingeniería de características para clasificación de incidencias.…, Extrae features TF-IDF del texto combinado (título + descripción)., Codifica variables categóricas como numéricas. (+2 more)
+Nodes (4): encode_categorical(), engineer_temporal_features(), engineer_text_features(), main()
 
 ### Community 92 - "Obtención y procesamiento de datos"
 Cohesion: 0.20
@@ -939,32 +961,32 @@ Cohesion: 0.25
 Nodes (8): Seasonal Naive, Feature Importance, Forecasting como regresión, HistGradientBoosting, 05_forecasting_como_regresion.ipynb, Random Forest, Supervisión artificial, El torneo de modelos
 
 ### Community 94 - "Portal público PIA (índice)"
-Cohesion: 0.24
-Nodes (17): Guía de inicio / cómo trabajar los materiales, Guía de Inicio (ruta común de trabajo con los materiales), Entornos Pixi del curso, Repositorio programacion-inteligencia-artificial, Portal público PIA (índice), Portal común SBD-PIA-DWES, Proyecto Integrado final, Unidades UD1-UD12 (+9 more)
+Cohesion: 0.18
+Nodes (20): Accesos rápidos al curso PIA, Portal del curso, Repositorio del alumnado, Guía de inicio / cómo trabajar los materiales, Guía de Inicio (ruta común de trabajo con los materiales), Entornos Pixi del curso, Repositorio programacion-inteligencia-artificial, Portal público PIA (índice) (+12 more)
 
 ### Community 95 - "Guion de la séptima clase de PIA — instalar R en VS Code, comparativa y repaso de pandas"
 Cohesion: 0.12
 Nodes (16): 1. Decisión de alcance (sesión más corta: 2 h), 1b. Método de la sesión: notebook en directo con predicción antes de ejecutar (2026-10-21), 2. Material que conviene abrir antes de clase, 3. Ritmo de 120 minutos, 4. Bloque de arranque: poner en marcha R (local o Colab) y abrir el primer notebook R (0–20 min), 5. Comparativa de lenguajes y formatos (entregable, 35–70 min), 6. Repaso de lo primero de pandas (75–100 min), 7. Mini-práctica breve y cierre (100–120 min) (+8 more)
 
-### Community 96 - "Kit de aula — Dataset de películas como grafo"
-Cohesion: 0.31
-Nodes (10): Apéndice — Dataset como grafo, Cypher, Kit de aula — Dataset de películas como grafo, grafo_a_ml.py (ejemplo Python), Fixture movies_graph.csv, Neo4j, Feature ud3-graph de Pixi, Grafo de propiedades (+2 more)
+### Community 96 - "6. Desarrollo lineal"
+Cohesion: 0.10
+Nodes (19): 1. Punto de partida confirmado, 2. Objetivo de hoy, 3. Preparación previa docente, 4. Archivos en orden de apertura, 5. Cronograma, 6. Desarrollo lineal, 7. Si falta tiempo o falla el entorno, 8. Cierre y registro (+11 more)
 
-### Community 97 - "Decisión — Itinerario R laboral"
-Cohesion: 0.32
-Nodes (8): Decisión — Itinerario R laboral, dplyr, Equivalencias Pandas ↔ dplyr, ggplot2, Pandas, R / tidyverse, readr, Suficiencia profesional básica en R
+### Community 97 - "Evaluar modelos: métricas y protocolo"
+Cohesion: 0.11
+Nodes (18): 1. Qué significa evaluar, 2. Nomenclatura: el mismo concepto en dos idiomas, 3. Clasificación: la matriz primero, 4. Umbral, curvas y el compromiso precisión-exhaustividad, 5. Regresión: magnitud del error, 6.1 Separar antes de tocar nada, 6.2 Validación cruzada dentro del entrenamiento, 6.3 Seleccionar no es evaluar (+10 more)
 
 ### Community 98 - "Deep Learning con JAX (Flax/Equinox)"
 Cohesion: 0.25
-Nodes (9): Deep Learning con JAX (Flax/Equinox), Equinox, Flax, PyTree, Guía de ONNX para Deployment, Interoperabilidad entre frameworks, ONNX (Open Neural Network Exchange), ONNX Runtime (+1 more)
+Nodes (8): Deep Learning con JAX (Flax/Equinox), Equinox, Flax, PyTree, Guía de ONNX para Deployment, ONNX (Open Neural Network Exchange), ONNX Runtime, TorchScript
 
 ### Community 99 - "Deep Learning con PyTorch"
 Cohesion: 0.22
-Nodes (9): Autograd / grafo dinámico, Deep Learning con PyTorch, nn.Module, PyTorch, Capa convolucional, Arquitectura de Red Convolucional, MaxPool y Filtros, Filtros aprendidos, Max pooling (+1 more)
+Nodes (6): Deep Learning con PyTorch, nn.Module, PyTorch, Capa convolucional, Arquitectura de Red Convolucional, MaxPool y Filtros, PyTorch (CUDA 13.0)
 
 ### Community 100 - "Sesión de 3 h — Seaborn, Plotly y EDA con Titanic"
-Cohesion: 0.09
-Nodes (22): Antes de empezar, Checklist, Entrega — Sesión Titanic, Qué se entrega, Reglas, 10. EDA en parejas y puesta en común (15 min el lunes), 11. Puente a preparación para ML (7 min + práctica, solo si cabe), 12. Entregables y orden (+14 more)
+Cohesion: 0.12
+Nodes (17): 10. EDA en parejas y puesta en común (15 min el lunes), 11. Puente a preparación para ML (7 min + práctica, solo si cabe), 12. Entregables y orden, 13. Contingencias, 14. Continuidad, 15. Antes de clase, 1. Encaje, 2. Objetivos (+9 more)
 
 ### Community 101 - "backpropagationRNAscratch.py"
 Cohesion: 0.18
@@ -974,9 +996,9 @@ Nodes (13): accuracy_metric(), activate(), back_propagation(), backward_propagat
 Cohesion: 0.22
 Nodes (9): Agentes de LangChain, Cadenas y composición con |, LangChain: documentación práctica, Herramientas de LangChain, LangChain, Memoria conversacional, Output parsers, Prompt templates (+1 more)
 
-### Community 103 - "ejemplo_mamba_2_generacion_decoder_only.py"
-Cohesion: 0.18
-Nodes (12): build_char_vocab(), CharDataset, encode_text(), generate_text(), load_text(), main(), Dataset, Ejemplo 2 Mamba: Generación de texto estilo Quijote (Decoder-Only)… (+4 more)
+### Community 103 - "mamba_blocks.py"
+Cohesion: 0.13
+Nodes (9): build_char_vocab(), CharDataset, encode_text(), generate_text(), load_text(), main(), sample_next_token(), train_model() (+1 more)
 
 ### Community 104 - "Guía de Presentación y Evaluación Final"
 Cohesion: 0.22
@@ -995,40 +1017,36 @@ Cohesion: 0.25
 Nodes (8): Seaborn Mega Chuleta, Dataset flights, Matplotlib (base de Seaborn), Dataset penguins, Seaborn, Dataset tips, Dataset Flights, Dataset Penguins
 
 ### Community 108 - "Índice scikit-learn y CuML"
-Cohesion: 0.20
-Nodes (15): Índice scikit-learn y CuML, Scikit-learn, CuML y RAPIDS, Aprendizaje supervisado CPU y GPU, Aprendizaje no supervisado CPU y GPU, ML transversal y GPU, Preparación de datos sin fuga, Marco CRISP-DM, Creación y servicio de datasets (+7 more)
-
-### Community 109 - "backPropScratch.py"
 Cohesion: 0.39
-Nodes (3): NeuralNetwork, sigmoid(), sigmoid_derivative()
+Nodes (8): Índice scikit-learn y CuML, Scikit-learn, CuML y RAPIDS, Aprendizaje supervisado CPU y GPU, Aprendizaje no supervisado CPU y GPU, ML transversal y GPU, GPU y CUDA, Ecosistema RAPIDS, Scikit-learn y CuML
+
+### Community 109 - ".train"
+Cohesion: 0.25
+Nodes (6): 4. Definir objetivo y separar particiones, XGBoost: qué pretendía configurar la celda, 6. PCA descriptivo frente a PCA predictivo: la frontera del cuaderno, NeuralNetwork, sigmoid(), sigmoid_derivative()
 
 ### Community 110 - "Evaluación y observabilidad de LLM (teoría)"
 Cohesion: 0.25
-Nodes (8): Evaluación y observabilidad de LLM (teoría), DeepEval, Evaluación vs observabilidad, Helicone, LangSmith, Arize Phoenix, Promptfoo, Ragas
+Nodes (7): Evaluación y observabilidad de LLM (teoría), DeepEval, Helicone, LangSmith, Arize Phoenix, Promptfoo, Ragas
 
 ### Community 111 - "F3 — Experimentación y Registro con MLflow"
 Cohesion: 0.16
-Nodes (15): MLflow, Claude Code, Cursor, F1 — Desarrollo Asistido por IA, GitHub Copilot, Prompting Efectivo para Código, Refactorización Asistida por IA, Revisión Crítica del Código Generado (+7 more)
+Nodes (7): MLflow, Claude Code, Cursor, F1 — Desarrollo Asistido por IA, GitHub Copilot, F3 — Experimentación y Registro con MLflow, MLflow Model Registry
 
-### Community 112 - "export_models.py"
-Cohesion: 0.27
-Nodes (14): copy_to_api_models(), ensure_dir(), export_all(), export_label_mapping(), export_lstm_assets(), export_tfidf_assets(), Any, Path (+6 more)
+### Community 112 - "automl_comun.py"
+Cohesion: 0.24
+Nodes (10): cargar_datos(), _df(), ejecutar_autogluon(), ejecutar_baseline(), ejecutar_flaml(), ejecutar_optuna(), ejecutar_pycaret(), main() (+2 more)
 
 ### Community 113 - "Explicabilidad"
 Cohesion: 0.29
 Nodes (8): Explicabilidad, Fairlearn, Guardrails de Seguridad, IA Responsable, LIME, NeMo Guardrails (NVIDIA), Sesgo en IA (Bias), SHAP
 
-### Community 114 - "mamba_blocks.py"
-Cohesion: 0.12
-Nodes (13): MambaBlock, MambaDecoderBlock, MambaEncoderBlock, PositionalEncoding, Mamba Blocks: Módulo base con arquitecturas Mamba adaptadas para NLP Contiene:…, SSM scan simplificado, Bloque encoder con Mamba bidireccional, Bloque decoder con Mamba causal (+5 more)
+### Community 114 - "Enunciado IA Vision Challenge — Chihuahua vs Muffin"
+Cohesion: 0.14
+Nodes (12): CNN, Enunciado IA Vision Challenge — Chihuahua vs Muffin, Modelos híbridos CNN+ViT, Leaderboard, Vision Transformer (ViT), CNN sencilla baseline, Data augmentation, Niveles de dificultad del challenge (+4 more)
 
 ### Community 115 - "LiquidBlock (Gated Short Convolution)"
 Cohesion: 0.29
 Nodes (8): AttentionBlock, HybridLiquid (LFM-style), LiquidBlock (Gated Short Convolution), MiniLiquid, MiniTransformer, Conv1D sobre texto, Gate (puerta multiplicativa), Guia LFM (version alumno)
-
-### Community 116 - "crear_notebooks_taller.py"
-Cohesion: 0.11
-Nodes (30): make_cell(), make_notebook(), Genera un notebook con estructura standard, Helper para crear celdas, load_split_gray(), load_split_rgb(), main(), code() (+22 more)
 
 ### Community 117 - "Análisis y visualización"
 Cohesion: 0.29
@@ -1044,7 +1062,7 @@ Nodes (7): EWMA (media móvil exponencial), Feature Engineering, Sinfonías de F
 
 ### Community 120 - "ia_clasica_minimax.py"
 Cohesion: 0.32
-Nodes (11): available_moves(), display(), main(), minimax(), Minimax y poda alfa-beta para tres en raya, sin dependencias externas., Devuelve X u O si hay ganador; en otro caso, None., Evalúa el estado desde la perspectiva de X; None si sigue la partida., Devuelve (valor, mejor jugada); X maximiza y O minimiza. (+3 more)
+Nodes (6): available_moves(), display(), main(), minimax(), terminal_score(), winner()
 
 ### Community 121 - "cuDF"
 Cohesion: 0.16
@@ -1054,9 +1072,9 @@ Nodes (14): Chuleta rápida: Altair · hvPlot · Panel, Altair, hvPlot, Panel, V
 Cohesion: 0.17
 Nodes (18): AEMET, cuML, Proyecto de Creación de Dataset Meteorológico, FastAPI / Uvicorn, joblib, LightGBM, Métricas MSE / MAE / R2, Open-Meteo API (+10 more)
 
-### Community 123 - "Herramientas reales de Ciencia de Datos y Machine Learning"
-Cohesion: 0.14
-Nodes (13): 1. Stack habitual en empresas, 2. Stack habitual en investigación, 3. Qué conviene aprender primero, 4. Cómo interpretar las cifras de adopción, 5. Fuentes consultadas, Base transversal, Diferencias con la empresa, Guía para la especialización de IA y Big Data (+5 more)
+### Community 123 - "movielens_split.py"
+Cohesion: 0.18
+Nodes (6): development_paths(), final_test_path(), main(), prepare(), _require_complete(), _require_files()
 
 ### Community 124 - "Comparativa de EDA: NumPy, Pandas, DuckDB y cuDF"
 Cohesion: 0.29
@@ -1066,29 +1084,29 @@ Nodes (7): Comparativa de EDA: NumPy, Pandas, DuckDB y cuDF, cuDF (RAPIDS), Duck
 Cohesion: 0.31
 Nodes (10): Artefactos del proyecto (model.joblib, metrics.json, clean.csv), Aceleración GPU con cuDF y cuML, Dashboard ejecutable (Gradio), Pipeline reproducible (Prefect), Proyecto Integrador GPU, Runtime GPU NVIDIA / Google Colab, Benchmark CPU vs GPU, Prácticas UD9: GPU Avanzado (+2 more)
 
-### Community 126 - "Guion de la quinta clase de PIA — retomar NumPy avanzado y puente a pandas"
-Cohesion: 0.17
-Nodes (11): Bloque de transición a pandas (140–175), Cierre, Comprobación del entorno, Criterio de salida, Decisión de contenido (nuevos documentos avanzados 10-13), Estructura y ritmo, Guion de la quinta clase de PIA — retomar NumPy avanzado y puente a pandas, Objetivos (+3 more)
+### Community 126 - "ensayo_movielens.py"
+Cohesion: 0.16
+Nodes (8): add(), estimate(), main(), rows(), run(), self_test(), load_data_from_api(), test_output()
 
 ### Community 127 - "Gradiente descendente"
-Cohesion: 0.24
+Cohesion: 0.22
 Nodes (11): Red neuronal artificial, Representación matemática de los datos, Operaciones con tensores y funciones, Derivadas y gradientes, Gradiente descendente, Fundamentos de Deep Learning, Composición de funciones, Gradiente (+3 more)
 
 ### Community 128 - "JAX"
 Cohesion: 0.29
-Nodes (7): Autograd (diferenciación automática), JAX, XLA / JIT compilation, VMAP (vectorized map), Optimizado para Apple Silicon, Guía de MLX (Apple Silicon), MLX
+Nodes (6): JAX, XLA / JIT compilation, VMAP (vectorized map), Optimizado para Apple Silicon, Guía de MLX (Apple Silicon), MLX
 
 ### Community 129 - "Backpropagation"
 Cohesion: 0.29
 Nodes (7): Backpropagation implementation laboratory, Backpropagation laboratory rubric, Neural networks documentation, Deep Learning with Keras and PyTorch, Activation functions, Backpropagation, Gradient descent
 
-### Community 130 - "Feature Store (teoría)"
-Cohesion: 0.33
-Nodes (7): Feature Store (teoría), Arquitectura dual offline/online, Feast, Feathr, Hopsworks, Tecton, Inconsistencia entrenamiento-inferencia
+### Community 130 - "ejemplo_transformers_3_reformulacion.py"
+Cohesion: 0.21
+Nodes (10): build_vocab(), collate_batch(), encode(), greedy_generate(), load_pairs(), main(), ReformulationDataset, tokenize() (+2 more)
 
 ### Community 131 - "20 — Pandas 3: novedades y nueva forma de trabajar"
-Cohesion: 0.22
-Nodes (8): 1. Contexto: por qué existe pandas 3, 20 — Pandas 3: novedades y nueva forma de trabajar, 2. Change nº 1: texto como `str`, no como `object`, 3. Change nº 2: Copy-on-Write (CoW), 4. Change nº 3: adiós al `inplace=True`, 5. Cambios menores que también notarás, 6. Cómo migrar tu código (receta en 4 pasos), 7. Resumen: la nueva "forma de trabajar"
+Cohesion: 0.15
+Nodes (12): 7. Filtrar y transformar (140–160 min), 1. Contexto: por qué existe pandas 3, 20 — Pandas 3: novedades y nueva forma de trabajar, 2. Change nº 1: texto como `str`, no como `object`, 3. Change nº 2: Copy-on-Write (CoW), 4. Change nº 3: adiós al `inplace=True`, 5. Cambios menores que también notarás, 6. Cómo migrar tu código (receta en 4 pasos) (+4 more)
 
 ### Community 132 - "DSPy"
 Cohesion: 0.33
@@ -1100,7 +1118,7 @@ Nodes (7): Chroma / FAISS (piezas internas del RAG), Chunking (SentenceSplitter)
 
 ### Community 134 - "Metodología de Limpieza Backend (Plan de 3 Fases)"
 Cohesion: 0.38
-Nodes (7): Fase 1: Reorganización (El Mapa), Fase 2: Selección (La Poda), Fase 3: Actualización (El Pulido), Metodología de Limpieza Backend (Plan de 3 Fases), Perfil: Profesor FP Backend e IA/Big Data, Snapshot de Contexto: Proyecto Profesor FP/IA, Tesis: Razonamiento por casos difusos + Ontologías/Grafos (Neo4j/TigerGraph)
+Nodes (3): Perfil: Profesor FP Backend e IA/Big Data, Snapshot de Contexto: Proyecto Profesor FP/IA, Tesis: Razonamiento por casos difusos + Ontologías/Grafos (Neo4j/TigerGraph)
 
 ### Community 135 - "Poda de Redes Neuronales en PyTorch"
 Cohesion: 0.38
@@ -1142,9 +1160,9 @@ Nodes (7): Seguimiento del curso PIA 2026-2027, Hoja Registro_CE, Hoja Registro_
 Cohesion: 0.40
 Nodes (6): EDA con NumPy, Ejercicios NumPy, Ejercicios NumPy con Tests, Chuleta de NumPy, Arrays NumPy, Análisis Exploratorio de Datos
 
-### Community 145 - "irisPytorch-rapids.py"
-Cohesion: 0.14
-Nodes (12): predict(), reshape_img(), IrisNN, cudf, cuml_model_selection, cuml_preprocessing, cupy, cv2 (+4 more)
+### Community 145 - "torch"
+Cohesion: 0.08
+Nodes (5): HousingModel, LSTMModel, TimeSeriesDataset, IrisNN, IrisNN
 
 ### Community 146 - "Introducción a redes recurrentes y LSTM (UD4)"
 Cohesion: 0.83
@@ -1152,31 +1170,31 @@ Nodes (4): Introducción a redes recurrentes y LSTM (UD4), GRU (Gated Recurrent 
 
 ### Community 147 - "Deep Learning con PyTorch Lightning"
 Cohesion: 0.33
-Nodes (6): Deep Learning con PyTorch Lightning, LightningDataModule, LightningModule, Separación ciencia/infraestructura, Trainer, PyTorch Lightning
+Nodes (5): Deep Learning con PyTorch Lightning, LightningDataModule, LightningModule, Trainer, PyTorch Lightning
 
-### Community 148 - "lfm_blocks.py"
-Cohesion: 0.14
-Nodes (10): LiquidBlock, LiquidDecoderBlock, LiquidEncoderBlock, PositionalEncoding, LFM Blocks: Módulo base con arquitecturas Liquid Foundation Models adaptadas…, Positional encoding sinusoidal, Bloque Liquid: Conv1D + Gates dinámicos Para encoder: bidireccional (procesa en…, Bloque encoder con Liquid bidireccional (+2 more)
+### Community 148 - "ejemplo_lfm_1_traduccion_en_es.py"
+Cohesion: 0.06
+Nodes (23): build_vocab(), collate_batch(), encode(), greedy_translate(), load_parallel_data(), main(), tokenize(), train_model() (+15 more)
 
 ### Community 149 - "Guía: instalar R, configurar VS Code y usar notebooks con R"
 Cohesion: 0.14
 Nodes (13): 0. Resumen de pasos, 1. Instalar R desde CRAN, 2. Instalar las extensiones de VS Code, 3. Asegurar un entorno con Jupyter, 4. Instalar IRkernel y registrar el kernel, 5. Crear o abrir un notebook con kernel R, 6. Comprobación rápida, 7. Problemas frecuentes (+5 more)
 
-### Community 150 - "Unidad 5: Herramientas Cloud para IA (sesión)"
-Cohesion: 0.16
-Nodes (15): PyTorch, MLflow, Frameworks de ML en la nube (teoría), Hugging Face Transformers, LightGBM, PyTorch, scikit-learn, TensorFlow / Keras (+7 more)
+### Community 150 - "Frameworks de ML en la nube (teoría)"
+Cohesion: 0.17
+Nodes (11): PyTorch, MLflow, Frameworks de ML en la nube (teoría), Hugging Face Transformers, LightGBM, PyTorch, scikit-learn, TensorFlow / Keras (+3 more)
 
 ### Community 151 - "Función de pérdida"
 Cohesion: 0.67
 Nodes (4): Activaciones y pérdidas: guía alternativa, Activación y función de pérdida, Función de pérdida, Funciones de activación
 
-### Community 152 - "5. Conexión con UD5 y UD6"
-Cohesion: 0.67
-Nodes (3): 5.1 Mapa de Prerrequisitos, 5.2 Estrategia Anti-Solapamiento, 5. Conexión con UD5 y UD6
+### Community 152 - "4. Guía de conducción"
+Cohesion: 0.13
+Nodes (15): 1. Punto de partida confirmado, 2. Material y preparación Moodle, 3. Ritmo orientativo: 0–120 min, 4. Guía de conducción, 5. Dos «hazlo tú», dos momentos, A. Gráficas estáticas, Antes de clase, Arranque: recordar lo útil de entornos y EDA (0–15) (+7 more)
 
-### Community 153 - "RAG (Retrieval-Augmented Generation)"
-Cohesion: 0.83
-Nodes (4): Base vectorial (búsqueda semántica), Chunking clásico y sus límites, Preguntas frecuentes sobre las herramientas cloud del proyecto, RAG (Retrieval-Augmented Generation)
+### Community 153 - "Guion 11 — Open-Meteo → Hopsworks → FastAPI: obtener y servir datos"
+Cohesion: 0.11
+Nodes (17): 1. Punto de partida confirmado, 2. Objetivo de hoy, 3. Preparación previa docente, 4. Archivos en orden de apertura, 5. Cronograma, 6. Desarrollo lineal, 7. Si falta tiempo o falla el entorno, 8. Cierre y registro (+9 more)
 
 ### Community 154 - "Arquitectura LFM (hibrida: liquid blocks + GQA)"
 Cohesion: 0.33
@@ -1188,7 +1206,7 @@ Nodes (3): Continuación — 2026-07-05 (regla operativa), Hecho, Motivo
 
 ### Community 156 - "Python"
 Cohesion: 0.40
-Nodes (5): Fundamentos de programacion, Python, Jupyter Notebook, Sintaxis basica de Python, Lenguaje R
+Nodes (4): Python, Jupyter Notebook, Sintaxis basica de Python, Lenguaje R
 
 ### Community 157 - "Matplotlib (tutorial parte 1)"
 Cohesion: 0.40
@@ -1212,7 +1230,7 @@ Nodes (3): Continuación — 2026-07-25 (matriz de plataformas Pixi), Decisión 
 
 ### Community 162 - "UD4 Teoría de Deep Learning base"
 Cohesion: 0.21
-Nodes (13): Decisiones de reorganización UD4, Inventario UD4 Deep Learning, Pendientes de decisión UD4, Límite del Machine Learning clásico, Del ML clásico a las redes neuronales, UD4 Deep Learning aplicado, Puente conceptual RNN/LSTM hacia UD6 y UD10, UD4 Teoría de Deep Learning base (+5 more)
+Nodes (11): Decisiones de reorganización UD4, Inventario UD4 Deep Learning, Pendientes de decisión UD4, Límite del Machine Learning clásico, Del ML clásico a las redes neuronales, UD4 Deep Learning aplicado, UD4 Teoría de Deep Learning base, Laboratorios evaluables de UD4 (+3 more)
 
 ### Community 163 - "Continuación — 2026-07-31 (duplicados en la adquisición real del capstone)"
 Cohesion: 0.50
@@ -1220,39 +1238,39 @@ Nodes (4): Continuación — 2026-07-31 (duplicados en la adquisición real del 
 
 ### Community 164 - "Deep Learning con Keras 3"
 Cohesion: 0.40
-Nodes (5): Deep Learning con Keras 3, Keras 3, Multi-backend, Transformer encoder-decoder (seq2seq), Keras >=3.0 (pip)
+Nodes (4): Deep Learning con Keras 3, Keras 3, Transformer encoder-decoder (seq2seq), Keras >=3.0 (pip)
 
 ### Community 165 - "Procesamiento de secuencias con RNN y CNN"
 Cohesion: 0.40
-Nodes (5): Material avanzado archivado, Procesamiento de secuencias con RNN y CNN, GRU, Keras, LSTM
+Nodes (4): Material avanzado archivado, GRU, Keras, LSTM
 
-### Community 166 - "05-cloud-mlops README"
-Cohesion: 0.28
-Nodes (9): Cloud AI tools comparison rubric, Cloud AI tools comparison task, Cloud and MLOps delivery checklist, 05-cloud-mlops README, Feature Store, MLOps, RAG en cloud, Tarea comparativa de herramientas cloud (+1 more)
+### Community 166 - "ESTADO_ACTUAL_Y_PENDIENTES.md"
+Cohesion: 0.20
+Nodes (6): Bitácora individual, Diccionario y disponibilidad, Taller: ¿se resolverá el ticket en más de 24 horas?, Trabajo, Instrucciones de trabajo del repositorio PIA, Graphify knowledge graph
 
 ### Community 167 - "Continuación — 2026-07-31 (validación Streamlit/Pixi)"
 Cohesion: 0.67
 Nodes (3): Continuación — 2026-07-31 (validación Streamlit/Pixi), Pendientes opcionales, Siguiente paso recomendado
 
 ### Community 168 - "Lunes — cierre cooperativo de Titanic y entrada a ML (3 h)"
-Cohesion: 0.04
-Nodes (42): 1. Empezar por una referencia: `DummyClassifier`, 2. Regresión logística: un primer clasificador, 3. ¿Por qué hay preparación en el pipeline?, 4. Leer los resultados, 5. Después: comparar configuraciones, Primeros clasificadores: de una referencia a la regresión logística, ¿Qué queremos aprender?, Archivos y preparación (+34 more)
+Cohesion: 0.10
+Nodes (21): 100–130: trabajo por parejas, 130–140: microdemo docente, 140–170: primer recorrido, sin competición de métricas, 1. Punto de partida y meta realista, 2. Preparación docente antes del lunes, 3. Horario base: 180 minutos, 4. Primera hora: que cada experto enseñe algo, 5. Puesta en común sin convertirla en un examen oral (+13 more)
 
-### Community 169 - "F5 — Serving y APIs para Modelos de IA"
-Cohesion: 0.21
-Nodes (12): Pipeline ETL, F2 — Pipeline de Datos Automatizado, Feature Store, pandera, Transformaciones Reproducibles (scripts vs notebooks), Autenticación con API Key, F5 — Serving y APIs para Modelos de IA, Documentación OpenAPI/Swagger (+4 more)
+### Community 169 - "Recorrido lineal (80 min)"
+Cohesion: 0.18
+Nodes (10): 109–115 · PUESTA EN COMÚN, 115–120 · CIERRE, 40–45 · TRANSICIÓN, 45–51 · EXPLICACIÓN, 51–58 · DEMOSTRACIÓN, 58–75 · PRÁCTICA GUIADA, Guion 08 — Arranque de Lab1: dataset de películas, Preparar y abrir (+2 more)
 
 ### Community 170 - "F6 — Agentes y RAG en Producción"
 Cohesion: 0.27
-Nodes (11): CrewAI, LlamaIndex, AutoGen (patrón Debate), F6 — Agentes y RAG en Producción, LlamaIndex HierarchicalNodeParser, Indexación Jerárquica, Ollama (modelos locales), Caso ParkingCorp (documentación jerárquica de aparcamientos) (+3 more)
+Nodes (8): CrewAI, LlamaIndex, AutoGen (patrón Debate), F6 — Agentes y RAG en Producción, LlamaIndex HierarchicalNodeParser, Ollama (modelos locales), Caso ParkingCorp (documentación jerárquica de aparcamientos), LlamaIndex RecursiveRetriever
 
 ### Community 171 - "Elegir el gráfico"
 Cohesion: 0.17
 Nodes (11): 1. Primero la pregunta, 2. Líneas, 3. Barras, 4. Histograma, 5. Dispersión, 6. Boxplot, 7. Composición, 8. Árbol de decisión (+3 more)
 
-### Community 172 - "os"
-Cohesion: 0.14
-Nodes (9): Del grafo de películas a una tabla para ML (apéndice de grafos de UD3).…, Predict, Initializes the serving state, reads a trained model, Serves a prediction request usign a trained model, hopsworks, neo4j, object, os (+1 more)
+### Community 172 - "build_dataset.py"
+Cohesion: 0.09
+Nodes (13): build_lab1_dataset(), main(), get_api_keys(), merge_tmdb_omdb(), get_omdb_data(), OmdbClient, get_popular_movies(), Lab1DatasetContractTests (+5 more)
 
 ### Community 173 - "Transfer learning en visión"
 Cohesion: 0.40
@@ -1264,7 +1282,7 @@ Nodes (4): Convoluciones causales, Convoluciones dilatadas, 08_redes_convolucion
 
 ### Community 175 - "Decisiones sobre material archivado"
 Cohesion: 0.40
-Nodes (5): Criterios de decisión de archivo, Decisiones sobre material archivado, Lote fundamentos-old, Lote sem25-old, Lote archivado Snake RL
+Nodes (4): Decisiones sobre material archivado, Lote fundamentos-old, Lote sem25-old, Lote archivado Snake RL
 
 ### Community 176 - "collections"
 Cohesion: 0.50
@@ -1274,17 +1292,17 @@ Nodes (4): Estructuras de datos basicas, collections, Counter, deque
 Cohesion: 0.50
 Nodes (4): Bloque 16: Pandas avanzado y visualización, Matplotlib (bloque 16), Pandas (bloque 16), Seaborn (bloque 16)
 
-### Community 178 - "Fuentes de datos abiertas para películas"
-Cohesion: 0.67
-Nodes (4): Fuentes de datos abiertas para películas, Ciclo de vida del dato cinematográfico, Grafo de propiedades de películas, Teoría UD3 Machine Learning
+### Community 178 - "F5 — Serving y APIs para Modelos de IA"
+Cohesion: 0.13
+Nodes (14): Prefect, F2 — Pipeline de Datos Automatizado, Feature Store, pandera, Apache Airflow, Programación y Disparadores (CronSchedule), F4 — Orquestación con Prefect, Prefect Tasks y Flows (+6 more)
 
 ### Community 179 - "De grafo Neo4j a tabla para ML"
 Cohesion: 0.50
 Nodes (4): Consultas Cypher de características, De grafo Neo4j a tabla para ML, Clustering KMeans de scikit-learn, Driver oficial neo4j (neo4j-python-driver)
 
 ### Community 180 - "Normas de entregas y uso de IA"
-Cohesion: 0.17
-Nodes (12): Evaluación Base UD2, Práctica 3: Modelo final con scikit-learn, Patrón anti-fuga de datos, GridSearchCV con cv=5 y scoring=f1, Pipeline y ColumnTransformer, Declaración de uso de IA y evidencias, Defensa y responsabilidad, Normas de entregas y uso de IA (+4 more)
+Cohesion: 0.11
+Nodes (17): Evaluación Base UD2, Puesta en marcha, Qué hacer y entregar, Rúbrica propuesta (10 puntos), UD3 · Tarea: agrupar miniaturas para preparar una revisión visual, Uso de IA y relación con RA/CE, Antes de empezar, Comprobación antes de entregar (+9 more)
 
 ### Community 181 - "Tarea EDA-DataPrep-Clasificación"
 Cohesion: 0.50
@@ -1292,27 +1310,23 @@ Nodes (4): Tarea EDA-DataPrep-Clasificación, Dataset Bank Marketing (UCI), Opti
 
 ### Community 182 - "Sobreajuste, subajuste, sesgo y varianza"
 Cohesion: 0.50
-Nodes (4): Curva precisión-exhaustividad, Sobreajuste, subajuste, sesgo y varianza, Generalización del modelo, Equilibrio precisión y recall
+Nodes (3): Curva precisión-exhaustividad, Sobreajuste, subajuste, sesgo y varianza, Generalización del modelo
 
 ### Community 183 - "3. Clase en orden: qué hacen, qué explicas y cuándo parar"
 Cohesion: 0.10
 Nodes (19): 0–7 — PUESTA EN COMÚN: cerrar el FAQ sin volver a impartirlo, 0. Dónde nos quedamos: confirmado por el profesor, 110–117 — TRABAJO AUTÓNOMO: la actividad de cierre ES parte del 01, 117–120 — CIERRE: guardar y dejar claro el siguiente paso, 19–30 — DEMOSTRACIÓN y PRÁCTICA GUIADA: Conda y comprobación común, 1. Qué abrir, dónde está y para qué, 2. Preparación rápida del profesor, 30–50 — PRÁCTICA GUIADA: arrancar el primer clasificador (+11 more)
 
-### Community 184 - "Used Cars: regresión tabular"
-Cohesion: 0.50
-Nodes (4): Boston Housing: regresión tabular, Used Cars: regresión tabular, Baseline de regresión, Fuga de datos
-
-### Community 185 - "iris_ml_workflow.py"
+### Community 185 - "01-GUION_LUNES_CIERRE_MOTORES_ENTRADA_ML_3H.md"
 Cohesion: 0.11
-Nodes (17): load_model(), extract_data(), preprocess_data(), test_airflow(), train_model(), validate_model(), airflow, airflow_decorators (+9 more)
+Nodes (14): Archivos y preparación, Primera práctica de clasificación: Titanic, Recorrido en parejas, 1. Orden para hoy, 2. Prioridad: dejar listo el primer recorrido CPU para mañana (2 h), 3. Después del primer recorrido, 4. Resultado esperado mañana, Actualización 16/11: recorrido inicial preparado (+6 more)
 
-### Community 186 - "F4 — Orquestación con Prefect"
-Cohesion: 0.29
-Nodes (8): Prefect, Apache Airflow, CI/CD para Pipelines ML (GitHub Actions), Programación y Disparadores (CronSchedule), F4 — Orquestación con Prefect, Orquestación vs Coreografía, Recuperación ante Fallos (retries), Prefect Tasks y Flows
+### Community 186 - "Protocolo de datos y evaluación"
+Cohesion: 0.18
+Nodes (9): Ampliación opcional: perfiles progresivos, Comparación y reserva final, Evitar fugas, Protocolo de datos y evaluación, Separación temporal, Capstone: predicción de valoraciones de películas, Condiciones pendientes, Preparación técnica (+1 more)
 
-### Community 187 - "pandas"
-Cohesion: 0.08
-Nodes (27): Referencia DOCENTE del cierre interactivo, para otra clase. Ejecutar en una…, Referencia DOCENTE de la sesión Titanic (3 h). Ejecutar en una carpeta de…, Smoke test didáctico de FLAML: AutoML en entrenamiento y test reservado., HousingModel, MultivariateLSTM, IrisNN, keras, keras_layers (+19 more)
+### Community 187 - "iris_ml_workflow.py"
+Cohesion: 0.21
+Nodes (4): extract_data(), preprocess_data(), train_model(), validate_model()
 
 ### Community 188 - "Continuación — 2026-08-01 (cierre transversal de normas y portada)"
 Cohesion: 0.50
@@ -1330,9 +1344,9 @@ Nodes (3): Continuación — 2026-08-18 (ruta programática de grafos y cierre d
 Cohesion: 0.17
 Nodes (11): 1. `fig` y `ax`, 2. Títulos, ejes y unidades, 3. Bins y escalas, 4. Color y transparencia, 5. Leyenda y anotación, 6. Guardar la figura, 7. Checklist de 5 puntos, 8. Trampas frecuentes (+3 more)
 
-### Community 192 - "Continuación — 2026-07-31 (coherencia transaccional del snapshot)"
-Cohesion: 0.50
-Nodes (4): Continuación — 2026-07-31 (coherencia transaccional del snapshot), Hecho, Pendiente real, Siguiente paso recomendado
+### Community 192 - "entrenar_movielens.py"
+Cohesion: 0.35
+Nodes (9): add(), estimate(), finish(), main(), metrics(), record(), rows(), run() (+1 more)
 
 ### Community 193 - "Fundamentos de Python"
 Cohesion: 0.67
@@ -1354,9 +1368,9 @@ Nodes (3): Errores comunes y checklist rápido de Altair, Altair, Seaborn (compa
 Cohesion: 0.67
 Nodes (3): Bloque 17: Visualización avanzada y mini-EDA, Matplotlib (bloque 17), Plotly (bloque 17)
 
-### Community 198 - "split.py"
-Cohesion: 0.36
-Nodes (7): main(), DataFrame, split.py — División train/test estratificada para pipelines ML. Uso: python…, Divide en train/val/test con estratificación. Returns: (train_df, val_df,…, División temporal (para evitar data leakage)., split_by_date(), stratified_split()
+### Community 198 - "argparse"
+Cohesion: 0.19
+Nodes (5): main(), make_dirty(), main(), split_by_date(), stratified_split()
 
 ### Community 199 - "Guía de proyecto de tratamiento de datos con Python, Pixi y conda"
 Cohesion: 0.40
@@ -1378,9 +1392,9 @@ Nodes (5): Cierre y publicación — 2026-10-21, Decisión metodológica: notebo
 Cohesion: 0.67
 Nodes (3): Continuación — 2026-07-22 (auditoría de `environment.yml`), Resultado, Siguiente paso recomendado
 
-### Community 204 - "extract.py"
-Cohesion: 0.19
-Nodes (14): main(), make_dirty(), Path, Introduce nulos y outliers en el CSV original para practicar limpieza., extract_api(), extract_csv(), extract_logs(), main() (+6 more)
+### Community 204 - "prepare_oxford_flowers102.py"
+Cohesion: 0.43
+Nodes (3): load_split_gray(), load_split_rgb(), main()
 
 ### Community 205 - "Deep learning frameworks practicals"
 Cohesion: 0.67
@@ -1400,7 +1414,7 @@ Nodes (3): NLP con Keras y TensorFlow, BERT, transferencia y RAG, Transformer pa
 
 ### Community 209 - "Benchmarks y optimización GPU"
 Cohesion: 0.29
-Nodes (8): Guía RAPIDS y JAX, RAPIDS, cuDF y cuML, Programación GPU con JAX, Benchmarks y optimización GPU, Benchmarking GPU, Transformaciones funcionales de JAX, Aceleración GPU con RAPIDS, Comparación CPU y GPU
+Nodes (7): Guía RAPIDS y JAX, RAPIDS, cuDF y cuML, Programación GPU con JAX, Benchmarks y optimización GPU, Transformaciones funcionales de JAX, Aceleración GPU con RAPIDS, Comparación CPU y GPU
 
 ### Community 210 - "Continuación — 2026-07-25 (auditoría Lab1 Poetry)"
 Cohesion: 0.67
@@ -1410,13 +1424,17 @@ Nodes (3): Continuación — 2026-07-25 (auditoría Lab1 Poetry), Estado, Result
 Cohesion: 0.67
 Nodes (3): Continuación — 2026-08-18 (consolidación del apéndice de grafos), Hecho, Pendiente real
 
+### Community 212 - "Preparación de datos sin fuga"
+Cohesion: 0.13
+Nodes (17): Preparación de datos sin fuga, Marco CRISP-DM, 1. Qué queremos predecir, 2. Por qué el 88,7 % de acierto puede ser engañoso, 3. Cómo evitamos la fuga de información, 4. Comparar familias de clasificadores y leer la matriz, Bank Marketing: clasificación con PyCaret sin mirar el futuro, Creación y servicio de datasets (+9 more)
+
 ### Community 213 - "Continuación — 2026-08-18 (kit de aula del apéndice de grafos)"
 Cohesion: 0.67
 Nodes (3): Continuación — 2026-08-18 (kit de aula del apéndice de grafos), Hecho, Pendiente real
 
-### Community 214 - "ejemplo_mamba_3_clasificacion_intenciones.py"
-Cohesion: 0.17
-Nodes (15): build_label_vocab(), build_vocab(), ClassificationDataset, collate_batch(), encode(), evaluate(), load_dataset(), main() (+7 more)
+### Community 214 - "Recorrido lineal (40 min)"
+Cohesion: 0.18
+Nodes (10): 0–8 · EXPLICACIÓN — ¿Qué significa acertar?, 18–34 · PRÁCTICA GUIADA — Comprobar, no solo mirar, 34–38 · PUESTA EN COMÚN, 38–40 · CIERRE, 8–18 · DEMOSTRACIÓN — Qué sabe el modelo antes de la salida, Guion 07 — Métricas e ingeniería de características con vuelos, Preparar y abrir, en este orden, Punto de partida y objetivo (+2 more)
 
 ### Community 215 - "2. Catálogo de materiales docentes"
 Cohesion: 0.06
@@ -1434,13 +1452,17 @@ Nodes (6): Rúbrica base UD2 Tratamiento de datos, EDA y clasificación Titanic,
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-28 (P3 capstone: flujo anti-fuga), Hecho, Pendiente real, Siguiente paso recomendado
 
-### Community 236 - "Continuación — 2026-07-31 (validación FastAPI/Pixi)"
-Cohesion: 0.50
-Nodes (4): Continuación — 2026-07-31 (validación FastAPI/Pixi), Hecho, Pendiente real, Siguiente paso recomendado
+### Community 235 - "datos-vuelos-meteo/README.md"
+Cohesion: 0.40
+Nodes (4): Datos de aula: vuelos y meteorología, Regenerar los extractos (solo para preparar el material), scikit-learn y CuML, UD3 Machine Learning
 
-### Community 237 - "Continuación — 2026-07-31 (bloqueos de revisión UD3/Pixi)"
+### Community 236 - "Continuación — 2026-07-28 (entorno Pixi aislado para P2/PyCaret)"
 Cohesion: 0.50
-Nodes (4): Continuación — 2026-07-31 (bloqueos de revisión UD3/Pixi), Hecho, Pendiente real, Siguiente paso recomendado
+Nodes (4): Continuación — 2026-07-28 (entorno Pixi aislado para P2/PyCaret), Hecho, Pendiente real, Siguiente paso recomendado
+
+### Community 237 - "Agrupar sin etiquetas: doce métodos de clustering"
+Cohesion: 0.13
+Nodes (15): 10. Mapa del cuaderno 17, 1. Qué significa clustering, 2. La muestra: por qué las lunas son una buena prueba, 3. Los métodos que piden k, 4. Los métodos que deciden k solos, 5. Los que no entran en la comparación: biclustering, 6.1 Qué es la silueta y cómo se calcula, 6.2 Qué es el ARI y cómo se calcula (+7 more)
 
 ### Community 238 - "Decisión previa: instalar R y usar notebooks R en VS Code, sin RStudio"
 Cohesion: 0.40
@@ -1458,9 +1480,9 @@ Nodes (3): Convenio, Entregas y correcciones — material interno del profesorad
 Cohesion: 0.29
 Nodes (7): 1. Equipo experto: cuaderno y ficha de resultados, 2. Grupo mixto: informe y exposición, 3. Criterio de seguimiento, Checklist del grupo mixto, Checklist experto, Entrega — Comparativa cooperativa de motores Titanic, Plantilla de `ficha_experta.md`
 
-### Community 242 - "ejemplo_transformers_3_reformulacion.py"
-Cohesion: 0.21
-Nodes (11): build_vocab(), collate_batch(), encode(), greedy_generate(), load_pairs(), main(), Dataset, ReformulationDataset (+3 more)
+### Community 242 - "fastapi/main.py"
+Cohesion: 0.25
+Nodes (4): Bloque de transición a pandas (140–175), index(), InputData, predict()
 
 ### Community 243 - "Continuación — 2026-07-06 (commits temáticos)"
 Cohesion: 0.67
@@ -1470,21 +1492,21 @@ Nodes (3): Continuación — 2026-07-06 (commits temáticos), Hecho, Siguiente p
 Cohesion: 0.17
 Nodes (11): Bloque 0. Antes de NumPy, Bloque 1. Fundamentos de arrays, Bloque 2. Indexado y rebanado, Bloque 3. Operaciones y funciones, Bloque 4. Ordenación y estructuras avanzadas, Bloque 5. Números aleatorios e I/O, Bloque 6. Aplicaciones de ejemplo, Libros considerados (los que tratan NumPy) (+3 more)
 
-### Community 245 - "Continuación — 2026-07-28 (FLAML experimental en UD3)"
-Cohesion: 0.67
-Nodes (3): Continuación — 2026-07-28 (FLAML experimental en UD3), Hecho, Pendiente real
+### Community 245 - "metricas.py"
+Cohesion: 0.18
+Nodes (4): compare_models_results(), measure_inferencia_time(), plot_comparison_bars(), plot_loss_curves()
 
 ### Community 246 - "Entrega — Taller de entornos de Python"
 Cohesion: 0.40
 Nodes (4): Entrega — Taller de entornos de Python, Plantilla del registro, Qué hay que entregar (lista de control), Reglas rápidas
 
-### Community 263 - "Caso — Informe de personal"
-Cohesion: 0.12
-Nodes (13): 1. Contexto, 2. Decisión que hay que tomar, 3. Datos, 4. Qué tienes que hacer, en este orden, 5. Entregables, 6. Checklist antes de entregar, 7. Entrega y valoración, 8. Reglas de trabajo (+5 more)
+### Community 263 - "Comparativa de APIs de AutoML sobre `load_diabetes`"
+Cohesion: 0.10
+Nodes (18): AutoML: cuándo usarlo y qué no delegar, Cuatro casos de uso, Cuándo no empezar por AutoML, Cómo leer una tabla que sí aporta algo, AutoGluon, Baseline, Comparativa de APIs de AutoML sobre `load_diabetes`, Estado de verificación (+10 more)
 
-### Community 294 - "TmdbClient"
-Cohesion: 0.48
-Nodes (3): Any, Session, TmdbClient
+### Community 292 - "export_models.py"
+Cohesion: 0.27
+Nodes (6): copy_to_api_models(), ensure_dir(), export_all(), export_label_mapping(), export_lstm_assets(), export_tfidf_assets()
 
 ### Community 302 - "Cierre — 2026-08-12 (variante Python del apéndice de grafos)"
 Cohesion: 0.67
@@ -1494,33 +1516,33 @@ Nodes (3): Cierre — 2026-08-12 (variante Python del apéndice de grafos), Hech
 Cohesion: 0.67
 Nodes (3): Continuación — 2026-08-01 (saneamiento previo al traslado), Hecho, Siguiente paso recomendado
 
-### Community 304 - "4. Guía de conducción"
-Cohesion: 0.13
-Nodes (15): 1. Punto de partida confirmado, 2. Material y preparación Moodle, 3. Ritmo orientativo: 0–120 min, 4. Guía de conducción, 5. Dos «hazlo tú», dos momentos, A. Gráficas estáticas, Antes de clase, Arranque: recordar lo útil de entornos y EDA (0–15) (+7 more)
+### Community 304 - "Caso — Informe de personal"
+Cohesion: 0.12
+Nodes (13): 1. Contexto, 2. Decisión que hay que tomar, 3. Datos, 4. Qué tienes que hacer, en este orden, 5. Entregables, 6. Checklist antes de entregar, 7. Entrega y valoración, 8. Reglas de trabajo (+5 more)
 
-### Community 305 - "esqueletoAWS.py"
-Cohesion: 0.33
-Nodes (5): boto3, pyarrow, s3fs, sagemaker, sagemaker_session
+### Community 305 - "Guion de la quinta clase de PIA — retomar NumPy avanzado y puente a pandas"
+Cohesion: 0.20
+Nodes (9): Cierre, Comprobación del entorno, Criterio de salida, Decisión de contenido (nuevos documentos avanzados 10-13), Guion de la quinta clase de PIA — retomar NumPy avanzado y puente a pandas, Objetivos, Recursos, Si el grupo avanza con soltura (+1 more)
 
-### Community 306 - "Embeddings"
-Cohesion: 0.24
-Nodes (15): Bag of Words, TF-IDF, NLP Fase 2 — Deep Learning (Embeddings + LSTM), Embeddings, LSTM, BERT, NLP Fase 3 — Transformers (BERT) y Comparativa, Self-attention (+7 more)
+### Community 306 - "ejemplo_mamba_4_reformulacion.py"
+Cohesion: 0.17
+Nodes (10): build_vocab(), collate_batch(), encode(), greedy_generate(), load_pairs(), main(), ReformulationDataset, tokenize() (+2 more)
 
-### Community 309 - "ejemplo_lfm_1_traduccion_en_es.py"
+### Community 309 - "ejemplo_mamba_1_traduccion_en_es.py"
 Cohesion: 0.23
-Nodes (11): build_vocab(), collate_batch(), encode(), greedy_translate(), load_parallel_data(), main(), Dataset, Ejemplo 1 LFM: Seq2Seq Traducción Inglés -> Español… (+3 more)
+Nodes (9): build_vocab(), collate_batch(), encode(), greedy_translate(), load_parallel_data(), main(), tokenize(), train_model() (+1 more)
 
-### Community 311 - "ejemplo_lfm_4_reformulacion.py"
-Cohesion: 0.23
-Nodes (11): build_vocab(), collate_batch(), encode(), greedy_generate(), load_pairs(), main(), Dataset, Ejemplo 4 LFM: Reformulación con Sinónimos (Seq2Seq)… (+3 more)
+### Community 311 - "Recorrido de trabajo: ocho etapas"
+Cohesion: 0.22
+Nodes (9): 1. Comprender el problema, 2. Comprender los datos, 3. Preparar los datos, 4. Construir referencias, 5. Construir un modelo, 6. Validar y elegir, 7. Evaluar en test, 8. Reflexionar (+1 more)
 
-### Community 312 - "Pandas (core obligatorio)"
-Cohesion: 0.50
-Nodes (4): cuDF/RAPIDS (GPU, caso avanzado), DuckDB (alternativa a Pandas), Pandas (core obligatorio), Polars (alternativa a Pandas)
+### Community 312 - "Ruta de trabajo con datos: del EDA a la evaluación"
+Cohesion: 0.18
+Nodes (11): 0. Antes de empezar: pareja exacta entre notebook y guía, 11. Dónde encaja esta ruta en el curso, 1. EDA y visualización, 2. Limpieza estructural, 3. Unión de varias fuentes (si aplica), 5. Ingeniería de características, 6. Codificación y escalado, 7. Selección de variables (+3 more)
 
-### Community 315 - "ejemplo_mamba_4_reformulacion.py"
-Cohesion: 0.23
-Nodes (11): build_vocab(), collate_batch(), encode(), greedy_generate(), load_pairs(), main(), Dataset, Ejemplo 4 Mamba: Reformulación con Sinónimos (Seq2Seq)… (+3 more)
+### Community 315 - "Tarea Transformers PyTorch — Entrega y Criterios"
+Cohesion: 0.31
+Nodes (13): DecoderLayer, Lectura Guiada del Script Transformer en PyTorch, EncoderLayer, generate_mask, MultiHeadAttention, PositionalEncoding, PositionWiseFeedForward, scaled_dot_product_attention (+5 more)
 
 ### Community 316 - "📘 Introducción a NumPy"
 Cohesion: 0.20
@@ -1534,17 +1556,21 @@ Nodes (3): Criterio, Cómo usarlas, Presentaciones del piloto de Matplotlib
 Cohesion: 0.67
 Nodes (3): Métricas en PyTorch y Keras, Métricas para regresión, Métricas de clasificación y regresión
 
-### Community 324 - "Continuación — 2026-07-29 (portabilidad de rutas del capstone)"
-Cohesion: 0.50
-Nodes (4): Continuación — 2026-07-29 (portabilidad de rutas del capstone), Hecho, Pendiente real, Siguiente paso recomendado
+### Community 324 - "Continuación — 2026-07-28 (FLAML experimental en UD3)"
+Cohesion: 0.67
+Nodes (3): Continuación — 2026-07-28 (FLAML experimental en UD3), Hecho, Pendiente real
 
-### Community 328 - "Time Delay Embedding y lags"
-Cohesion: 0.40
-Nodes (5): Autocorrelación (ACF), Fuga de información (Data Leakage), Time Delay Embedding y lags, El horizonte dicta las reglas, Escalado sin leakage
+### Community 326 - "Decisión — Itinerario R laboral"
+Cohesion: 0.32
+Nodes (7): Decisión — Itinerario R laboral, dplyr, Equivalencias Pandas ↔ dplyr, ggplot2, Pandas, R / tidyverse, readr
+
+### Community 328 - "Guion — Auditar una propuesta de IA con tickets (PIA · UD3)"
+Cohesion: 0.25
+Nodes (8): 1. Punto de partida confirmado, 2. Objetivo, 3. Preparación previa, 4. Materiales en orden de apertura, 5. Cronograma, 7. Contingencia, 8. Cierre y registro, Guion — Auditar una propuesta de IA con tickets (PIA · UD3)
 
 ### Community 332 - "Estado actual y pendientes — PIA 2026-2027"
 Cohesion: 0.03
-Nodes (66): Agenda de la próxima sesión — NumPy/JAX, Ajuste de orden EDA — 2026-10-26, Auditoría de transformaciones avanzadas — 2026-11-09, Catálogo de bibliografía NumPy — 2026-10-18, Cierre de preparación de clase — 2026-10-27, Cierre de traslado — 2026-08-01, Cierre operativo — 2026-07-14, Compatibilidad de estilos Matplotlib — 2026-10-26 (+58 more)
+Nodes (75): Agenda de la próxima sesión — NumPy/JAX, Ajuste de orden EDA — 2026-10-26, Ampliación de UD3 — ingeniería y selección de características, Auditoría de transformaciones avanzadas — 2026-11-09, Bóveda del día a día y sincronización — 2026-11-22, Capstone Películas — relevo para 22/12/2026, Catálogo de bibliografía NumPy — 2026-10-18, Cierre de preparación de clase — 2026-10-27 (+67 more)
 
 ### Community 333 - "3. Comparativa por unidad/bloque"
 Cohesion: 0.07
@@ -1560,23 +1586,23 @@ Nodes (21): 01-04-Programacion/, 05-ComputaNube/, 06-10-Herramientas/, 11-Tratam
 
 ### Community 336 - "ia_clasica_busqueda.py"
 Cohesion: 0.17
-Nodes (23): a_star_search(), breadth_first_search(), depth_first_search(), display(), locate(), main(), manhattan(), neighbours() (+15 more)
+Nodes (9): a_star_search(), breadth_first_search(), depth_first_search(), display(), locate(), main(), manhattan(), neighbours() (+1 more)
 
 ### Community 337 - "1. Candidatos a material docente"
 Cohesion: 0.11
 Nodes (17): 1. Candidatos a material docente, 2. Prompts, guías o instrucciones de corrección reutilizables, 3. Elementos excluidos por categoría, 4. Dudas para la segunda pasada, Archivos raíz candidatos, Inventario bruto — Programación de Inteligencia Artificial, UD1 — ud1-fundamentos_programacion_IA/, UD2 — ud2-tratamiento-datos/ (+9 more)
 
-### Community 338 - "Enunciado IA Vision Challenge — Chihuahua vs Muffin"
-Cohesion: 0.14
-Nodes (15): CNN, Enunciado IA Vision Challenge — Chihuahua vs Muffin, Modelos híbridos CNN+ViT, Leaderboard, Vision Transformer (ViT), CNN sencilla baseline, Data augmentation, Niveles de dificultad del challenge (+7 more)
+### Community 338 - "Titanic: del almacenamiento al pipeline"
+Cohesion: 0.20
+Nodes (8): Entrega, Rúbrica (10 puntos), Titanic: del almacenamiento al pipeline, Trabajo, Clave de comprobación docente, PIA UD3 — Cuaderno 15, cuestionario y enlace con SBD, Preparación, Propuesta inicial 9+1 — no aplicable a la tarea publicada
 
 ### Community 339 - "Estrategia de repositorios y ramas — PIA"
 Cohesion: 0.12
 Nodes (16): Comprobación de estado al cerrar la sesión, Decisión de trabajo, Estrategia de repositorios y ramas — PIA, Papel de `public-students`, Procedimiento operativo habitual, Protocolo al cambiar de ordenador, Publicar un cambio para el alumnado, Qué debe permanecer sólo en `teacher` (+8 more)
 
-### Community 340 - "Tarea Transformers PyTorch — Entrega y Criterios"
-Cohesion: 0.31
-Nodes (13): DecoderLayer, Lectura Guiada del Script Transformer en PyTorch, EncoderLayer, generate_mask, MultiHeadAttention, PositionalEncoding, PositionWiseFeedForward, scaled_dot_product_attention (+5 more)
+### Community 340 - "Guion 12 — Cuatro API para un mismo problema de regresión"
+Cohesion: 0.20
+Nodes (9): 1. Punto de partida, 2. Objetivo, 3. Preparación docente, 4. Material en orden de apertura, 5. Cronograma, 6. Desarrollo, 7. Si falta tiempo o falla el entorno, 8. Registro (+1 more)
 
 ### Community 341 - "Modelos GPT-5.4: diferencias y recomendación de uso"
 Cohesion: 0.14
@@ -1594,33 +1620,33 @@ Nodes (12): 1. Principios generales, 2. Evidencias mínimas del trabajo en equip
 Cohesion: 0.25
 Nodes (6): 08 - De NumPy a JAX: ampliación del cálculo numérico, Actividad guiada, Antes de empezar, Qué aporta JAX, Qué debes poder explicar, Referencias
 
-### Community 345 - "metricas.py"
-Cohesion: 0.09
-Nodes (17): compare_models_results(), main(), measure_inferencia_time(), MetricsCollector, plot_comparison_bars(), plot_loss_curves(), Script de Métricas para Comparativa de Modelos…, Mide tiempo de inferencia (+9 more)
-
-### Community 346 - "fastapi/main.py"
+### Community 346 - "6. Desarrollo lineal"
 Cohesion: 0.29
-Nodes (7): index(), InputData, predict(), BaseModel, get, post, pydantic
+Nodes (7): 00–10 · DEMOSTRACIÓN — Recordatorio con vuelos, 10–25 · TRABAJO AUTÓNOMO — Decidir antes de delegar, 25–35 · PRÁCTICA GUIADA — Establecer la referencia, 35–55 · TRABAJO AUTÓNOMO — Delegar un solo cambio, 55–80 · PRÁCTICA GUIADA — Auditoría cruzada y puesta en común, 6. Desarrollo lineal, 80–90 · CIERRE — Transferencia individual
 
 ### Community 347 - "NumPy avanzado: arrays como datos estructurados"
 Cohesion: 0.17
 Nodes (12): 1. Tipo de dato y memoria, 2. `shape`, ejes y cambios de forma, 3. Indexado avanzado y máscaras, 4. Selección condicional, 5. Agregaciones por eje, 6. Copias y vistas, 7. Aleatoriedad reproducible, 8. Vectorización y rendimiento (+4 more)
 
-### Community 348 - "Introducción al Procesamiento de Lenguaje Natural"
-Cohesion: 0.40
-Nodes (6): Introducción al Procesamiento de Lenguaje Natural, Logistic Regression, Naive Bayes, Pipeline NLP clásico, SVM, Tokenización
+### Community 348 - "HORIZONTE.md"
+Cohesion: 0.10
+Nodes (18): Codificación, Desbalanceo, Escalado, FAQ docente — Codificación, escalado y clases desbalanceadas, Cloud AI tools comparison rubric, Cloud AI tools comparison task, Cloud and MLOps delivery checklist, 05-cloud-mlops README (+10 more)
 
 ### Community 349 - "Funciones universales y estadística avanzada con NumPy"
-Cohesion: 0.17
-Nodes (12): 10. Ejercicios, 1. Qué es una ufunc y qué aprovechar, 2. Reducciones y acumulaciones: `reduce`, `accumulate`, `outer`, 3. Redondeo y límites: `round`, `floor`, `ceil`, `clip`, 4. Estadística avanzada: percentiles, histograma y conteo, 5. `unique`, orden y selección de valores, 6. Correlación y covarianza, 7. Funciones lógicas y comparaciones como ufuncs (+4 more)
+Cohesion: 0.13
+Nodes (16): 3. Aplicar límites y reglas elemento a elemento, 10. Ejercicios, 1. Qué es una ufunc y qué aprovechar, 2. Reducciones y acumulaciones: `reduce`, `accumulate`, `outer`, 3. Redondeo y límites: `round`, `floor`, `ceil`, `clip`, 4. Estadística avanzada: percentiles, histograma y conteo, 5. `unique`, orden y selección de valores, 6. Correlación y covarianza (+8 more)
 
-### Community 350 - "torch_utils_data"
-Cohesion: 0.22
-Nodes (4): LSTMModel, Dataset, TimeSeriesDataset, torch_utils_data
+### Community 351 - "Feature Store (teoría)"
+Cohesion: 0.33
+Nodes (5): Feature Store (teoría), Feast, Feathr, Hopsworks, Tecton
 
 ### Community 352 - "clean.py"
 Cohesion: 0.20
-Nodes (13): clean_data(), IncidenciasSchema, main(), DataFrame, clean.py — Limpieza y validación de datos con Pandera. Valida esquemas, imputa…, Esquema esperado para el dataset de incidencias., Valida el DataFrame contra el esquema y reporta errores., Limpieza básica del dataset. (+5 more)
+Nodes (5): clean_data(), IncidenciasSchema, main(), report_quality(), validate_schema()
+
+### Community 353 - "Publicación de recursos de clase — PIA"
+Cohesion: 0.50
+Nodes (3): Operación verificada el 18/11/2026, Publicación de recursos de clase — PIA, Uso desde la raíz de PIA
 
 ### Community 354 - "Prompt 3 — Comparación y selección multi-curso antes de reorganizar"
 Cohesion: 0.18
@@ -1630,6 +1656,10 @@ Nodes (10): Contexto del módulo, Criterios de decisión, Entradas que debes usa
 Cohesion: 0.18
 Nodes (10): 1. Resumen rápido, 2. Registro de uso, 3. Verificación obligatoria, 4. Qué ha aportado el grupo, 5. Defensa oral, 6. Criterio docente, Ejemplo, Histórico (+2 more)
 
+### Community 356 - "Chuleta rápida de modelos para Ollama"
+Cohesion: 0.33
+Nodes (3): Chuleta rápida de modelos para Ollama, embeddinggemma, gemma3
+
 ### Community 357 - "3. Planificación Detallada por Fase"
 Cohesion: 0.18
 Nodes (11): 3. Planificación Detallada por Fase, F0 — Gap de Producción (3h teoría), F1 — Desarrollo Asistido por IA (4h T + 4h P), F2 — Pipeline de Datos Automatizado (3h T + 6h P), F3 — Experimentación con MLflow (3h T + 6h P), F4 — Orquestación con Prefect (4h T + 6h P), F5 — Serving y APIs (4h T + 6h P), F6 — Agentes y RAG en Producción (4h T + 6h P) (+3 more)
@@ -1638,21 +1668,25 @@ Nodes (11): 3. Planificación Detallada por Fase, F0 — Gap de Producción (3h 
 Cohesion: 0.20
 Nodes (9): Alcance de esta primera pasada, Criterios para `requires_review`, Estrategia de trabajo, Exclusiones estrictas, Formato de salida, Objetivo, Prompt 1 — Primer barrido de inventario con GPT-5.4 mini, Reglas importantes (+1 more)
 
+### Community 359 - "Continuación — 2026-07-06 (UD2 R opcional)"
+Cohesion: 0.40
+Nodes (5): Continuación — 2026-07-06 (UD2 R opcional), Decisión, Estado, Hecho, Siguiente paso recomendado
+
 ### Community 360 - "Entrada y salida de datos con NumPy"
 Cohesion: 0.20
 Nodes (10): 1. Guardar y cargar un array binario: `.npy`, 2. Varios arrays: `.npz` (y `np.savez_compressed`), 3. Leer y escribir texto: `savetxt` / `loadtxt`, 4. Datos heterogéneos y faltantes: `genfromtxt`, 5. Archivos binarios sin formato y memmap, 6. Reproducibilidad y ruta de trabajo, 7. Errores frecuentes, 8. Ejercicios (+2 more)
-
-### Community 361 - "pathlib"
-Cohesion: 0.13
-Nodes (15): Referencia DOCENTE del piloto «informe de personal». Ejecutar en una carpeta de…, Script para generar imágenes ilustrativas del Capítulo 1, Script para generar imágenes ilustrativas del Capítulo 2, Script para generar imágenes ilustrativas del Capítulo 3 Representación…, Script para generar imágenes ilustrativas del Capítulo 4 Operaciones con…, Script para generar imágenes ilustrativas del Capítulo 5 La función de pérdida, Script para generar imágenes ilustrativas del Capítulo 6 Derivadas y gradientes, Script para generar imágenes ilustrativas del Capítulo 7 Gradiente descendente (+7 more)
 
 ### Community 362 - "6. Gestión del Aula"
 Cohesion: 0.20
 Nodes (10): 6.1 Errores Comunes de los Alumnos, 6.2 Adaptaciones por Tamaño de Grupo, 6.3 Adaptaciones por Nivel, 6.4 Dependencia de APIs Externas, 6. Gestión del Aula, Alumnos Avanzados, Alumnos con Base Débil en UD5/UD6, Grupos Grandes (>30 alumnos) (+2 more)
 
-### Community 364 - "fill_in_missing_values.py"
-Cohesion: 0.09
-Nodes (23): export_data_to_file(), DataFrame, Template for exporting data to filesystem. Docs:…, load_data_from_api(), DataFrame, test, Template for loading data from API, Template code for testing the output of the block. (+15 more)
+### Community 363 - "Material reutilizable de 25-26 — PIA UD5 (cloud y MLOps)"
+Cohesion: 0.22
+Nodes (9): A. Teoría (`01-teoria/`), Antes de reutilizar: comprobaciones, B. Ejemplos (`02-ejemplos/`), C. Prácticas y evaluación, Cómo leerlo, D. Material de profesor, E. Restos de la estructura antigua (`PIA/UD5/` de 25-26), Material reutilizable de 25-26 — PIA UD5 (cloud y MLOps) (+1 more)
+
+### Community 364 - "publicar_recursos.py"
+Cohesion: 0.15
+Nodes (4): make_cell(), make_notebook(), main(), update_zip()
 
 ### Community 365 - "Política de uso de IA — PIA"
 Cohesion: 0.22
@@ -1661,6 +1695,10 @@ Nodes (8): Criterio docente, Defensa y revisión, Plantilla asociada, Política 
 ### Community 366 - "Orientación a objetos en Python"
 Cohesion: 0.22
 Nodes (8): Clases e instancias, Composición y encapsulación por convención, Comprobación, `@dataclass`, Herencia y `super()`, Métodos especiales, Orientación a objetos en Python, Puente hacia PyTorch
+
+### Community 367 - "Ensayo de MovieLens 32M en el aula"
+Cohesion: 0.29
+Nodes (7): 1. Comprobar el puesto, 2. Ejecutar el ensayo completo, 3. Interpretar el resultado, 4. Entrenar el primer modelo personalizado, Ensayo de MovieLens 32M en el aula, Lista por puesto, Preparación y traslado
 
 ### Community 368 - "Guía Docente — UD7 Convergencia de Herramientas IA"
 Cohesion: 0.22
@@ -1686,21 +1724,29 @@ Nodes (7): Criterios de decisión, Radar de avances en IA para adaptar el curso,
 Cohesion: 0.25
 Nodes (7): Evaluacion operativa 2026-2027, Flujo recomendado, Plantillas transversales, Prompts base para futuras reformas de módulos, Prompts no incluidos como semilla, Prompts semilla, Qué adaptar por módulo
 
+### Community 374 - "gradient_descent_animation.py"
+Cohesion: 0.22
+Nodes (3): f(), update(), cargar_resultados()
+
 ### Community 375 - "Rendimiento y vectorización con NumPy"
 Cohesion: 0.25
 Nodes (7): Checklist, Cómo comparar implementaciones, Errores frecuentes, Qué no significa vectorizar, Qué significa vectorizar, Rendimiento y vectorización con NumPy, Vectorización y broadcasting
+
+### Community 376 - "Extraer variables: PCA con los datos de Wine"
+Cohesion: 0.22
+Nodes (9): 1. El problema: 13 variables, ¿cuántas dimensiones hacen falta?, 2. Unidades y escalado: por qué PCA sin escalar mide la prolina, 3. Qué hace PCA exactamente, en palabras, 4. Leer las gráficas del cuaderno, 5. Cuántos componentes conservar: umbral declarado antes de cortar, 7. Límites y cuándo NO usar PCA, 8. Mapa del cuaderno y cifras de referencia, Apéndice. El cálculo de PCA en fórmulas (opcional) (+1 more)
 
 ### Community 377 - "Prompt para inventariar material docente de un módulo"
 Cohesion: 0.29
 Nodes (6): Alcance del inventario, Consideraciones pedagógicas y curriculares, Criterio de clasificación, Exclusiones importantes, Formato de salida, Prompt para inventariar material docente de un módulo
 
 ### Community 379 - "Presentación del curso: Programación de Inteligencia Artificial"
-Cohesion: 0.29
+Cohesion: 0.33
 Nodes (6): Entregas y uso de IA, Evaluación, Forma de trabajo, Presentación del curso: Programación de Inteligencia Artificial, Propósito, Proyecto integrado
 
-### Community 380 - "Handoff PIA — R (instalación VS Code), comparativa y repaso de pandas (2026-10-21)"
-Cohesion: 0.33
-Nodes (5): Handoff PIA — R (instalación VS Code), comparativa y repaso de pandas (2026-10-21), Nueva guía de instalación (creada en esta sesión), Pendientes, Próxima clase (2 horas), Resultado real de la sexta clase (20-10)
+### Community 380 - "Guion — AutoML con PyCaret y cuML vs scikit-learn (UD3)"
+Cohesion: 0.22
+Nodes (8): 1. Punto de partida confirmado, 2. Objetivo de hoy, 3. Preparación previa docente, 4. Archivos en orden de apertura, 5. Cronograma, 7. Si falta tiempo o falla el entorno, 8. Cierre y registro, Guion — AutoML con PyCaret y cuML vs scikit-learn (UD3)
 
 ### Community 381 - "Skill Registry — 00-planificación"
 Cohesion: 0.33
@@ -1730,9 +1776,13 @@ Nodes (4): Configuracion en Seneca, Ponderacion de criterios dentro de cada RA, 
 Cohesion: 0.40
 Nodes (5): 7.1 Metodología, 7.2 Ritmo Recomendado, 7.3 Señales de Alarma, 7.4 Técnicas de Motivación, 7. Recomendaciones Pedagógicas
 
-### Community 389 - "Accesos rápidos al curso PIA"
-Cohesion: 0.50
-Nodes (3): Accesos rápidos al curso PIA, Portal del curso, Repositorio del alumnado
+### Community 388 - "extract.py"
+Cohesion: 0.33
+Nodes (4): extract_api(), extract_csv(), extract_logs(), main()
+
+### Community 389 - "fill_in_missing_values.py"
+Cohesion: 0.15
+Nodes (5): export_data_to_file(), fill_missing_values_with_median(), select_number_columns(), test_output(), transform_df()
 
 ### Community 390 - "Cierre de sesión — 2026-07-06"
 Cohesion: 0.40
@@ -1742,9 +1792,9 @@ Nodes (5): Cierre de sesión — 2026-07-06, Estado Git al cierre, Hecho en esta
 Cohesion: 0.40
 Nodes (5): Continuación — 2026-07-02 (normalización sin semanas), Detalle de cambios realizados, Estado, Hecho, Queda por hacer
 
-### Community 392 - "Continuación — 2026-07-06 (UD2 R opcional)"
-Cohesion: 0.40
-Nodes (5): Continuación — 2026-07-06 (UD2 R opcional), Decisión, Estado, Hecho, Siguiente paso recomendado
+### Community 392 - "Preparación de los talleres de IA — sábado 19 de diciembre"
+Cohesion: 0.50
+Nodes (3): Por dónde empezar, Preparación de los talleres de IA — sábado 19 de diciembre, Qué comprueba cada taller
 
 ### Community 393 - "2. Estructura de la Unidad"
 Cohesion: 0.50
@@ -1758,9 +1808,9 @@ Nodes (4): 4.1 Distribución, 4.2 Criterios de Corrección, 4.3 Recomendaciones 
 Cohesion: 0.50
 Nodes (4): 8.1 Estructura de Archivos, 8.2 Dependencias Principales, 8.3 Script de Setup, 8. Material de Aula
 
-### Community 396 - "Convergent ML stack"
-Cohesion: 0.67
-Nodes (3): Convergent stack cheatsheet, Convergent AI tools references, Convergent ML stack
+### Community 396 - "UD2 — Tratamiento de Datos"
+Cohesion: 0.14
+Nodes (17): 00 — Guía de la unidad: Tratamiento de datos, Matplotlib (core obligatorio), Seaborn (core obligatorio), Manual de Matplotlib para EDA, Matplotlib, Checklist de Entrega UD2, Arquitectura Streamlit y FastAPI, Proyecto de IA con Pixi (+9 more)
 
 ### Community 397 - "Cierre de sesión — 2026-07-07"
 Cohesion: 0.50
@@ -1834,9 +1884,9 @@ Nodes (4): Continuación — 2026-07-06 (`boston-housing`), Decisión, Hecho, Qu
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-06 (cierre técnico UD4), Estado, Pendiente no bloqueante, Verificación realizada
 
-### Community 415 - "Continuación — 2026-07-06 (diagnóstico de suficiencia R)"
+### Community 415 - "Continuación — 2026-07-06 (recursos UD4)"
 Cohesion: 0.50
-Nodes (4): Continuación — 2026-07-06 (diagnóstico de suficiencia R), Decisión, Hecho, Siguiente paso recomendado
+Nodes (4): Continuación — 2026-07-06 (recursos UD4), Decisión, Hecho, Siguiente paso recomendado
 
 ### Community 416 - "Continuación — 2026-07-06 (evaluación UD4)"
 Cohesion: 0.50
@@ -1849,10 +1899,6 @@ Nodes (4): Continuación — 2026-07-06 (prueba CE ficticia), Hecho, Resultado d
 ### Community 418 - "Continuación — 2026-07-06 (R UD2: evaluación y soluciones)"
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-06 (R UD2: evaluación y soluciones), Hecho, Nota Git, Verificación
-
-### Community 419 - "Continuación — 2026-07-06 (recursos UD4)"
-Cohesion: 0.50
-Nodes (4): Continuación — 2026-07-06 (recursos UD4), Decisión, Hecho, Siguiente paso recomendado
 
 ### Community 420 - "Continuación — 2026-07-06 (regla anti-pendientes obsoletos)"
 Cohesion: 0.50
@@ -1886,6 +1932,10 @@ Nodes (4): Continuación — 2026-07-07 (revisión cobertura Real Decreto), Hech
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-07 (UD12 evidencia de negocio y automatización), Hecho, Resultado posterior, Siguiente paso recomendado
 
+### Community 428 - "6. Desarrollo lineal"
+Cohesion: 0.22
+Nodes (9): 6. Desarrollo lineal, Bloque 1 — EXPLICACIÓN: Qué vamos a probar hoy (0–5 min), Bloque 2 — DEMOSTRACIÓN: PyCaret, setup y comparación rápida (5–25 min), Bloque 3 — PRÁCTICA GUIADA: Ejecutar PyCaret con presupuesto de tiempo (25–50 min), Bloque 4 — PUESTA EN COMÚN: Validación frente a prueba reservada (50–60 min), Bloque 5 — DESCANSO / TRANSICIÓN: Cambio de herramienta y kernel (60–65 min), Bloque 6 — DEMOSTRACIÓN: cuML, un modelo y sus condiciones (65–85 min), Bloque 7 — PRÁCTICA GUIADA: Ejecutar un modelo en cuML y documentar condiciones (85–110 min) (+1 more)
+
 ### Community 429 - "Continuación — 2026-07-14 (validación visual del seguimiento)"
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-14 (validación visual del seguimiento), Hecho, Queda pendiente, Siguiente paso recomendado
@@ -1918,13 +1968,17 @@ Nodes (4): Continuación — 2026-07-25 (retirada de Poetry en Lab1), Hecho, Pen
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-27 (CRISP-DM y prevención de fuga de datos en UD3), Hecho, Pendiente real, Siguiente paso recomendado
 
-### Community 438 - "Continuación — 2026-07-28 (entorno Pixi aislado para P2/PyCaret)"
-Cohesion: 0.50
-Nodes (4): Continuación — 2026-07-28 (entorno Pixi aislado para P2/PyCaret), Hecho, Pendiente real, Siguiente paso recomendado
+### Community 438 - "Preparación para el taller de GPU — lunes 14 de diciembre"
+Cohesion: 0.29
+Nodes (6): 1. Windows del aula: qué comprobar, 2. Si traes un portátil Linux, 3. Qué traer y qué significa, 4. Durante la sesión: decidir antes de instalar, 5. Después de preparar el entorno: prueba breve, Preparación para el taller de GPU — lunes 14 de diciembre
 
 ### Community 439 - "Continuación — 2026-07-25 (migración inicial de Lab1 a Pixi)"
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-25 (migración inicial de Lab1 a Pixi), Hecho, Pendiente real, Siguiente paso recomendado
+
+### Community 441 - "Continuación — 2026-07-06 (diagnóstico de suficiencia R)"
+Cohesion: 0.50
+Nodes (4): Continuación — 2026-07-06 (diagnóstico de suficiencia R), Decisión, Hecho, Siguiente paso recomendado
 
 ### Community 442 - "Continuación — 2026-07-30 (migración de guías UD3 a Pixi)"
 Cohesion: 0.50
@@ -1934,9 +1988,9 @@ Nodes (4): Continuación — 2026-07-30 (migración de guías UD3 a Pixi), Hecho
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-31 (P3 ejecutado con el snapshot real), Hecho, Pendiente real, Siguiente paso recomendado
 
-### Community 444 - "CapstoneDatasetContractTests"
-Cohesion: 0.24
-Nodes (7): build_dataframe(), main(), DataFrame, Fail loudly when the snapshot cannot support the intended exercises., validate_dataset(), CapstoneDatasetContractTests, patch
+### Community 444 - "write_outputs"
+Cohesion: 0.12
+Nodes (12): build_dataframe(), build_manifest(), main(), sha256(), validate_dataset(), validate_output_paths(), write_outputs(), CapstoneDatasetContractTests (+4 more)
 
 ### Community 446 - "Continuación — 2026-07-31 (navegación pública P0)"
 Cohesion: 0.50
@@ -1946,6 +2000,10 @@ Nodes (4): Continuación — 2026-07-31 (navegación pública P0), Hecho, Pendie
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-31 (P2 ejecutado con el snapshot real), Hecho, Pendiente real, Siguiente paso recomendado
 
+### Community 448 - "Continuación — 2026-07-29 (P3 ejecutable de extremo a extremo)"
+Cohesion: 0.50
+Nodes (4): Continuación — 2026-07-29 (P3 ejecutable de extremo a extremo), Hecho, Pendiente real, Siguiente paso recomendado
+
 ### Community 449 - "Continuación — 2026-07-31 (pipeline reproducible del dataset del capstone)"
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-31 (pipeline reproducible del dataset del capstone), Hecho, Pendiente real, Siguiente paso recomendado
@@ -1954,9 +2012,13 @@ Nodes (4): Continuación — 2026-07-31 (pipeline reproducible del dataset del c
 Cohesion: 0.50
 Nodes (4): Continuación — 2026-07-31 (primer snapshot real del capstone), Hecho, Pendiente real, Siguiente paso recomendado
 
-### Community 451 - "Continuación — 2026-07-29 (P3 ejecutable de extremo a extremo)"
+### Community 451 - "Continuación — 2026-07-29 (portabilidad de rutas del capstone)"
 Cohesion: 0.50
-Nodes (4): Continuación — 2026-07-29 (P3 ejecutable de extremo a extremo), Hecho, Pendiente real, Siguiente paso recomendado
+Nodes (4): Continuación — 2026-07-29 (portabilidad de rutas del capstone), Hecho, Pendiente real, Siguiente paso recomendado
+
+### Community 452 - "Horizonte — Programación de Inteligencia Artificial"
+Cohesion: 0.29
+Nodes (7): 1. Visto, 2. Inmediato, 3. Después, dentro de UD3, 4. Más tarde, 5. Reformas pendientes del material de 25-26, 6. Regla de trabajo, Horizonte — Programación de Inteligencia Artificial
 
 ### Community 453 - "Continuación — 2026-08-01 (ruta canónica de UD4)"
 Cohesion: 0.50
@@ -1977,6 +2039,14 @@ Nodes (4): Continuación — 2026-08-01 (traslado al destino final), Hecho, Pend
 ### Community 457 - "Broadcasting"
 Cohesion: 0.67
 Nodes (3): Broadcasting, Reglas del broadcasting, Ruta recomendada de la unidad
+
+### Community 459 - "UD3 — Esbozos para completar el recorrido de scikit-learn"
+Cohesion: 0.33
+Nodes (5): 1. Preprocesado y pipelines — entender el código que ya usamos, 2. Selección de modelos — no todo es Grid Search, 3. Clustering — formar grupos sin etiqueta, 4. Reducción de dimensionalidad — qué conserva PCA y qué pierde, UD3 — Esbozos para completar el recorrido de scikit-learn
+
+### Community 460 - "Primeros clasificadores: de una referencia a la regresión logística"
+Cohesion: 0.25
+Nodes (7): 1. Empezar por una referencia: `DummyClassifier`, 2. Regresión logística: un primer clasificador, 3. ¿Por qué hay preparación en el pipeline?, 4. Leer los resultados, 5. Después: comparar configuraciones, Primeros clasificadores: de una referencia a la regresión logística, ¿Qué queremos aprender?
 
 ### Community 461 - "Continuación — 2026-06-29 (UD6)"
 Cohesion: 0.67
@@ -2010,9 +2080,29 @@ Nodes (3): Continuación — 2026-07-25 (auditoría de documentación Poetry), E
 Cohesion: 0.67
 Nodes (3): Continuación — 2026-07-28 (Capstone P2: flujo anti-fuga), Hecho, Siguiente paso recomendado
 
+### Community 472 - "seleccion_vs_pca_wine.md"
+Cohesion: 0.33
+Nodes (3): Entregable — Selección de características frente a PCA, Rúbrica formativa — Selección de características frente a PCA, Wine: selección de características frente a PCA
+
 ### Community 473 - "Continuación — 2026-07-31 (ruta CPU/GPU de UD9)"
 Cohesion: 0.67
 Nodes (3): Continuación — 2026-07-31 (ruta CPU/GPU de UD9), Hecho, Siguiente paso recomendado
+
+### Community 474 - ".fit"
+Cohesion: 0.18
+Nodes (12): 10. Checklist final antes de entrenar, 04 — scikit-learn frente a cuML: parámetros y límites, Antes de los cuadernos: ideas reutilizables, Datos y partición, Fuentes para contrastar, Guía de parámetros: PyCaret, scikit-learn y cuML, K-Means: generación y agrupamiento, KNN: vecinos más próximos y colisión de imports (+4 more)
+
+### Community 475 - "Lab1 Películas — Descargas de IMDb y atribución"
+Cohesion: 0.40
+Nodes (4): API de IMDb: no recomendamos activar la prueba, Atribución y límites de uso, Descarga oficial gratuita, sin cuenta ni clave, Lab1 Películas — Descargas de IMDb y atribución
+
+### Community 476 - "Guion — Clustering: comparar métodos antes de decidir"
+Cohesion: 0.40
+Nodes (4): En el aula, Guion — Clustering: comparar métodos antes de decidir, Preparación y orden de apertura, Punto de partida y objetivo
+
+### Community 477 - "Guion — PCA: reducir dimensiones sin perder de vista qué se pierde"
+Cohesion: 0.40
+Nodes (4): En el aula, Guion — PCA: reducir dimensiones sin perder de vista qué se pierde, Preparación y orden de apertura, Punto de partida y objetivo
 
 ### Community 478 - "Historial previo (2026-06-27 a 2026-06-28; sustituido por el estado y pendientes posteriores)"
 Cohesion: 0.67
@@ -2022,25 +2112,69 @@ Nodes (3): Estado de la tarea, Historial previo (2026-06-27 a 2026-06-28; sustit
 Cohesion: 0.67
 Nodes (3): Pendiente opcional, Resultado, Revisión — 2026-08-10 (bases de datos de grafos)
 
+### Community 481 - "Time Delay Embedding y lags"
+Cohesion: 0.40
+Nodes (5): Autocorrelación (ACF), Fuga de información (Data Leakage), Time Delay Embedding y lags, El horizonte dicta las reglas, Escalado sin leakage
+
+### Community 497 - "Pandas (core obligatorio)"
+Cohesion: 0.50
+Nodes (4): cuDF/RAPIDS (GPU, caso avanzado), DuckDB (alternativa a Pandas), Pandas (core obligatorio), Polars (alternativa a Pandas)
+
+### Community 498 - "Guion — Selección de modelos con Wine"
+Cohesion: 0.33
+Nodes (5): Guion — Selección de modelos con Wine, Preparación y aperturas, Punto de partida y objetivo, Recorrido, Si falta tiempo o falla el entorno
+
+### Community 500 - "Introducción al Procesamiento de Lenguaje Natural"
+Cohesion: 0.33
+Nodes (7): Bag of Words, Introducción al Procesamiento de Lenguaje Natural, Logistic Regression, Naive Bayes, Pipeline NLP clásico, SVM, Tokenización
+
+### Community 501 - "Continuación — 2026-07-31 (validación FastAPI/Pixi)"
+Cohesion: 0.50
+Nodes (4): Continuación — 2026-07-31 (validación FastAPI/Pixi), Hecho, Pendiente real, Siguiente paso recomendado
+
+### Community 503 - "Entrega — Sesión Titanic"
+Cohesion: 0.40
+Nodes (5): Antes de empezar, Checklist, Entrega — Sesión Titanic, Qué se entrega, Reglas
+
+### Community 504 - "03 — PyCaret: estimación del precio de viviendas"
+Cohesion: 0.40
+Nodes (5): 03 — PyCaret: estimación del precio de viviendas, `compare_models`, predicción y medida, Recorrido y preparación, Referencia independiente de Ames: opciones de `setup` recuperadas, `RegressionExperiment.setup`: experimento, separación y CV
+
+### Community 505 - "NLP 05 — Embeddings de frases y búsqueda semántica"
+Cohesion: 0.67
+Nodes (4): Similitud coseno, NLP 05 — Embeddings de frases y búsqueda semántica, Búsqueda semántica, Embeddings de frases
+
+### Community 507 - "Convergent stack cheatsheet"
+Cohesion: 0.67
+Nodes (3): Convergent stack cheatsheet, Convergent AI tools references, Convergent ML stack
+
+### Community 508 - "Propuesta docente: recorrido del capstone Películas"
+Cohesion: 0.20
+Nodes (8): Capstone Películas: puntos para comentar en clase, Por concretar, Alcance y punto de partida, Cortes temporales acordados, Decisiones para el profesor antes de la plantilla, Propuesta docente: recorrido del capstone Películas, Recorrido propuesto, Transición a plantilla
+
+### Community 509 - "5. Conexión con UD5 y UD6"
+Cohesion: 0.67
+Nodes (3): 5.1 Mapa de Prerrequisitos, 5.2 Estrategia Anti-Solapamiento, 5. Conexión con UD5 y UD6
+
 ## Knowledge Gaps
-- **1868 isolated node(s):** `install_jax.sh script`, `install_keras3.sh script`, `install_mlx.sh script`, `install_onnx.sh script`, `install_pytorch.sh script` (+1863 more)
-  These have ≤1 connection - possible missing edges or undocumented components.
-- **89 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2187 isolated node(s):** `install_jax.sh script`, `install_keras3.sh script`, `install_mlx.sh script`, `install_onnx.sh script`, `install_pytorch.sh script` (+2182 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2701 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **118 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Normas de entregas y uso de IA` connect `Normas de entregas y uso de IA` to `UD4 Teoría de Deep Learning base`, `Planificación Curso Siguiente (progresión MLOps)`, `Guía del Proyecto Final — PIA`, `05-cloud-mlops README`, `Construir dataset de películas (Lab1)`, `Portal público PIA (índice)`, `Prácticas UD9: GPU Avanzado`, `UD8 — Visión por Computadora y XAI README`?**
-  _High betweenness centrality (0.156) - this node is a cross-community bridge._
-- **Why does `Evaluación UD6 LLM y Agentes` connect `Planificación Curso Siguiente (progresión MLOps)` to `Normas de entregas y uso de IA`?**
-  _High betweenness centrality (0.121) - this node is a cross-community bridge._
+- **Why does `Estado actual y pendientes — PIA 2026-2027` connect `Estado actual y pendientes — PIA 2026-2027` to `20 — Pandas 3: novedades y nueva forma de trabajar`, `Continuación — 2026-07-05 (regla operativa)`, `Continuación — 2026-07-05 (UD4 `euromillones`)`, `Continuación — 2026-07-25 (matriz de plataformas Pixi)`, `Continuación — 2026-07-31 (duplicados en la adquisición real del capstone)`, `ESTADO_ACTUAL_Y_PENDIENTES.md`, `Continuación — 2026-07-31 (validación Streamlit/Pixi)`, `build_dataset.py`, `Continuación — 2026-08-01 (cierre transversal de normas y portada)`, `Continuación — 2026-08-18 (ruta programática de grafos y cierre del punto UD4)`, `Resultado real de la sexta clase y preparación de la siguiente (2 h) — 2026-10-21`, `Continuación — 2026-07-22 (auditoría de `environment.yml`)`, `Continuación — 2026-07-25 (auditoría Lab1 Poetry)`, `Continuación — 2026-08-18 (consolidación del apéndice de grafos)`, `Continuación — 2026-08-18 (kit de aula del apéndice de grafos)`, `Continuación — 2026-07-07 (R UD2 render validado)`, `Continuación — 2026-07-28 (P3 capstone: flujo anti-fuga)`, `Continuación — 2026-07-28 (entorno Pixi aislado para P2/PyCaret)`, `Decisión previa: instalar R y usar notebooks R en VS Code, sin RStudio`, `Continuación — 2026-07-06 (commits temáticos)`, `Cierre — 2026-08-12 (variante Python del apéndice de grafos)`, `Continuación — 2026-08-01 (saneamiento previo al traslado)`, `Continuación — 2026-07-28 (FLAML experimental en UD3)`, `Funciones universales y estadística avanzada con NumPy`, `Continuación — 2026-07-06 (UD2 R opcional)`, `Preparación — 2026-08-11 (apéndice de dataset como grafo)`, `Cierre de sesión — 2026-07-06`, `Continuación — 2026-07-02 (normalización sin semanas)`, `Cierre de sesión — 2026-07-07`, `Cierre de sesión — 2026-07-07 (commits y push)`, `Cierre de sesión — 2026-07-11 (revisión de estado)`, `Cierre de sesión — 2026-08-04`, `Cierre de sesión — 2026-08-22 (repositorios, publicación y sincronización)`, `Revisión — 2026-09-30 (Graphify, Moodle y orden de Python)`, `Continuación — 2026-06-28 (tarde)`, `Continuación — 2026-06-29 (mañana)`, `Continuación — 2026-07-02 (actualización de ejecución)`, `Continuación — 2026-07-02 (cierre operativo)`, `Continuación — 2026-07-02 (corte para retomar)`, `Continuación — 2026-07-02 (política de uso de IA)`, `Continuación — 2026-07-05 (reapertura UD4)`, `Continuación — 2026-07-05 (UD4 saneamiento)`, `Continuación — 2026-07-05 (`used-cars-dl-tabular`)`, `Continuación — 2026-07-06 (ampliación mínima R UD2)`, `Continuación — 2026-07-06 (`boston-housing`)`, `Continuación — 2026-07-06 (cierre técnico UD4)`, `Continuación — 2026-07-06 (recursos UD4)`, `Continuación — 2026-07-06 (evaluación UD4)`, `Continuación — 2026-07-06 (prueba CE ficticia)`, `Continuación — 2026-07-06 (R UD2: evaluación y soluciones)`, `Continuación — 2026-07-06 (regla anti-pendientes obsoletos)`, `Continuación — 2026-07-06 (seguimiento de curso)`, `Continuación — 2026-07-06 (seguimiento por CE)`, `Continuación — 2026-07-07 (UD7 evidencia de negocio, seguridad y decisión)`, `Continuación — 2026-07-07 (R UD2 sin metapaquete tidyverse)`, `Continuación — 2026-07-07 (RA1 lenguajes y formatos)`, `Continuación — 2026-07-07 (revisión cobertura Real Decreto)`, `Continuación — 2026-07-07 (UD12 evidencia de negocio y automatización)`, `Continuación — 2026-07-14 (validación visual del seguimiento)`, `Continuación — 2026-07-21 (normas comunes de entrega y uso de IA)`, `Continuación — 2026-07-22 (piloto Pixi)`, `Continuación — 2026-07-22 (piloto uv)`, `Continuación — 2026-07-25 (decisión Poetry/Pixi)`, `Continuación — 2026-07-25 (prototipo Pixi del repositorio)`, `Continuación — 2026-07-25 (retirada de Poetry en Lab1)`, `Continuación — 2026-07-27 (CRISP-DM y prevención de fuga de datos en UD3)`, `Continuación — 2026-07-25 (migración inicial de Lab1 a Pixi)`, `Continuación — 2026-07-06 (diagnóstico de suficiencia R)`, `Continuación — 2026-07-30 (migración de guías UD3 a Pixi)`, `Continuación — 2026-07-31 (P3 ejecutado con el snapshot real)`, `write_outputs`, `Continuación — 2026-07-31 (navegación pública P0)`, `Continuación — 2026-07-31 (P2 ejecutado con el snapshot real)`, `Continuación — 2026-07-29 (P3 ejecutable de extremo a extremo)`, `Continuación — 2026-07-31 (pipeline reproducible del dataset del capstone)`, `Continuación — 2026-07-31 (primer snapshot real del capstone)`, `Continuación — 2026-07-29 (portabilidad de rutas del capstone)`, `Continuación — 2026-08-01 (ruta canónica de UD4)`, `Continuación — 2026-08-01 (ruta canónica de UD8)`, `Continuación — 2026-08-01 (rutas canónicas de UD2, UD5, UD6 y UD10)`, `Continuación — 2026-08-01 (traslado al destino final)`, `Continuación — 2026-06-29 (UD6)`, `Continuación — 2026-07-01`, `Continuación — 2026-07-01 (READMEs evaluación)`, `Continuación — 2026-07-01 (UD10)`, `Continuación — 2026-07-01 (UD4)`, `Continuación — 2026-07-23 (manual inicial de Pixi)`, `Continuación — 2026-07-25 (auditoría de documentación Poetry)`, `Continuación — 2026-07-28 (Capstone P2: flujo anti-fuga)`, `Continuación — 2026-07-31 (ruta CPU/GPU de UD9)`, `Historial previo (2026-06-27 a 2026-06-28; sustituido por el estado y pendientes posteriores)`, `Revisión — 2026-08-10 (bases de datos de grafos)`, `Continuación — 2026-07-31 (validación FastAPI/Pixi)`?**
+  _High betweenness centrality (0.162) - this node is a cross-community bridge._
+- **Why does `Normas de entregas y uso de IA` connect `Normas de entregas y uso de IA` to `Seleccionar modelos: dos búsquedas y una reserva`, `UD4 Teoría de Deep Learning base`, `Planificación Curso Siguiente (progresión MLOps)`, `README PIA 2026-2027`, `Construir dataset de películas (Lab1)`, `Portal público PIA (índice)`, `HORIZONTE.md`, `Prácticas UD9: GPU Avanzado`, `UD8 — Visión por Computadora y XAI README`?**
+  _High betweenness centrality (0.088) - this node is a cross-community bridge._
+- **Why does `clip()` connect `Funciones universales y estadística avanzada con NumPy` to `Guion de la cuarta clase de PIA — NumPy ampliado, JAX y R opcional`, `entrenar_movielens.py`?**
+  _High betweenness centrality (0.086) - this node is a cross-community bridge._
 - **What connects `install_jax.sh script`, `install_keras3.sh script`, `install_mlx.sh script` to the rest of the system?**
-  _1868 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `build_dataset.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.12666666666666668 - nodes in this community are weakly interconnected._
+  _2187 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `Guía práctica: Verificación e Instalación de Drivers NVIDIA y CUDA Toolkit` be split into smaller, more focused modules?**
+  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
 - **Should `Planificación Curso Siguiente (progresión MLOps)` be split into smaller, more focused modules?**
   _Cohesion score 0.05878332194121668 - nodes in this community are weakly interconnected._
 - **Should `Apéndice para el alumnado — Consultar un dataset de películas como grafo` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Should `Guion de la octava clase de PIA — pandas desde cero y recordatorio final de R` be split into smaller, more focused modules?**
-  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.10144927536231885 - nodes in this community are weakly interconnected._

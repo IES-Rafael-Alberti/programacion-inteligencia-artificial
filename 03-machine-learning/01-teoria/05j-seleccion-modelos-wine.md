@@ -23,11 +23,11 @@ En los cuadernos anteriores se ajustaba un modelo ya decidido. Aquí el problema
 es anterior: **¿con qué configuración nos quedamos antes de mirar el examen
 final?** Tres piezas de vocabulario que conviene fijar de entrada:
 
-| Pieza | En el cuaderno 16 | Qué es |
-|---|---|---|
-| **Candidatos** | las 6 de la rejilla, las 6 muestreadas del dominio grande | configuraciones de hiperparámetros que se prueban |
-| **Pliegues** | `StratifiedKFold(n_splits=5)` sobre el train | trozos del conjunto de entrenamiento para validar internamente |
-| **Reserva** | 20 % del `train_test_split`, 36 vinos | conjunto que no participa en ninguna decisión y se usa una sola vez al final |
+| Pieza          | En el cuaderno 16                                         | Qué es                                                                       |
+| -------------- | --------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| **Candidatos** | las 6 de la rejilla, las 6 muestreadas del dominio grande | configuraciones de hiperparámetros que se prueban                            |
+| **Pliegues**   | `StratifiedKFold(n_splits=5)` sobre el train              | trozos del conjunto de entrenamiento para validar internamente               |
+| **Reserva**    | 20 % del `train_test_split`, 36 vinos                     | conjunto que no participa en ninguna decisión y se usa una sola vez al final |
 
 La pregunta guía del cuaderno es literal: *¿cómo elegimos configuraciones de
 hiperparámetros sin elegir también sobre el examen final?* Toda la sesión gira
@@ -77,13 +77,13 @@ fallos mueven bastante el F1 de ese pliegue.
 
 Tabla de la sección 5 del cuaderno, resumida:
 
-| | `GridSearchCV` | `RandomizedSearchCV` |
-|---|---|---|
-| Dominio | `C` ∈ {1, 10} × `gamma` ∈ {0,001; 0,01; 0,1} | `C` ∈ {0,1; 1; 10; 100} × `gamma` ∈ {0,0001; 0,001; 0,01; 0,1} |
-| Tamaño | 2 × 3 = **6** configuraciones | 4 × 4 = **16** configuraciones |
-| Qué se evalúa | todas | 6 muestreadas **sin reposición** (`n_iter=6`) |
-| Relación | — | el dominio grande **incluye** las 6 de la rejilla |
-| Ajustes | 6 × 5 = **30** | 6 × 5 = **30** |
+|               | `GridSearchCV`                               | `RandomizedSearchCV`                                           |
+| ------------- | -------------------------------------------- | -------------------------------------------------------------- |
+| Dominio       | `C` ∈ {1, 10} × `gamma` ∈ {0,001; 0,01; 0,1} | `C` ∈ {0,1; 1; 10; 100} × `gamma` ∈ {0,0001; 0,001; 0,01; 0,1} |
+| Tamaño        | 2 × 3 = **6** configuraciones                | 4 × 4 = **16** configuraciones                                 |
+| Qué se evalúa | todas                                        | 6 muestreadas **sin reposición** (`n_iter=6`)                  |
+| Relación      | —                                            | el dominio grande **incluye** las 6 de la rejilla              |
+| Ajustes       | 6 × 5 = **30**                               | 6 × 5 = **30**                                                 |
 
 Resultados de la ejecución de referencia (tablas de la sección 8):
 
@@ -147,14 +147,14 @@ La brecha es normal en muestras pequeñas, no una alarma.
 
 ## 7. Mapa rápido del cuaderno y del cierre
 
-| Sección del cuaderno 16 | Qué hay allí | Documento |
-|---|---|---|
-| 1 | variables fijas del experimento (`SEED`, `N_ITER`, `SCORING`) | secciones 1 y 3 de esta guía |
-| 2–4 | split estratificado 142/36, pipeline, `cross_validate` base 0,9865 ± 0,0167 | secciones 2 y 3 |
-| 5–8 | dominios, las dos búsquedas y tablas legibles por `rank_test_score` | sección 4 |
-| 10 | decisión cerrada y única evaluación en test (0,9710) | sección 6 |
-| 11 | ejercicio `n_iter` de 6 a 3 | sección 5 |
-| 12 | cierre con la tabla de cifras para el cuestionario | todas |
+| Sección del cuaderno 16 | Qué hay allí                                                                | Documento                    |
+| ----------------------- | --------------------------------------------------------------------------- | ---------------------------- |
+| 1                       | variables fijas del experimento (`SEED`, `N_ITER`, `SCORING`)               | secciones 1 y 3 de esta guía |
+| 2–4                     | split estratificado 142/36, pipeline, `cross_validate` base 0,9865 ± 0,0167 | secciones 2 y 3              |
+| 5–8                     | dominios, las dos búsquedas y tablas legibles por `rank_test_score`         | sección 4                    |
+| 10                      | decisión cerrada y única evaluación en test (0,9710)                        | sección 6                    |
+| 11                      | ejercicio `n_iter` de 6 a 3                                                 | sección 5                    |
+| 12                      | cierre con la tabla de cifras para el cuestionario                          | todas                        |
 
 La tabla de la sección 12 del cuaderno es el resumen de referencia: contiene las
 mismas cifras de esta guía más los tamaños exactos de clases en train

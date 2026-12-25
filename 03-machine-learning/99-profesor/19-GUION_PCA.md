@@ -17,6 +17,8 @@ Wine ya se usa para selección de modelos; aquí se usa para **describir** 13 va
 
 Seleccionar kernel `ud2`. Tener a mano una copia ejecutada con los gráficos por si falla un puesto. No se requiere haber ejecutado clustering, ni instalar nada, ni usar GPU.
 
+**Checklist verbal (nombrar en voz alta):** componente principal/cargas, score/proyección, «PCA centra pero no escala», ortogonalidad y suma de varianza, *scree* + regla del menor *k*…; y preguntar «¿qué mide PC1?» mirando los loadings escalados (§7 bis). Las fórmulas están en el apéndice de la guía 05l por si alguien pregunta; no son necesarias para seguir la sesión.
+
 ## En el aula
 
 | Minutos | Tipo | Acción y comprobación |

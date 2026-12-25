@@ -1,0 +1,42 @@
+Process for Active AWS Academy Students
+
+Step 1: Activate AWS Skill Builder Subscription
+
+    Login to Canvas and select any of your AWS Academy courses
+    Select the "Modules" menu item
+    Scroll down to the last module named "AWS T&C Resources"
+    Review the FAQs and select the link called "Activate Your AWS Skill Builder Offer"
+    Click on "Take the Survey"
+    Choose the appropriate option to consent to sharing your information and select "Submit Quiz"
+    When prompted, click "Accept" to join the AWS Academy Skill Builder Program
+
+Note: The AWS Academy students’ email must have been verified in Canvas to be eligible for this offer.
+
+Step 2: Access AWS Skill Builder
+
+    After submission through Canva, please note it may take up to 10 business days to activate AWS Skill Builder subscription
+    AWS Academy students will receive an email from AWS Skill Builder with further instructions
+    Login to AWS Skill Builder using the instructions provided in the email
+    AWS Academy students will be automatically assigned the following courses:
+        AWS Cloud Quest: Cloud Practitioner
+        AWS Cloud Quest: Generative AI Practitioner
+        AWS Cloud Quest: Serverless Developer
+        AWS Cloud Quest: Solutions Architect
+        Official Practice Exam: AWS Certified AI Practitioner
+        Official Practice Exam: AWS Certified Cloud Practitioner
+        Official Practice Exam: AWS Certified Developer – Associate
+        Official Practice Exam: AWS Certified Solutions Architect – Associate 
+
+Step 3: Complete Official Practice Exams to Earn AWS Certification Exam Vouchers
+
+    To qualify for a AWS certification exam voucher, AWS Academy students must complete one of the Official Practice Exams:
+        Official Practice Exam: AWS Certified AI Practitioner
+        Official Practice Exam: AWS Certified Cloud Practitioner
+        Official Practice Exam: AWS Certified Developer - Associate
+        Official Practice Exam: AWS Certified Solutions Architect - Associate 
+    AWS Academy Students are eligible for one voucher per practice exam, for a maximum of 4 vouchers total
+    Upon completion of each practice exam, a 100% discounted voucher will be emailed to the email address associated with the AWS Academy student’s AWS Skill Builder account within 10 business days. Completion of Official Practice Exam: AWS Certified AI Practitioner or Completion of Official Practice Exam: AWS Certified Cloud Practitioner will provide a Foundational AWS Certification voucher. Completion of Official Practice Exam: AWS Certified Developer – Associate or Completion of Official Practice Exam: AWS Certified Solutions Architect – Associate will provide an Associate AWS Certification exam voucher.
+    the AWS Academy students will receive an email from Pearson Vue when the voucher has been assigned
+    AWS Academy students can then schedule their AWS certification exam through Pearson Vue
+
+Important: Exam vouchers are valid for 6 months from the date of issue.
