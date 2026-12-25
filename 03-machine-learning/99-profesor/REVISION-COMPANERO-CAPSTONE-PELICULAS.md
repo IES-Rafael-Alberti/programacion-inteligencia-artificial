@@ -24,6 +24,8 @@ cierra el 27/01/2027 a las 23:59.
 
 ## Qué NO hace falta revisar (ya verificado o decidido)
 
+- **Revisión de texto completa del material definitivo (25/12, noche):** lectura íntegra del enunciado y de los cuatro docs comprobando cifras (8+1+1, 2+3+3, 0,75, −0,5, niveles), fechas idénticas en enunciado, README y protocolo, referencias cruzadas y ortografía. Corregidos cuatro defectos de la pasada de publicación (narración docente residual en la rúbrica, nombre del fichero interno del profesor en el texto del alumnado, gramática y un ítem mal situado en «No se exige») y dividido en párrafos legibles el bloque de «Entrega principal», sin cambiar contenido. Sin más hallazgos.
+
 - Verificación técnica: 13 pruebas sintéticas OK, enlaces relativos verificados (0 rotos) y ruta
   de preparación del `README.md` reproducida con el dataset real (recuentos 30 293 045 / 913 105 /
   794 054, idénticos a los acordados).
