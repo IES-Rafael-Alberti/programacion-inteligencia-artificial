@@ -2,6 +2,8 @@
 
 **Objetivo:** Construir un dataset original utilizando fuentes de datos reales y abiertas (API, portales open data, CSV públicos…), centrado en un ámbito diferente al de las películas.
 
+> **Para qué sirve esta actividad:** es una actividad **opcional de recuperación o mejora**, no un laboratorio más del recorrido ordinario (la creación de datasets ya se practicó con Lab1 y el cuaderno de vuelos y meteorología). Quien la entregue **completa, con la ampliación de selección de variables o PCA**, acredita los criterios de evaluación de RA2 que le falten, con la evidencia correspondiente en la rúbrica de datasets y en la propia ampliación; **no añade puntos extra sobre otras tareas**. Si se usa para recuperar, se hace **individualmente**.
+
 ---
 
 ## 🔎 Temáticas sugeridas
@@ -33,6 +35,17 @@ Puedes elegir **cualquier fuente de datos** que permita automatizar la recogida 
 
 ---
 
+## 🧩 Ampliación opcional: entender tus variables (selección o PCA)
+
+Con el dataset construido, analiza **qué variables importan**. La referencia es el trabajo hecho con Wine: las lecturas `05j` (selección de modelos) y `05l` (PCA) y el cuaderno `18`.
+
+- **Si tu dataset tiene una variable objetivo:** aplica **selección de variables** antes de modelar y compara el modelo con todas las variables frente al modelo con la selección. La ampliación «Selección frente a PCA» del proyecto de películas es la referencia de ese contraste.
+- **Si no la tiene (o además):** haz un **PCA descriptivo**: escala primero, decide cuántas componentes resumen los datos (varianza acumulada, p. ej. 95 %) e interpreta las dos primeras componentes con sus **cargas**: qué variables pesan, con qué signo y qué significa esa combinación con tus palabras.
+
+En la plantilla de entrega, la ampliación se documenta en su apartado: qué variables sobreviven a la selección o cuántas componentes explican los datos, y una interpretación del resultado.
+
+---
+
 ## 📁 Estructura mínima del proyecto
 
 ```
@@ -43,8 +56,7 @@ mi_dataset_custom/
 │       ├── fetch.py         # Código para obtener los datos
 │       ├── clean.py         # Código para limpieza y transformación
 │       └── build.py         # Script principal
-├── pixi.toml               # Dependencias y tareas
-├── pixi.lock               # Versiones reproducibles
+├── requirements.txt         # Dependencias declaradas (o el manifiesto de tu gestor)
 └── README.md
 ```
 
@@ -52,16 +64,15 @@ mi_dataset_custom/
 
 ## ▶️ Entorno reproducible
 
-Usa Pixi para declarar y ejecutar las dependencias. En un proyecto independiente:
+Declara el entorno como prefieras: venv (o conda/uv) con un `requirements.txt` o el manifiesto equivalente, o Pixi si ya lo usas. Lo importante es que otra persona pueda instalar y ejecutar. Por ejemplo, con venv:
 
 ```bash
-pixi init mi_dataset_custom
-cd mi_dataset_custom
-pixi add python=3.12 pandas requests python-dotenv
-pixi run python src/mi_dataset_custom/build.py
+python -m venv .venv && source .venv/bin/activate
+# instala las dependencias declaradas (pandas, requests, python-dotenv…)
+PYTHONPATH=src python -m mi_dataset_custom.build
 ```
 
-Versiona `pixi.toml` y `pixi.lock`; conserva las claves en `.env` y entrega un `.env.example` sin secretos.
+Versiona el manifiesto de dependencias (y el lock si tu gestor lo genera); conserva las claves en `.env` y entrega un `.env.example` sin secretos.
 
 ## 🧠 Evaluación
 

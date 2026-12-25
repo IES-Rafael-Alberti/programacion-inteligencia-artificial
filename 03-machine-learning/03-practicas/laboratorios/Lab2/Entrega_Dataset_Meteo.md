@@ -7,6 +7,8 @@
 - Curso:
 - Fecha de entrega:
 
+> Si la actividad se usa para recuperar o mejorar, se hace **individualmente**: rellena solo tu nombre.
+
 ---
 
 ## 2. Objetivo del proyecto
@@ -81,6 +83,15 @@ Adjunta al menos tres:
 - ☐ Visualización generada
 - ☐ Resultado de entrenamiento
 - ☐ Captura del endpoint de la API (si existe)
+
+---
+
+## 11. Ampliación opcional: clustering de días
+
+- ¿Se ha hecho la ampliación? ☐ Sí ☐ No
+- `k` elegido y criterio (silueta, interpretación):
+- Descripción de los grupos (media de cada variable y nombre con sentido):
+- ¿Se usó el clúster como característica en la regresión? ☐ Sí ☐ No — ¿mejoró el resultado? ¿Por qué creéis que sí o no?
 
 ---
 

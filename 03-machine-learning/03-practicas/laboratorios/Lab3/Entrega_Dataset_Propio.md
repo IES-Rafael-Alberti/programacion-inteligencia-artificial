@@ -9,6 +9,8 @@
 - Alumno/a 1:
 - Alumno/a 2:
 
+> Si la actividad se usa para recuperar o mejorar, se hace **individualmente**: rellena solo tu nombre.
+
 ---
 
 ## 2. Objetivo del proyecto
@@ -39,11 +41,11 @@ Breve descripción de cada fuente:
 
 - ☐ requests / httpx
 - ☐ pandas
-- ☐ pixi
+- ☐ entorno propio (venv, conda, uv) o Pixi
 - ☐ fastapi
 - ☐ otra(s) (indicar):
 
-¿Se entrega `pixi.toml` y `pixi.lock` junto al comando de ejecución? ☐ Sí ☐ No
+¿Se entrega el entorno declarado (manifiesto y, si existe, lock) junto al comando de ejecución? ☐ Sí ☐ No
 
 ¿Se ha probado en entorno local / Colab / otro?
 
@@ -151,5 +153,17 @@ Redacta una conclusión final conjunta sobre:
 - Qué habéis aprendido
 - Qué aporta crear un dataset desde cero
 - Qué pasos repetiríais o automatizaríais en el futuro
+
+> …
+
+---
+
+## 14. Ampliación opcional: selección de variables o PCA
+
+- ¿Se ha hecho la ampliación? ☐ Sí ☐ No
+- ¿Cuál? ☐ Selección de variables ☐ PCA descriptivo ☐ Ambas
+- Si selección: ¿qué variables sobrevivieron y qué efecto tuvo en el modelo (frente a usar todas)?
+- Si PCA: ¿cuántas componentes explican el criterio elegido (p. ej. 95 %) y qué dicen las cargas de las dos primeras?
+- Interpretación del resultado con vuestras palabras (¿qué habéis aprendido de vuestro propio dataset?):
 
 > …
