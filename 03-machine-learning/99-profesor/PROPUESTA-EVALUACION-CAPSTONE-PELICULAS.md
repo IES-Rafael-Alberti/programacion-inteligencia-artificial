@@ -139,7 +139,9 @@ Mecanismos ya acordados en el enunciado, recordados como insumos de la correcci�
 
 ---
 
-## 7. No entrega y cero: opciones sin decidir (PENDIENTE DE DECISIÓN DOCENTE)
+## 7. No entrega y cero (DECIDIDO 24/12; las opciones de abajo son históricas)
+
+> **Decisión registrada (24/12, `9b79daec`):** registro del estado remoto de cada repositorio a la hora de cierre como prueba de disponibilidad; reenvíos hasta el cierre (cuenta el último); retraso ≤48 h = −0,5 puntos una sola vez; falta de entrega individual = contacto por Moodle y 3 días lectivos para entregar o justificar, y si no, tarea no presentada vía medias del período, con el contacto documentado y sin cero automático; excepciones justificadas documentadas. Las opciones A/B/C de abajo se conservan como registro del razonamiento previo.
 
 Lo ya acordado: **sin entrega individual no hay nota**, y eso «no significa automáticamente un cero, un suspenso definitivo ni una sanción por retraso». La hoja y el enunciado dejan pendiente cómo se trata un cero o la no entrega. Este documento **no decide cero** y presenta opciones:
 
@@ -148,6 +150,19 @@ Lo ya acordado: **sin entrega individual no hay nota**, y eso «no significa aut
 - **Opción C — Cero en la tarea al cierre:** fijar 0 en la nota de la tarea transcurrido el plazo, sin perjuicio de lo que la media del período haga después. *Ventaja:* cierre operativo simple. *Inconveniente:* contradice en la práctica el sentido acordado de «no automáticamente cero» si se aplica sin procedimiento previo; exigiría al menos previsión de excepciones justificadas.
 
 Cualquier opción exige además resolver el procedimiento verificable de disponibilidad anterior al cierre (ya pendiente en la hoja): sin él, ni siquiera la «no entrega» queda probada de forma robusta.
+
+---
+
+## 7-bis. Otros incumplimientos (DECIDIDO 25/12)
+
+**Regla de cuatro familias**, incorporada al enunciado, para lo no cubierto por los acuerdos previos (test de regresión, clasificación, autoetiqueta, retrasos y no entrega, rama/commit e IA):
+
+1. **Calidad o forma del trabajo** (documentos pobres o ausentes, instrucciones incompletas, análisis parcial): los gradúa la rúbrica con las evidencias fiables, sin penalización aparte. Evita el doble conteo.
+2. **Ausencias de evidencia individual** (documento individual o trazabilidad de IA no creados): sin deducción; lo no demostrable no acredita y se pide la pieza que falte antes de cerrar la corrección. Coherente con la pauta común del 20/12: material no inspeccionable = pendiente, no sanción.
+3. **Integridad** (copia entre equipos; texto o trabajo presentado como propio sin serlo): lo copiado o no propio no cuenta como evidencia; se pide explicación individual; **única deducción de escala paralela a la del test** —hasta 0,5 sobre el bloque afectado si el fallo se explica al pedirlo, hasta 1 si se presenta como propio a sabiendas o se disimula—, fijando primero el nivel con las demás evidencias fiables y con mínimo 0. Define la «posible penalización» que el enunciado dejaba sin concretar para el texto copiado.
+4. **Instrucciones logísticas** (versionar dataset o salidas, claves o datos sensibles, rama sin avisar): aviso y corrección dentro del plazo, sin deducción; claves o datos sensibles retirados y rotados inmediatamente.
+
+Principios conservados: una sola consecuencia por fallo; quien lo intenta puntúa más que quien no; el punto completo solo para trabajo completo.
 
 ---
 
@@ -180,17 +195,17 @@ Comprobación de coherencia entre el enunciado en borrador («documento») y `ES
 
 ---
 
-## 10. Estado de decisiones y pendientes (resumen)
+## 10. Estado de decisiones y pendientes (resumen; actualizado 25/12, noche)
 
-1. **Regla operativa de nota:** §§ 2.1 y 2.2 aprobados; quedan pendientes otras operativas.
-2. **Test de clasificación:** resuelto según la decisión del § 2.3.
-3. **Autoetiqueta:** resuelta por descriptores según la sección 3, sin puntos fijos.
-4. **Siguiente punto: preguntas individuales post-entrega:** ya decididas; concretar canal, momento y valor probatorio, sin defensa oral impuesta ni peso asignado.
-5. **No entrega / cero:** elegir opción y definir el procedimiento verificable de disponibilidad antes del cierre.
-6. **Ponderaciones de CE** y procedimiento verificable de revisión individual por CE.
-7. **Cuestionario asociado al uso de IA** y su peso.
-8. **Otros incumplimientos** distintos del uso indebido de test.
-9. Todo lo demás ya listado como pendientes reales en la hoja tras el saneamiento del 22/12 (autorización de publicación, fechas, visibilidad, entregables, viabilidad en Windows, repositorio plantilla).
+1. **Regla operativa de nota:** §§ 2.1 y 2.2 aprobados (23/12).
+2. **Test de clasificación:** resuelto (§ 2.3, 24/12).
+3. **Autoetiqueta:** resuelta por descriptores (§ 3, 24/12).
+4. **Preguntas individuales post-entrega:** decididas (24/12): cuestionario único Moodle, ensayos individuales, sin nota propia; actividad aún no creada.
+5. **No entrega / cero:** decidido (24/12, § 7).
+6. **Ponderaciones de CE** decididas (24/12) y revisión individual por CE con regla de atribución y registro por estudiante y CE (24/12); el procedimiento operativo de la revisión se ejecutará durante la corrección.
+7. **Cuestionario asociado al uso de IA** decidido (25/12, § 4): cuarta pregunta de ensayo sin peso propio; régimen «libre con bitácora».
+8. **Otros incumplimientos** decididos (25/12, § 7-bis): regla de cuatro familias.
+9. Quedan como pendientes reales de la hoja: autorización de publicación y revisión docente completa (incluido el paso por un compañero), fecha y hora límite, visibilidad y aviso de rama alternativa, comprobación de los entregables con instrucciones ejecutables, preguntas adicionales del documento individual y eventual entrega adicional en Moodle, viabilidad en Windows y repositorio plantilla.
 
 ---
 
@@ -200,5 +215,5 @@ Comprobación de coherencia entre el enunciado en borrador («documento») y `ES
 
 ```markdown
 - [~] **Documento docente de propuestas para cerrar la evaluación del capstone (22/12):** creado `03-machine-learning/99-profesor/PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md`, privado, sin alterar el enunciado en borrador ni aprobar criterios. Contrastado el enunciado con esta hoja: sin contradicciones escritas concluyentes; los hallazgos previos quedan como están. Contiene: marco acordado citado tal cual (8+1+1, 2+3+3, niveles 100/75/50/25/0, redondeo, entrega individual, IA sin recorte por impresión); propuesta de regla operativa de nota con precedencia de dos pasos para la penalización de test (fijar nivel con las demás evidencias y aplicar después la deducción) para evitar doble descuento; opciones A/B/C sin decidir para un uso indebido del test de clasificación; lectura operativa de la puntuación parcial por autoetiqueta dentro del criterio de problema, datos y preparación, sin validar resultados con fuga; aplicativa del acuerdo de IA (explicación individual y reflejo en criterios, sin recorte por impresión); propuesta de preguntas sobre el proyecto propio después de la entrega, sin imponer defensa oral ni peso; opciones A/B/C sin decidir para no entrega y cero; checklist docente de trazabilidad individual por CE. Todas las propuestas quedan marcadas como pendientes de aprobación docente.
-- **Pendientes nuevos derivados del documento de propuestas (22/12; actualizado 25/12):** resueltos entre el 23 y el 25/12 la regla operativa de nota y la precedencia de la penalización de test, el tratamiento del test de clasificación, la operativa de autoetiqueta, las preguntas post-entrega con su canal y valor probatorio, la opción de no entrega junto al procedimiento verificable de disponibilidad, las ponderaciones de CE y la revisión individual por CE, y el cuestionario de IA y su peso (cuarta pregunta de ensayo sin peso propio; régimen etiquetado «libre con bitácora»). Queda pendiente: otros incumplimientos. Ruta del documento: `03-machine-learning/99-profesor/PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md`; privado, sin publicación prevista.
+- **Pendientes nuevos derivados del documento de propuestas (22/12; actualizado 25/12, noche):** resueltos entre el 23 y el 25/12 la regla operativa de nota y la precedencia de la penalización de test, el tratamiento del test de clasificación, la operativa de autoetiqueta, las preguntas post-entrega con su canal y valor probatorio, la opción de no entrega junto al procedimiento verificable de disponibilidad, las ponderaciones de CE y la revisión individual por CE, el cuestionario de IA y su peso (cuarta pregunta de ensayo sin peso propio; régimen etiquetado «libre con bitácora») y el tratamiento de otros incumplimientos (regla de cuatro familias, § 7-bis). Quedan pendientes: fecha y hora límite, visibilidad y aviso de rama alternativa, comprobación de entregables, revisión por un compañero, repositorio plantilla y autorización de publicación. Ruta del documento: `03-machine-learning/99-profesor/PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md`; privado, sin publicación prevista.
 ```
