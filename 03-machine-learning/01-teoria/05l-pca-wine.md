@@ -76,7 +76,28 @@ direcciones posibles (el espacio es el mismo), altera cuáles *ganan* el concurs
 de varianza. Por eso las dos ejecuciones dan resúmenes tan distintos del mismo
 dataset.
 
+**Centrar no es escalar.** PCA siempre centra los datos (resta la media de cada
+variable), pero **no escala**: no divide por la desviación típica ni iguala las
+unidades. Por eso hace falta un `StandardScaler` previo cuando las unidades
+difieren; centrar solo no basta, porque la prolina seguiría teniendo números
+miles de veces mayores que el tono.
+
 ## 3. Qué hace PCA exactamente, en palabras
+
+En palabras, sin fórmulas: una **componente principal** es una dirección (una
+combinación lineal de las variables) elegida para capturar la mayor varianza
+posible; la siguiente captura la mayor varianza posible entre las direcciones
+ortogonales a la anterior, y así sucesivamente. La **varianza explicada** de una
+componente es la fracción de la varianza total que captura esa componente, y la
+**varianza acumulada** de las primeras *k* componentes es la suma de sus
+fracciones: como las componentes son ortogonales, esas fracciones no se
+solapan y se pueden sumar sin contar nada dos veces. Las **cargas**
+(`components_`) son los pesos de las variables originales en cada componente:
+dicen con qué variables y cuánto se construye cada dirección. Los
+**scores** (o proyecciones, lo que calcula `transform`) son las coordenadas de
+cada observación en las componentes: para un vino, su par (PC1, PC2) es lo que
+se dibuja en el gráfico de la sección 7. El número máximo de componentes es
+mín(n − 1, p); en Wine, min(177, 13) = 13, que es el que devuelve el cuaderno.
 
 Sin la formulación algebraica completa, PCA se puede describir en cuatro
 propiedades, todas verificables en el cuaderno:
@@ -86,9 +107,10 @@ propiedades, todas verificables en el cuaderno:
    (solo como ilustración: los pesos exactos dependen del escalado). Esos pesos
    son las **cargas** (`components_` de scikit-learn) y son lo que se lee en la
    sección 4 del cuaderno.
-2. **Los componentes son ortogonales entre sí**: cada uno captura una dirección
-   de información nueva, no solapada con los anteriores. Por eso su varianza
-   explicada se puede simplemente sumar.
+2. **Los componentes son ortogonales entre sí**: son perpendiculares, con
+   correlación 0 entre ellos, y cada uno captura una dirección de información
+   nueva, no solapada con los anteriores. Por eso su varianza explicada se puede
+   simplemente sumar: al no solaparse, las fracciones no se cuentan dos veces.
 3. **Están ordenados por varianza explicada**: PC1 siempre explica igual o más
    que PC2, y así sucesivamente. El orden no es una elección: es el criterio con
    el que se construyen.
@@ -132,6 +154,12 @@ información» son afirmaciones distintas.** El gráfico PC1/PC2 es una visualiz
 de 2 dimensiones; conservar el 95 % exige 10 componentes. Que la clasificación
 sea fácil no equivale a que el problema sea bidimensional.
 
+Para decir qué mide cada eje de ese plano no basta el scatter: hacen falta las
+**cargas escaladas**. La sección 7 bis del cuaderno añade una tabla de loadings
+de PC1 y PC2 (con los datos ya escalados) ordenada por |PC1|; allí se lee qué
+variables definen cada componente, que es lo que la tabla de cargas del PCA
+crudo de la sección 4 no puede decir.
+
 ## 5. Cuántos componentes conservar: umbral declarado antes de cortar
 
 El criterio del cuaderno es simple y explícito: conservar el número mínimo de
@@ -154,6 +182,22 @@ Detalles que conviene tener claros sobre ese número:
   no supervisado, pero significa que puede conservar direcciones que no ayudan a
   clasificar y descartar direcciones que sí ayudaban. Si el objetivo es
   predictivo, el criterio definitivo es otro (sección 6).
+- **Procedimiento mecánico:** con el umbral declarado, se conserva el **menor
+  *k* cuya varianza acumulada alcanza el umbral**. Ese es todo el algoritmo de
+  corte del cuaderno: no hay otro paso entre el gráfico y el número (10 con el
+  95 %, 8 con el 90 %).
+- **El gráfico tiene nombre: *scree plot*.** Barras de varianza individual y
+  línea acumulada; el **codo** (donde la curva «se aplana» y cada componente
+  nueva aporta poco) es el criterio visual alternativo para situar el corte, sin
+  fijar un porcentaje de antemano. Aquí el umbral declarado manda sobre el codo.
+- **Kaiser, una heurística alternativa:** sobre datos estandarizados, quedarse
+  con las componentes cuyo autovalor (`explained_variance_`) supera 1 (en Wine
+  daría 3). Es solo eso, una heurística: no garantiza alcanzar un porcentaje de
+  varianza ni conservar lo que importa para una tarea posterior, así que no
+  sustituye al umbral declarado ni a la validación cruzada si hay predicción.
+- **Descartar componentes es perder reconstrucción:** con menos componentes ya
+  no se puede reconstruir la matriz original, y el error de reconstrucción crece
+  con la varianza descartada; el cuaderno lo mide en su nota de reconstrucción.
 
 ## 6. PCA descriptivo frente a PCA predictivo: la frontera del cuaderno
 
@@ -245,3 +289,31 @@ mismas celdas. No toca el anexo predictivo ni los gráficos de la sección 7.
 La idea que resume el cuaderno, y que conviene llevarse: **comparar unidades
 antes de extraer, declarar el umbral antes de cortar, y decidir el número de
 componentes con validación cruzada si el PCA entra en un modelo predictivo.**
+
+## Apéndice. El cálculo de PCA en fórmulas (opcional)
+
+Lectura opcional: no hace falta abrir este apéndice para seguir el cuaderno ni
+esta guía. Solo recoge, sin demostraciones, el cálculo que está detrás de lo
+dicho en palabras en la sección 3.
+
+Sea *X* la matriz de datos y μ el vector de medias de cada variable. PCA centra
+siempre:
+
+- **Datos centrados:** *Xc = X − μ*.
+- **Matriz de covarianzas:** *S = (1/(n−1))·XcᵀXc* (con *n* observaciones).
+- **Autovalores y autovectores:** *S·vᵢ = λᵢ·vᵢ*, ordenados de mayor a menor
+  *λᵢ*; los autovectores *vᵢ* son las direcciones de las componentes (las cargas
+  de `components_`) y los autovalores λᵢ son las varianzas absolutas
+  (`explained_variance_`).
+- **Scores:** *Z = Xc·V*, con *V* la matriz de autovectores como columnas: cada
+  fila de *Z* son las coordenadas (proyecciones) de una observación.
+- **Varianza explicada de PC*i*:** *λᵢ/Σλ*, que es justo
+  `explained_variance_ratio_`; la acumulada de las primeras *k* es la suma de
+  esas fracciones, posible sin solapamiento porque los autovectores son
+  ortogonales.
+
+En la práctica, sklearn calcula todo esto con una SVD sobre los datos centrados
+en vez de descomponer *S*: son vías numéricas equivalentes (los vectores
+singulares derechos coinciden con los autovectores) y la de SVD es la más
+estable; por eso el solver `auto`, con 178 muestras y 13 variables, la usa y el
+resultado es determinista.
