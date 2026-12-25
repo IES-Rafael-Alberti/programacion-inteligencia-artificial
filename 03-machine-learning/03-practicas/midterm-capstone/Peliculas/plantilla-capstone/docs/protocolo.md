@@ -1,6 +1,6 @@
 # Protocolo de datos y evaluación
 
-**Borrador no publicado.** Este protocolo acompaña al [recorrido](recorrido.md); siguen pendientes la autorización de publicación, las fechas y las demás condiciones de entrega.
+**Borrador no publicado.** Este protocolo acompaña al [recorrido](recorrido.md); las condiciones de entrega y evaluación ya están fijadas (cierre el 27/01/2027 a las 23:59) y queda pendiente únicamente la autorización de publicación y distribución.
 
 ## Separación temporal
 
