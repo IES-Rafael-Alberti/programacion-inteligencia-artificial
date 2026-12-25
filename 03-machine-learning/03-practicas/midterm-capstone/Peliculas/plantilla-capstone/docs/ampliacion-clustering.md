@@ -1,8 +1,8 @@
 # Ampliación opcional: agrupar películas
 
-> **Borrador para revisión docente.** Esta ampliación no está publicada ni sustituye al enunciado o la rúbrica definitivos.
+> Esta ampliación es opcional y no sustituye al enunciado ni a su rúbrica: consulta allí las condiciones completas.
 
-Esta ampliación puede aportar **hasta 1 punto** dentro del reparto confirmado del capstone. Es opcional: sin realizar ninguna ampliación, la puntuación máxima es 8. Los descriptores de sus cinco niveles quedaron aprobados (22/12) y están registrados en el borrador del enunciado; si la realizas, registrarás sus evidencias en `docs/ampliacion-2-resultados.md`. Siguen pendientes la publicación, las fechas y los demás detalles de evaluación.
+Puede aportar **hasta 1 punto** dentro del reparto del capstone. Sin realizar ninguna ampliación, la puntuación máxima es 8. Sus cinco niveles tienen los mismos descriptores registrados en el enunciado; si la realizas, registra sus evidencias en `docs/ampliacion-2-resultados.md`.
 
 ## Problema
 

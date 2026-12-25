@@ -1,6 +1,6 @@
 # Recorrido de trabajo: ocho etapas
 
-**Borrador no publicado.** Sigue el [protocolo de datos y evaluación](protocolo.md). El documento prevalente de la tarea es el [enunciado del proyecto](../ProyectoIntegrador_AnalisisValoracionesPeliculas.md): ante cualquier diferencia con este recorrido, manda el enunciado y su rúbrica. Las mini tareas siguientes están previstas para el futuro enunciado; ayudan a organizar el trabajo, pero marcar casillas no determina por sí solo la calificación. La rúbrica del borrador del enunciado —con los descriptores de los cinco criterios aprobados el 22/12 y sin publicar todavía— valorará las evidencias y su calidad. Las pistas son opcionales.
+Sigue el [protocolo de datos y evaluación](protocolo.md). El documento prevalente de la tarea es el [enunciado del proyecto](../ProyectoIntegrador_AnalisisValoracionesPeliculas.md): ante cualquier diferencia con este recorrido, manda el enunciado y su rúbrica. Las mini tareas siguientes ayudan a organizar el trabajo, pero marcar casillas no determina por sí solo la calificación: la rúbrica del enunciado valora las evidencias y su calidad. Las pistas son opcionales.
 
 ## 1. Comprender el problema
 

@@ -1,6 +1,6 @@
 # Protocolo de datos y evaluación
 
-**Borrador no publicado.** Este protocolo acompaña al [recorrido](recorrido.md); las condiciones de entrega y evaluación ya están fijadas (cierre el 27/01/2027 a las 23:59) y queda pendiente únicamente la autorización de publicación y distribución.
+Este protocolo acompaña al [recorrido](recorrido.md); el plazo de entrega cierra el 27/01/2027 a las 23:59 y las condiciones completas están en el [enunciado](../ProyectoIntegrador_AnalisisValoracionesPeliculas.md).
 
 ## Separación temporal
 
@@ -39,4 +39,4 @@ Los perfiles y estadísticas congelados son la **base común obligatoria**: se c
 
 Tras completar ese escenario, quien quiera puede abordar un **recorrido adicional voluntario de perfiles progresivos**: para cada predicción se utilizaría únicamente información disponible estrictamente antes de ella, sin su propia valoración ni información futura —por ejemplo, la disponible hasta el día anterior—. Es un recorrido más complejo: exige ordenar la disponibilidad de la información y sus actualizaciones, evitar el uso del futuro y de la propia valoración y mantener una evaluación coherente en cada punto. Debe documentarse explícitamente.
 
-Realizar ese recorrido adicional no otorga puntos anunciados: no sustituye el escenario obligatorio ni altera los criterios ya acordados del trabajo obligatorio, y las ampliaciones puntuadas siguen siendo la clasificación y el agrupamiento. No utilices el test para volver a seleccionar o ajustar el modelo principal en ningún caso. La evaluación concreta del recorrido progresivo queda pendiente de decisión.
+Realizar ese recorrido adicional no otorga puntos anunciados: no sustituye el escenario obligatorio ni altera los criterios del trabajo obligatorio, y las ampliaciones puntuadas siguen siendo la clasificación y el agrupamiento. No utilices el test para volver a seleccionar o ajustar el modelo principal en ningún caso.
