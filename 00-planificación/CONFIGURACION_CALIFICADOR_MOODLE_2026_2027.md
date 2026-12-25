@@ -8,7 +8,9 @@ seguridad sin usuarios o importacion de curso.
 ## Criterio de calculo
 
 - Usar agregacion **Media ponderada de calificaciones** en cada categoria.
-- Calificar las evidencias sobre 100 puntos para leer sus pesos directamente.
+- Calificar las evidencias **sobre 10 puntos** (criterio docente 23/11; corregido
+  el 25/12 el planteamiento inicial de 100). Si una actividad aparece por
+  defecto sobre 100, detectarlo y corregirlo solo con autorizacion.
 - Las ponderaciones son internas a cada categoria y suman 100 %.
 - Mantener oculto el total general del curso o identificarlo como **informativo**:
   la nota oficial se calcula en Seneca por RA/CE segun
@@ -104,3 +106,31 @@ reciben peso adicional ni penalizan a quien no las realice.
 La matriz de acreditacion se mantiene fuera de los totales Moodle en
 `MATRIZ_SEGUIMIENTO_RA_CE_2026_2027.md`. Moodle organiza instrumentos; Seneca
 calcula la calificacion oficial por RA/CE.
+
+## Montaje real aplicado (25/12/2026, curso 930)
+
+Aplicado y verificado paso a paso con `configurar_calificador_930.py`
+(adaptacion de la herramienta de DWES; evidencia del arbol antes/despues en
+`99-profesor/moodle-operaciones/capturas/`). Divergencias asumidas respecto de
+la tabla de planificacion, todas por decision docente del 25/12:
+
+- Solo se crean **UD1, UD2 y UD3** (con sus subcategorias de practicas,
+  cuestionarios y tareas); UD4-UD10 y UD12 se anadiran al impartirse.
+- Pesos relativos UD1/UD2/UD3 = **100/150/150** (espejo de la proporcion
+  RA1:RA2 de Seneca: 25/37,5/37,5 %). Total del curso informativo.
+- UD1: practicas 60 % (cuatro bloques de ejercicios a 15 %), comparativa 20 %,
+  cuestionarios 20 % con **cuatro** cuestionarios al 5 % —el cuestionario
+  «numpy base + avanzado» pasa a UD1 («como todo NumPy»)—. Diagnostico a peso 0.
+- UD2: solo bloque de tareas al **100 %** (tareas 01-10 + Titanic I y II, doce
+  items iguales); no hay subcategoria de cuestionarios porque no existe
+  ninguno propio de UD2. Los cuatro «Hazlo tu» de seguimiento, a peso 0 en la raiz.
+- UD3: tareas 75 % (seis tareas actuales al 10 % relativo; **el capstone de
+  peliculas entrara con peso 40** dentro del bloque al crearse su tarea de
+  Moodle —no se precrea el item para no duplicar el automatico—); cuestionarios
+  25 % con cinco activos al 20 % (UD3-03, oculto, a peso 0 hasta abrirse).
+- Peso 0 en la raiz: diagnostico, cuatro «Hazlo tu», UD3-03 oculto, Lab2 y
+  Lab3 (recuperacion, 25/12) y «Seleccion de caracteristicas vs PCA» (ampliacion).
+- El cuestionario 05 (pipelines), aun sin publicar, no tiene item; se anadira
+  a `ud3-cuestionarios` cuando se publique.
+- Pendiente: idnumbers de los items de calificacion (solo las categorias los
+  llevan); asignarlos al tocar cada actividad.
