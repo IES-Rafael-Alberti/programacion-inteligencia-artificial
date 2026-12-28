@@ -117,6 +117,13 @@ En el equipo destino, antes de usar el kit: `sha256sum -c capstone-movielens-aul
 
 ## 13. Próximo paso concreto: tarea en Moodle y revisión del compañero
 
+**Actualización del 28/12:** la plantilla de trabajo ya cubre las 11 rutas
+del ZIP mínimo facilitado por el profesor en `capstoneReescrito/`, sin
+sustituir el enunciado (decisión y cambio reservados al profesor). Se
+conservan las guías, el preparador de datos y las pruebas requeridas por
+los enlaces y los comandos. Antes de publicar en Moodle, confirmar la
+versión del enunciado y sincronizar el repositorio plantilla interno.
+
 La pasada de publicación ya está ejecutada (25/12, noche): cabeceras y marcas de borrador retiradas de los seis ficheros de la plantilla (verificado: 13 pruebas OK y 0 enlaces rotos), fechas del proyecto en la cabecera del enunciado para el alumnado, instrucción de crear el repositorio del equipo desde la plantilla («Use this template») añadida, y **repositorio plantilla definitivo** `IES-Rafael-Alberti/plantilla-capstone-peliculas` —interno en la organización, marcado como plantilla, 3 commits, contenido limpio en `a7a4fad`— que **solo se modificará si la revisión del compañero aporta algo** (el profesor se lo envía por si le echa un vistazo en vacaciones; si no puede, visto bueno solo con lo verificado por el profesor; dosier: `03-machine-learning/99-profesor/REVISION-COMPANERO-CAPSTONE-PELICULAS.md`). Queda **crear la tarea en Moodle** al autorizar la publicación en Moodle: enunciado visible y entrega abierta (cierre 27/01/2027 23:59), anuncio de las 10 parejas junto al `sorteo_parejas.py` (ficheros con nombres en `03-machine-learning/99-profesor/sorteo-parejas-capstone/`, fuera de Git), y enlace al repositorio plantilla. El ensayo en un puesto Windows sigue como recomendable y no bloqueante. Cada decisión que se adopte debe registrarse en `ESTADO_ACTUAL_Y_PENDIENTES.md` y, si cambia texto, en el enunciado, en un turno explícito.
 
 Las demás alternativas y su estado están en la propuesta y en la hoja; no se aprueban por anticipado.

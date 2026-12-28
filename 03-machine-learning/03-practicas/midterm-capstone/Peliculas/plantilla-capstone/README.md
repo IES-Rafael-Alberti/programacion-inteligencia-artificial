@@ -1,19 +1,26 @@
 # Proyecto integrador: análisis de valoraciones de películas
 
-> Este README forma parte de la plantilla del proyecto y orienta sobre su ejecución; no es el enunciado ni una actividad abierta por sí solo: el [enunciado de la tarea](ProyectoIntegrador_AnalisisValoracionesPeliculas.md) manda. En vuestro repositorio, mantened este README con un enlace al enunciado y al índice `docs/analisis.md` de vuestro análisis, además de las instrucciones técnicas; ese índice lo crea el equipo durante el trabajo, por lo que esta plantilla todavía no incluye el enlace.
+> Este README guía desde la creación del repositorio del equipo hasta la entrega. El [enunciado de la tarea](ProyectoIntegrador_AnalisisValoracionesPeliculas.md) fija los requisitos; el [índice del análisis](docs/analisis.md) organiza las evidencias del equipo.
 
 El proyecto consiste en estimar la valoración individual que una persona daría a una película, en la escala de 0,5 a 5 estrellas, utilizando MovieLens 32M completo. Es un problema de predicción de valoraciones observadas, no de ordenación de películas ni de evaluación de un recomendador completo.
 
-## Primeros pasos
+## Desde la plantilla hasta la entrega
 
-1. Consulta el [recorrido de ocho etapas](docs/recorrido.md) y el [protocolo de datos y evaluación](docs/protocolo.md).
-2. Obtén MovieLens 32M desde la [fuente oficial de GroupLens](https://grouplens.org/datasets/movielens/32m/) y revisa las condiciones de uso y licencia incluidas con el conjunto. Conserva los archivos originales localmente; no incorpores el ZIP, los CSV ni las salidas generadas a la plantilla.
-3. Comprueba los cortes temporales antes de explorar los datos. El análisis exploratorio utiliza exclusivamente entrenamiento.
-4. Construye tus propias referencias y tu modelo, compara en validación y reserva el test para la evaluación final única.
+1. En GitHub, cread el repositorio compartido del equipo desde la plantilla del centro («Use this template»); clonadlo y trabajad en ese repositorio.
+2. Leed el [enunciado](ProyectoIntegrador_AnalisisValoracionesPeliculas.md), el [recorrido](docs/recorrido.md) y el [protocolo](docs/protocolo.md). Acordad cómo os organizáis sin cambiar los requisitos ni añadir una entrega distinta.
+3. Completad los documentos iniciales de [`docs/`](docs/analisis.md), usad la [plantilla individual](docs/individual/plantilla.md) y cread vuestros cuadernos en [`notebooks/`](notebooks/README.md). `src/` incluye la utilidad de partición; añadir código reutilizable del modelo en esa carpeta es opcional y no se pide desplegarlo.
+4. Obtened y preparad localmente MovieLens 32M siguiendo «Preparación técnica». No subáis datos, CSV ni resultados generados.
+5. Completad el análisis y las evidencias del enunciado: regresión obligatoria; clasificación y agrupamiento opcionales. Documentad los comandos y el orden de ejecución, y verificad los resultados. No ejecutéis test para seleccionar ni reajustar el modelo.
+6. Comprobad que el README del equipo enlaza el enunciado y `docs/analisis.md`, revisad el repositorio y anotad el commit que vais a entregar.
+7. Antes del cierre, **cada integrante** entrega en Moodle el enlace al repositorio del equipo y el identificador de ese commit.
+
+## Primeros pasos técnicos
+
+Obtén MovieLens 32M desde la [fuente oficial de GroupLens](https://grouplens.org/datasets/movielens/32m/) y revisa las condiciones de uso y licencia incluidas con el conjunto. Conserva los archivos originales localmente; no incorpores el ZIP, los CSV ni las salidas generadas a la plantilla. Comprueba los cortes temporales antes de explorar: el análisis exploratorio utiliza exclusivamente entrenamiento.
 
 ## Preparación técnica
 
-La preparación y las pruebas utilizan Python y su biblioteca estándar. Las bibliotecas adicionales necesarias para el análisis y el modelado se decidirán y documentarán al completar el proyecto. Reserva espacio suficiente tanto para el ZIP como para los CSV generados: se trabaja con el conjunto completo.
+La preparación y las pruebas utilizan Python y su biblioteca estándar. Si usáis bibliotecas adicionales, podéis anotar sus versiones en [`requirements.txt`](requirements.txt). Reserva espacio suficiente tanto para el ZIP como para los CSV generados: se trabaja con el conjunto completo.
 
 Desde la raíz de la plantilla, crea primero el directorio `data` si no existe. Descarga el ZIP original fuera del repositorio y sustituye la ruta de ejemplo por su ubicación. El directorio de salida `data/preparado` **no debe existir**: el programa no sobrescribe un destino existente. Mantén también los CSV generados fuera del control de versiones; no incluyas datos ni salidas en el repositorio. Usa comillas para las rutas, especialmente si contienen espacios.
 

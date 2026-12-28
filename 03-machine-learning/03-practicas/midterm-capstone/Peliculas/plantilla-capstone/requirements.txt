@@ -1,0 +1,2 @@
+# Bibliotecas adicionales del equipo, una por línea y con versión.
+# Ejemplo: nombre-biblioteca==1.2.3
