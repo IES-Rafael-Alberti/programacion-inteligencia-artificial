@@ -14,6 +14,8 @@ Explica la métrica, compara referencias y modelo en las mismas valoraciones, pr
 
 ## Test reservado
 
+Commit con el modelo y procedimiento ya fijados, **anterior a la evaluación en test**: `…`
+
 Registra la evaluación final única del modelo fijado previamente: errores y recuentos globales y por usuarios con y sin historial, grupos vacíos cuando corresponda y comparación con validación. No uses test para reajustar o volver a elegir.
 
 | Grupo | Valoraciones en test | Error en validación | Error en test |

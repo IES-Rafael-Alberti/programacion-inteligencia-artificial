@@ -117,6 +117,13 @@ En el equipo destino, antes de usar el kit: `sha256sum -c capstone-movielens-aul
 
 ## 13. Próximo paso concreto: tarea en Moodle y revisión del compañero
 
+**Publicación del 28/12 (estado vigente):** enunciado reescrito y plantilla
+completa publicados en el repositorio interno (`fcab6a5`); el repositorio del
+alumnado (`ecae698e`) remite a esa plantilla y ya no ofrece la práctica
+anterior. El archivo local `~/.local/state/pia/archivo-capstone-peliculas-2026-12-28/`
+conserva los materiales retirados. La tarea de Moodle y el anuncio de parejas
+siguen pendientes; no usar adjuntos de la versión antigua.
+
 **Actualización del 28/12:** la plantilla de trabajo ya cubre las 11 rutas
 del ZIP mínimo facilitado por el profesor en `capstoneReescrito/`, sin
 sustituir el enunciado (decisión y cambio reservados al profesor). Se

@@ -1,38 +1,115 @@
 # Proyecto integrador: análisis de valoraciones de películas
 
-> **Fechas del proyecto:** presentación en clase el lunes 11 de enero; la entrega queda abierta desde la publicación de la tarea; **fecha límite de entrega: miércoles 27 de enero de 2027 a las 23:59**. La evaluación del módulo es el jueves 4 de febrero y las notas se publican 24 horas antes. Las parejas se crean por sorteo aleatorio con semilla fija y se anuncian junto al programita que genera el sorteo, para que puedas comprobar que salen esas parejas.
+## De qué va este proyecto
 
-> **Estimación provisional de dedicación, no validada en aula:** aproximadamente 20–40 horas por estudiante para la parte obligatoria, incluyendo preparación, documentación y reflexión individual. Las ampliaciones pueden requerir tiempo adicional. Es un juicio orientativo de planificación, no un plazo ni una exigencia de trabajar durante las vacaciones; depende de la experiencia, la coordinación, el equipo y los problemas que planteen los datos de MovieLens 32M. Se ajustará tras observar al alumnado.
+Cuando una persona puntúa una película, pone entre media estrella y cinco. **¿Podemos estimar qué nota le pondrá a partir de las valoraciones anteriores?** Ese es el reto del proyecto.
 
-## Objetivo y alcance
+Trabajarás con **MovieLens 32M**, un conjunto público con unos 32 millones de valoraciones reales. Con las valoraciones hasta 2021 construirás tus predicciones y con las posteriores comprobarás cuánto aciertan.
 
-Estima la valoración observada que una persona daría a una película, en la escala de 0,5 a 5 estrellas, con **MovieLens 32M completo**, disponible en [GroupLens](https://grouplens.org/datasets/movielens/32m/). Revisa las condiciones y licencia del conjunto. El problema no consiste en predecir qué película verá una persona ni en ordenar un catálogo o evaluar un recomendador completo. Una valoración ausente no equivale a una valoración baja.
+Por ejemplo: sabemos cómo ha puntuado Ana otras películas y cómo han puntuado otras personas *Matrix*. Si Ana valora *Matrix*, ¿qué nota esperamos que le ponga?
 
-La regresión es obligatoria y puede aportar **hasta 8 puntos**. La clasificación y el agrupamiento son ampliaciones independientes y opcionales, de **hasta 1 punto cada una**. Sin ampliaciones, el máximo es 8. Para quien realice su entrega individual, la nota de la tarea es la suma de los cinco criterios: problema, datos y preparación (0–2) + referencias y modelo (0–3) + evaluación y reflexión de regresión (0–3) + clasificación (0–1) + agrupamiento (0–1), con total entre **0 y 10**. Se aplica a cada máximo el porcentaje del nivel correspondiente; cada ampliación no realizada aporta 0. En el criterio de evaluación y reflexión se aplica, cuando proceda, la deducción indicada en el apartado 7 antes de sumarlo. Se conservan los decimales.
+No se trata solo de obtener un número. Queremos ver que sabes:
 
-**Redondeo:** las calificaciones intermedias conservan sus decimales: puntuaciones de criterios, bloques y suma de la tarea. El redondeo habitual —una fracción igual o superior a 0,5 se aproxima al entero superior— se aplica solamente a la nota final media que se introduce en plataforma. La nota del proyecto es una nota de tarea: no es la nota final del módulo ni del período, que se obtiene después con las medias establecidas. No se fija ninguna regla de nota mínima (como una escala mínima de 1); la no entrega se trata con aviso y plazo, sin cero automático (ver «Entrega principal»).
+- plantear el problema y conocer los datos con los que trabajas;
+- empezar por soluciones sencillas y comprobar si un modelo que tiene en cuenta al usuario las mejora;
+- evaluar sin engañarte, es decir, sin usar información que no tendrías en el momento de predecir;
+- explicar tus resultados, sus límites y lo que has aprendido.
+
+No hay que alcanzar una cifra de error determinada. Un resultado modesto, bien comprobado y bien explicado, vale más que uno muy bueno que no sea fiable.
+
+### Qué no se pide
+
+No es un sistema de recomendación. No tienes que decidir qué película verá alguien ni ordenar un catálogo: solo estimar la nota de valoraciones que sí existen. Que una persona no haya valorado una película **no significa que no le guste**.
+
+## Qué hay que hacer
+
+| Parte | En qué consiste | Puntos |
+|---|---|---|
+| **Regresión** (obligatoria) | Estimar la nota, de 0,5 a 5 estrellas | hasta 8 |
+| **Clasificación** (opcional) | Predecir si la nota será alta (4 estrellas o más) | hasta 1 |
+| **Agrupamiento** (opcional) | Formar grupos de películas según cómo se han valorado | hasta 1 |
+
+La parte obligatoria sigue este recorrido, desarrollado en las ocho etapas de más abajo:
+
+1. Comprender el problema y los datos, y prepararlos.
+2. Construir dos referencias sencillas: la media de todas las valoraciones y la media de cada película.
+3. Construir un modelo que use además información del usuario.
+4. Compararlos, elegir uno y hacer con él una única prueba final.
+5. Reflexionar sobre lo obtenido.
+
+El trabajo se hace en equipo, normalmente en parejas, pero **la entrega y la nota son individuales**.
+
+## Calendario y dedicación
+
+| Cuándo | Qué |
+|---|---|
+| Lunes 11 de enero | Presentación en clase |
+| Miércoles 13 de enero | Último día para pedir, con causa razonada, un cambio de pareja |
+| **Miércoles 27 de enero de 2027, 23:59** | **Fecha límite de entrega** |
+| Jueves 4 de febrero | Evaluación del módulo (las notas se publican 24 horas antes) |
+
+La entrega está abierta desde que se publica la tarea. Las parejas se sortean al azar con una semilla fija y se anuncian junto al programa que genera el sorteo, para que puedas comprobar el resultado.
+
+La parte obligatoria puede llevar **entre 20 y 40 horas por estudiante**, incluidas la preparación, la documentación y la reflexión individual. Las ampliaciones pueden requerir más. Es una estimación provisional, todavía no validada en aula: no es un plazo ni una exigencia de trabajar en vacaciones, depende de tu experiencia, la coordinación, el equipo y los datos, y se ajustará tras observar al alumnado.
+
+## Puntuación
+
+La nota de la tarea va de **0 a 10** y es la suma de cinco criterios:
+
+| Criterio | Máximo |
+|---|---|
+| Regresión: problema, datos y preparación | 2 |
+| Regresión: referencias y modelo | 3 |
+| Regresión: evaluación y reflexión | 3 |
+| Clasificación (opcional) | 1 |
+| Agrupamiento (opcional) | 1 |
+
+Cada máximo se multiplica por el porcentaje del nivel alcanzado en la [rúbrica](#rúbrica-cualitativa--descriptores-de-los-cinco-criterios). Una ampliación no realizada aporta 0, así que sin ampliaciones el máximo es 8. En el criterio de evaluación y reflexión se aplica antes de sumar, cuando proceda, la deducción del apartado 7.
+
+**Redondeo:** los criterios, bloques y la suma de la tarea conservan sus decimales. El redondeo habitual (una fracción igual o superior a 0,5 sube al entero superior) se aplica solamente a la nota final media que se introduce en plataforma. La nota del proyecto es una nota de tarea, no la nota final del módulo ni del período, que se obtiene después con las medias establecidas. No hay ninguna regla de nota mínima (como una escala mínima de 1). La no entrega se trata con aviso y plazo, sin cero automático (ver «Entrega principal»).
 
 ## Datos y protocolo común
 
+Los datos están disponibles en [GroupLens](https://grouplens.org/datasets/movielens/32m/). Se usa el conjunto **completo**; revisa sus condiciones y licencia. El [README](README.md) explica cómo prepararlo.
+
+### Tres conjuntos separados por fecha
+
 Antes de explorar, separa todas las valoraciones por instante **UTC**:
 
-| Conjunto | Intervalo |
-|---|---|
-| Entrenamiento | Antes del 01/01/2022 a las 00:00 UTC |
-| Validación | Desde el 01/01/2022 a las 00:00 UTC, inclusive, hasta antes del 01/01/2023 a las 00:00 UTC |
-| Test | Desde el 01/01/2023 a las 00:00 UTC, inclusive |
+| Conjunto | Para qué sirve | Intervalo |
+|---|---|---|
+| Entrenamiento | Explorar y construir | Antes del 01/01/2022 a las 00:00 UTC |
+| Validación | Comparar y elegir | Desde el 01/01/2022 a las 00:00 UTC, inclusive, hasta antes del 01/01/2023 a las 00:00 UTC |
+| Test | Comprobar el resultado final, una sola vez | Desde el 01/01/2023 a las 00:00 UTC, inclusive |
 
-Comprueba los límites, la asignación y los recuentos sin explorar la distribución ni consultar resultados de test durante el desarrollo. El conjunto completo es accesible desde el principio: **la reserva de test es metodológica, no una protección física**. Explora solo entrenamiento; ajusta con él transformaciones, estadísticas, agregados y modelos. Mantén los perfiles y estadísticas congelados para validación y test, sin actualizarlos con valoraciones posteriores; el recorrido adicional voluntario de perfiles progresivos se recoge justo debajo.
+Comprueba los límites, la asignación y los recuentos sin explorar la distribución ni consultar resultados de test durante el desarrollo. El conjunto completo es accesible desde el principio: **la reserva de test es metodológica, no una protección física**. Explora solo entrenamiento y ajusta con él transformaciones, estadísticas, agregados y modelos.
 
-**Perfiles congelados obligatorios y recorrido adicional de perfiles progresivos.** Los perfiles y estadísticas congelados —calculados con entrenamiento y sin actualizaciones con validación ni test— son la base común obligatoria del proyecto y deben completarse como se describe en las etapas. Tras completar ese escenario, quien quiera puede abordar un **recorrido adicional voluntario de perfiles progresivos**: recalcular los perfiles utilizando para cada predicción solo la información estrictamente disponible antes de ella —por ejemplo, la disponible hasta el día anterior—, documentando explícitamente ese recorrido. Es una opción más compleja: exige ordenar la disponibilidad de la información y sus actualizaciones, evitar el uso de información futura o de la propia valoración de cada fila y mantener una evaluación coherente en cada punto. Los agregados calculados con todo el conjunto de entrenamiento describen ese período en conjunto: no equivalen a una simulación cronológica fila a fila y no deben presentarse como si cada fila de entrenamiento usara solo su propio pasado. No se anuncian puntos extra por realizar ese recorrido adicional: las ampliaciones puntuadas siguen siendo la clasificación y el agrupamiento, el reparto 8 + 1 + 1 no cambia y no puede usarse el test para volver a seleccionar o ajustar el modelo principal. Si lo realizas, la calidad de lo hecho puede reconocerse dentro de los criterios existentes.
+### Perfiles congelados (obligatorio)
 
-Justifica la disponibilidad temporal de cada variable: que un metadato figure en una ficha actual no prueba que estuviera disponible en el momento histórico de la predicción; excluye los que no puedas justificar. Distingue los agregados usados para describir entrenamiento de las características utilizadas para ajustar un modelo. Por ejemplo, si se quiere predecir una valoración de 5 estrellas y se utiliza una media que incluye esa misma valoración, la media revela parte de la respuesta: es una **fuga de información**.
+Llamamos *perfiles y estadísticas* a lo que calculas sobre cada usuario o película, como su nota media. Se calculan con entrenamiento y **no se actualizan** con las valoraciones de validación ni de test. Es la base común del proyecto y debe completarse como se describe en las etapas.
 
-Revisa las estadísticas derivadas de valoraciones y explica cómo evitas que cada ejemplo de entrenamiento contribuya a las características utilizadas para predecir su propia valoración. No se exige una técnica concreta. Respeta también los cortes temporales y justifica qué información estaba disponible en cada momento: excluir la valoración de la propia fila no impide por sí solo utilizar valoraciones futuras.
+### Perfiles progresivos (voluntario)
 
-Si identificas y explicas el riesgo de autoetiqueta, pero no consigues resolverlo correctamente, ese análisis se valora dentro del criterio de problema, datos y preparación según sus descriptores y las demás evidencias, sin puntos fijos por ese análisis. Las métricas y comparaciones contaminadas por la fuga no son evidencias válidas; se valoran las evidencias fiables y no se aplica una deducción adicional por ese mismo fallo.
+Después de completar lo anterior, puedes recalcular los perfiles usando para cada predicción solo la información estrictamente disponible antes de ella (por ejemplo, hasta el día anterior), documentando explícitamente este recorrido.
 
-Define cómo tratar usuarios y películas sin historial de entrenamiento; no elimines sus valoraciones para mejorar la métrica. Consulta el [protocolo](docs/protocolo.md) y el [recorrido](docs/recorrido.md) para ampliar estas indicaciones.
+Es más complejo: exige ordenar cuándo está disponible cada dato y sus actualizaciones, no usar información futura ni la propia valoración de cada fila, y mantener una evaluación coherente en cada punto. Ten presente que los agregados calculados con todo el entrenamiento describen ese período en conjunto: no equivalen a una simulación cronológica fila a fila y no deben presentarse como si cada fila usara solo su propio pasado.
+
+No da puntos extra ni cambia el reparto 8 + 1 + 1, aunque su calidad puede reconocerse dentro de los criterios existentes. Tampoco permite usar el test para volver a elegir o ajustar el modelo principal.
+
+### Evitar la fuga de información
+
+Si quieres predecir una valoración de 5 estrellas y usas una media que incluye esa misma valoración, la media revela parte de la respuesta: es una **fuga de información**. Por eso:
+
+- Distingue los agregados que usas para describir el entrenamiento de las características con las que ajustas un modelo.
+- Explica cómo evitas que cada ejemplo de entrenamiento contribuya a las características con las que se predice su propia valoración. No se exige una técnica concreta.
+- Respeta los cortes temporales: excluir la valoración de la propia fila no impide por sí solo utilizar valoraciones futuras.
+- Justifica que cada variable estaba disponible en el momento de la predicción. Que un dato figure hoy en una ficha no prueba que existiera entonces; excluye lo que no puedas justificar.
+
+Si identificas y explicas el riesgo de autoetiqueta (la fuga descrita arriba) pero no consigues resolverlo, ese análisis se valora dentro del criterio de problema, datos y preparación según sus descriptores y las demás evidencias, sin puntos fijos. Las métricas y comparaciones contaminadas por la fuga no son evidencias válidas; se valoran las evidencias fiables y no se aplica una deducción adicional por ese mismo fallo.
+
+### Usuarios y películas sin historial
+
+Define cómo tratar a los usuarios y películas que no aparecen en entrenamiento. No elimines sus valoraciones para mejorar la métrica. Consulta el [protocolo](docs/protocolo.md) y el [recorrido](docs/recorrido.md) para ampliar estas indicaciones.
 
 ## Trabajo obligatorio: ocho etapas de regresión
 
@@ -74,6 +151,7 @@ Define cómo tratar usuarios y películas sin historial de entrenamiento; no eli
 ### 7. Evaluar en test
 
 - [ ] Fijar primero el modelo y procedimiento elegidos y evaluar el test **una sola vez**, sin reajustar ni volver a elegir con ese resultado.
+- [ ] Hacer un commit con el modelo ya fijado **antes** de evaluar en test y anotar su identificador en `docs/evaluacion.md`.
 - [ ] Comunicar error y recuentos globales y para usuarios con y sin historial, e indicar los grupos vacíos; comparar con validación.
 - [ ] Explicar posibles diferencias, conclusiones y límites del resultado.
 
@@ -125,7 +203,20 @@ Los grupos no son automáticamente géneros ni prueban similitud de contenido. D
 
 Los grupos se formarán mediante **sorteo aleatorio**, habitualmente en parejas y, si hace falta, en grupos de tres; el sorteo lo realiza el profesor con una **semilla fija** y se anuncia junto con el programa que lo genera, de modo que cualquier estudiante puede ejecutarlo y comprobar que salen las parejas publicadas. **El sorteo es definitivo**: se admite un cambio solo con **causa razonada**, presentada al profesor como muy tarde el **miércoles 13 de enero**, y siempre con decisión final del profesor —normalmente como intercambio entre dos parejas—; los ajustes que se admitan se publican junto a las parejas, de modo que todo quede a la vista. Si una pareja deja de funcionar durante el proyecto, **avisad cuanto antes**: la solución se acuerda con el profesor caso a caso, y la calificación individual (entrega propia, documento individual y cuestionario) permite notas distintas dentro de la misma pareja sin necesidad de disolverla.
 
-**El plazo de entrega cierra el miércoles 27 de enero de 2027 a las 23:59.** Cada integrante debe entregar personalmente en **Moodle** el enlace al repositorio compartido de su equipo y el identificador del último commit que entrega: la entrega de otra persona del equipo no sustituye la propia. **Sin entrega individual no hay nota.** Su tratamiento: si falta la entrega individual, la tarea queda sin calificar provisionalmente y se contacta al estudiante por Moodle con un plazo de **tres días lectivos** para entregar o justificar; si transcurre el plazo sin entrega ni respuesta, la tarea se registra como **no presentada** y sus consecuencias pasan por las medias del período ya establecidas, con el contacto documentado. No se aplica un cero automático. Un retraso de hasta 48 horas en la entrega del enlace resta **0,5 puntos** de la nota de la tarea, una sola vez y sin valorar la calidad; un retraso mayor se trata con esa misma operativa de contacto y plazo.
+**El plazo de entrega cierra el miércoles 27 de enero de 2027 a las 23:59.** Cada integrante debe entregar personalmente en **Moodle** el enlace al repositorio compartido de su equipo y el identificador del último commit que entrega: la entrega de otra persona del equipo no sustituye la propia. **Sin entrega individual no hay nota.** Su tratamiento: si falta la entrega individual, la tarea queda sin calificar provisionalmente y se contacta al estudiante por Moodle con un plazo de **tres días lectivos** para entregar o justificar; si transcurre el plazo sin entrega ni respuesta, la tarea se registra como **no presentada** y sus consecuencias pasan por las medias del período ya establecidas, con el contacto documentado. No se aplica un cero automático.
+
+**Acceso al repositorio.** El profesor debe poder abrirlo antes del cierre. Si es privado, dad acceso en GitHub a `tulkas72`.
+
+**Antes de entregar**, comprobad en la versión que entregáis que:
+
+- el `README.md` permite reproducir el trabajo desde un clon limpio;
+- los cuadernos se ejecutan en el orden indicado;
+- están los documentos del análisis, `docs/uso-ia.md`, un documento individual por integrante y, si las habéis hecho, los de las ampliaciones;
+- no hay datos, archivos CSV ni claves.
+
+Los cuadernos pueden entregarse con las salidas visibles cuando sean tablas resumen o gráficos, pero sin volcados de datos.
+
+Un retraso de hasta 48 horas en la entrega del enlace resta **0,5 puntos** de la nota de la tarea, una sola vez y sin valorar la calidad; un retraso mayor se trata con esa misma operativa de contacto y plazo.
 
 Cada integrante incluirá en el repositorio compartido un documento individual identificado con la explicación de su aportación personal al trabajo del equipo, sus conclusiones, lo que ha aprendido y las dificultades encontradas, con las preguntas orientadoras «Si tuvieras más tiempo, ¿qué comprobarías o reforzarías de tu trabajo, y por qué?» y «¿Qué harías distinto si empezaras de nuevo?». Puede incluir también otras reflexiones. El documento individual vive solo en el repositorio: la entrega en Moodle es únicamente el enlace al repositorio y el identificador del commit, sin copia adicional del documento.
 
@@ -141,7 +232,7 @@ El equipo documenta en `docs/uso-ia.md` las herramientas de IA y los usos releva
 
 Una impresión de uso de IA no recorta la calificación por sí sola: la nota no se trunca por esa sola apreciación. La comprensión y el aprendizaje se valoran mediante las evidencias individuales, la reflexión personal y la trazabilidad; si hace falta, se solicitará al estudiante que explique una decisión o un resultado. Lo observado se refleja en los criterios pertinentes de la rúbrica. No se añade un procedimiento obligatorio adicional ni pesos o presunción de uso de IA en la calificación.
 
-Después de la entrega, el cuestionario individual posterior incluirá una **pregunta sobre el propio uso de IA**: describir un uso concreto en tu trabajo —qué aportó, cómo se comprobó y qué se cambió de lo aportado por la IA— o justificar el no uso. Esa respuesta no tiene peso propio: cuenta como evidencia solo si demuestra algo pertinente, igual que las demás preguntas del cuestionario.
+Después de la entrega habrá un **cuestionario individual de cuatro preguntas de desarrollo** (tipo ensayo). La cuarta es **sobre el propio uso de IA**: describir un uso concreto en tu trabajo —qué aportó, cómo se comprobó y qué se cambió de lo aportado por la IA— o justificar el no uso. Esa respuesta no tiene peso propio: cuenta como evidencia solo si demuestra algo pertinente, igual que las demás preguntas del cuestionario.
 
 El repositorio debe explicar cómo preparar el entorno y obtener los datos, las versiones y configuraciones relevantes, los comandos o cuadernos en orden y cómo generar y verificar los resultados. Si se producen variaciones en los resultados, deben explicarse.
 

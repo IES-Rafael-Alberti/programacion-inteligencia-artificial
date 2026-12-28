@@ -45,4 +45,4 @@ Medallion apoya sobre todo la comprensión y preparación de datos de CRISP-DM. 
 - [ ] Métricas, limitaciones y errores relevantes explicados.
 - [ ] Ejecución y resultados reproducibles para otra persona.
 
-El [Lab1 de dataset](../03-practicas/laboratorios/Lab1/CreacionDataset.md) cubre principalmente la comprensión del problema y de los datos, y la preparación; aporta evidencia parcial de evaluación y entrega mediante el análisis básico, la trazabilidad y la ejecución reproducible. El [capstone de películas](../03-practicas/midterm-capstone/Peliculas/00-CapstonePeliculas.md) recorre el ciclo completo.
+El [Lab1 de dataset](../03-practicas/laboratorios/Lab1/CreacionDataset.md) cubre principalmente la comprensión del problema y de los datos, y la preparación; aporta evidencia parcial de evaluación y entrega mediante el análisis básico, la trazabilidad y la ejecución reproducible. El [proyecto integrador de películas](../03-practicas/midterm-capstone/Peliculas/00-CapstonePeliculas.md) recorre el proceso hasta la evaluación, sin despliegue.

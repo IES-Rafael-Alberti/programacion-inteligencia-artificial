@@ -26,19 +26,10 @@ Usa esta lista antes de entregar. El profesorado indica cuál o cuáles de las p
 
 ---
 
-## Midterm Capstone — Películas (EDA + PyCaret + modelo final)
+## Proyecto integrador — valoraciones de películas
 
-**Enunciado:** `03-practicas/midterm-capstone/`
-**Rúbrica:** `04-evaluacion/RubricaPeliculas.md`
-
-- [ ] El notebook ejecuta el flujo completo: carga → EDA → preprocesado → PyCaret → modelo final.
-- [ ] El EDA incluye análisis de distribuciones, valores nulos y relaciones entre variables relevantes.
-- [ ] PyCaret está configurado correctamente con la tarea indicada (clasificación o regresión).
-- [ ] Se comparan al menos dos modelos y se selecciona el candidato mediante validación cruzada o un conjunto de validación dentro de entrenamiento; el conjunto de test queda reservado para una única evaluación final.
-- [ ] La separación train/test se realiza antes de ajustar imputadores, escaladores, codificadores o selectores; el conjunto de test no se usa para `fit`.
-- [ ] El modelo final está justificado con criterio técnico (no solo por ser el de mayor métrica).
-- [ ] Las visualizaciones son legibles y tienen título o descripción.
-- [ ] El informe explica las decisiones tomadas y los resultados obtenidos.
+Usa la lista de comprobación y la rúbrica del enunciado de
+[MovieLens 32M](../03-practicas/midterm-capstone/Peliculas/00-CapstonePeliculas.md).
 
 ---
 

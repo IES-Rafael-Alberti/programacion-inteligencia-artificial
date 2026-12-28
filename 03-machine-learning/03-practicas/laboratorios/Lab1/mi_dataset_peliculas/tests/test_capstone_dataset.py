@@ -146,7 +146,7 @@ class CapstoneDatasetContractTests(unittest.TestCase):
             snapshot = Path(directory) / "movies.csv"
             with patch("sys.stderr"):
                 with self.assertRaises(SystemExit):
-                    main(["--snapshot", str(snapshot)])
+                    main(["--snapshot", str(snapshot), "--manifest", str(Path(directory) / "manifest.json")])
 
             build_dataframe_mock.assert_not_called()
             self.assertFalse(snapshot.exists())
