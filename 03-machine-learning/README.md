@@ -30,14 +30,14 @@ Guías de ML con scikit-learn y CuML (capítulos 00-04), preparación de datos, 
 - `laboratorios/Lab1/` — Creación de dataset de películas (TheMovieDB)
 - `laboratorios/Lab2/` — Creación de dataset meteorológico (OpenMeteo, AEMET)
 - `laboratorios/Lab3/` — Creación de dataset propio (Big Data)
-- `midterm-capstone/` — Proyecto completo de películas (EDA + PyCaret + modelo final)
+- [Proyecto integrador de películas](03-practicas/midterm-capstone/Peliculas/00-CapstonePeliculas.md) — Predicción de valoraciones con MovieLens 32M
 - `tarea07/` — Actividad Bank Marketing (ampliada)
 - `tarea08/` — Actividad Bank Marketing (estándar)
 
 ### Evaluación (`04-evaluacion/`)
 - Cuestionario GIFT de Bank Marketing
 - Rúbrica de datasets (Lab1)
-- Rúbrica de películas (Midterm Capstone)
+- Rúbrica del proyecto de películas: incluida en el enunciado de la plantilla del centro
 
 ### Recursos (`05-recursos/`)
 - `datos/` — Datasets (bank marketing, titanic, housing)

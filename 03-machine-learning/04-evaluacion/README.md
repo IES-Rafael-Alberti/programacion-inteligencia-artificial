@@ -14,7 +14,8 @@ Esta carpeta reúne los instrumentos de evaluación de la unidad: cuestionario G
 | --- | --- |
 | `Cuestionario-Bank-Marketing.gift` | Comprensión teórica: tarea Bank Marketing, clasificación, métricas. |
 | `rubrica_datasets_peliculas.md` | Labs de creación de dataset (Lab1 TheMovieDB, Lab2 OpenMeteo/AEMET, Lab3 dataset propio). |
-| `RubricaPeliculas.md` | Rúbrica del Midterm Capstone (EDA + PyCaret + modelo final de películas). |
+| [Proyecto integrador de películas](../03-practicas/midterm-capstone/Peliculas/00-CapstonePeliculas.md) | Rúbrica vigente en el enunciado de MovieLens 32M. |
+| `RubricaPeliculas.md` | Rúbrica histórica del proyecto anterior; no se aplica a MovieLens 32M. |
 | `06-Rubrica_Peliculas.md` | Versión de referencia anterior de la rúbrica de películas (conservar como histórico). |
 
 ## Prácticas evaluables
@@ -24,7 +25,7 @@ Esta carpeta reúne los instrumentos de evaluación de la unidad: cuestionario G
 | Lab1 — Dataset de películas (TheMovieDB) | `rubrica_datasets_peliculas.md` |
 | Lab2 — Dataset meteorológico (OpenMeteo, AEMET) | `rubrica_datasets_peliculas.md` |
 | Lab3 — Dataset propio (Big Data) | `rubrica_datasets_peliculas.md` |
-| Midterm Capstone — EDA + PyCaret + modelo películas | `RubricaPeliculas.md` |
+| Proyecto integrador — valoraciones de películas | Rúbrica incluida en el enunciado de MovieLens 32M |
 | Tarea Bank Marketing | `Cuestionario-Bank-Marketing.gift` (comprensión teórica) |
 
 El profesorado puede seleccionar uno o varios instrumentos según las prácticas evaluadas en cada grupo.

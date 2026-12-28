@@ -1,4 +1,4 @@
-"""Build the local, validated movies.csv snapshot used by the UD3 capstone."""
+"""Genera el snapshot histórico IMDb/TMDB; no se usa en MovieLens 32M."""
 
 from __future__ import annotations
 
@@ -20,9 +20,6 @@ from .omdb import OmdbClient
 from .tmdb import TmdbClient
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[7]
-CAPSTONE_ROOT = REPOSITORY_ROOT / "03-machine-learning/03-practicas/midterm-capstone/Peliculas/Practica_Peliculas_OK"
-DEFAULT_SNAPSHOT = CAPSTONE_ROOT / "data/movies.csv"
-DEFAULT_MANIFEST = CAPSTONE_ROOT / "movies.manifest.json"
 
 
 def validate_output_paths(snapshot: Path, manifest: Path) -> tuple[Path, Path]:
@@ -255,8 +252,8 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--request-delay", type=float, default=0.1, help="Pausa tras cada registro aceptado de OMDb.")
     parser.add_argument("--min-rows", type=int, default=100)
     parser.add_argument("--min-class-proportion", type=float, default=0.20)
-    parser.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT)
-    parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
+    parser.add_argument("--snapshot", type=Path, required=True)
+    parser.add_argument("--manifest", type=Path, required=True)
     args = parser.parse_args(argv)
     if not 1 <= args.pages <= 500:
         parser.error("--pages debe estar entre 1 y 500.")
