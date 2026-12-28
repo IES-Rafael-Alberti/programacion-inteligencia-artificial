@@ -117,6 +117,11 @@ En el equipo destino, antes de usar el kit: `sha256sum -c capstone-movielens-aul
 
 ## 13. Próximo paso concreto: tarea en Moodle y revisión del compañero
 
+**Estado vigente al cierre del 28/12:** preparación cerrada y tarea
+publicada en Moodle según confirmación del profesor. Pendientes: cotejar
+la actividad y sus ajustes y comprobar su ítem en UD3–Tareas (peso 40 dentro
+del bloque). Presentación en clase y apertura de entregas: 11/01/2027.
+
 **Cambio de apertura confirmado el 28/12:** publicación visible para consultar
 materiales, pero las entregas se habilitan el **11/01/2027**, no al publicar.
 Cierre: **27/01/2027 a las 23:59**. Enunciado actualizado y verificado en
