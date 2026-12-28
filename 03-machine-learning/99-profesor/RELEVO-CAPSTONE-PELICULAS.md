@@ -117,6 +117,11 @@ En el equipo destino, antes de usar el kit: `sha256sum -c capstone-movielens-aul
 
 ## 13. Próximo paso concreto: tarea en Moodle y revisión del compañero
 
+**Cambio de apertura confirmado el 28/12:** publicación visible para consultar
+materiales, pero las entregas se habilitan el **11/01/2027**, no al publicar.
+Cierre: **27/01/2027 a las 23:59**. Enunciado actualizado y verificado en
+la plantilla interna (`faa1a00`); el profesor configura la tarea en Moodle.
+
 **Publicación del 28/12 (estado vigente):** enunciado reescrito y plantilla
 completa publicados en el repositorio interno (`fcab6a5`); el repositorio del
 alumnado (`ecae698e`) remite a esa plantilla y ya no ofrece la práctica

@@ -43,12 +43,14 @@ El trabajo se hace en equipo, normalmente en parejas, pero **la entrega y la not
 
 | Cuándo | Qué |
 |---|---|
-| Lunes 11 de enero | Presentación en clase |
+| Lunes 11 de enero de 2027 | Presentación en clase y apertura de las entregas en Moodle |
 | Miércoles 13 de enero | Último día para pedir, con causa razonada, un cambio de pareja |
 | **Miércoles 27 de enero de 2027, 23:59** | **Fecha límite de entrega** |
 | Jueves 4 de febrero | Evaluación del módulo (las notas se publican 24 horas antes) |
 
-La entrega está abierta desde que se publica la tarea. Las parejas se sortean al azar con una semilla fija y se anuncian junto al programa que genera el sorteo, para que puedas comprobar el resultado.
+El material se puede consultar desde que se publica la tarea, pero las entregas en Moodle no se habilitan hasta el **lunes 11 de enero de 2027**. No es obligatorio trabajar durante las vacaciones.
+
+Las parejas se sortean al azar con una semilla fija y se anuncian junto al programa que genera el sorteo, para que puedas comprobar el resultado.
 
 La parte obligatoria puede llevar **entre 20 y 40 horas por estudiante**, incluidas la preparación, la documentación y la reflexión individual. Las ampliaciones pueden requerir más. Es una estimación provisional, todavía no validada en aula: no es un plazo ni una exigencia de trabajar en vacaciones, depende de tu experiencia, la coordinación, el equipo y los datos, y se ajustará tras observar al alumnado.
 
