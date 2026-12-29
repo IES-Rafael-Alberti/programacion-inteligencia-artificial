@@ -34,12 +34,12 @@ No cubre ya como bloque activo:
 
 ## Ruta de lectura
 
-1. [Índice de fundamentos](01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4-DeepLearning-Indice-Parte1-Teoria.md).
-2. [Plan práctico de frameworks](02-frameworks-deep-learning/frameworks-docs/planificacion/UD4-DeepLearning-Indice-Parte2-Practica.md).
-3. [Métricas con PyTorch y Keras](03-metricas-evaluacion/002-MetricasPytorchKeras.md).
+1. [Fundamentos: bloques 01-09](01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Indice_Parte_I.md) — ruta canónica con apoyo opcional.
+2. Frameworks, **Keras primero** y PyTorch después: [intro Keras](02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_Keras.md) → [intro PyTorch](02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_PyTorch.md) → [DataLoader](02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_PyTorch_DataLoader.md) → [optimizadores](02-frameworks-deep-learning/frameworks-docs/optimizadores/OPTIMIZADORES_Teorico.md) → [comparativa](02-frameworks-deep-learning/002-Comparativa_Frameworks.md).
+3. [Métricas con PyTorch y Keras](03-metricas-evaluacion/002-MetricasPytorchKeras.md) y [sobreajuste y subajuste](03-metricas-evaluacion/Underfit-Overfit_BiasVariance.md).
 
 Después continúa con los [laboratorios canónicos](../03-practicas/laboratorios/README.md).
 
 ## Nota de limpieza
 
-Los `.html` generados se han eliminado de UD4 cuando existía fuente Markdown equivalente. La referencia activa debe ser Markdown, notebook o código fuente, no HTML derivado. El antiguo `modelado-avanzado-docs/` queda cerrado y archivado en `04-deep-learning/90-archivo/modelado-avanzado-docs/`.
+Los `.html` generados se han eliminado de UD4 cuando existía fuente Markdown equivalente. La referencia activa debe ser Markdown, notebook o código fuente, no HTML derivado. El antiguo `modelado-avanzado-docs/` queda cerrado y no forma parte del material activo de la unidad.

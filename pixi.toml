@@ -68,9 +68,41 @@ lab1-dataset = { cmd = "python -m mi_dataset_peliculas.build_dataset", cwd = "03
 capstone-movies-dataset = { cmd = "python -m mi_dataset_peliculas.build_capstone_dataset" }
 
 # Deep Learning (UD4), sin imponer una variante CUDA al entorno común.
+# Orden didáctico Keras primero, PyTorch después (decisión docente 29/12/2026).
+# conda-forge no publica TensorFlow >=2.16 para Windows: allí se usa la rueda
+# pip de PyPI (igual API en aula). En osx, keras 3 sobre el backend de PyTorch
+# (export KERAS_BACKEND=torch). scikit-learn y matplotlib dan soporte a los
+# datasets tipo playground del Lab 3 y a sus visualizaciones.
 [feature.ud4.dependencies]
 pytorch = ">=2.4,<3"
 torchvision = ">=0.19,<1"
+matplotlib = ">=3.8,<4"
+scikit-learn = ">=1.5,<2"
+
+[feature.ud4.target.linux-64.dependencies]
+tensorflow = ">=2.18,<3"
+
+[feature.ud4.target.linux-64.activation.env]
+# Inmune a ~/.keras/keras.json heredados (p. ej. backend "theano" fosilizado).
+KERAS_BACKEND = "tensorflow"
+
+[feature.ud4.target.win-64.pypi-dependencies]
+tensorflow = ">=2.18,<3"
+
+[feature.ud4.target.win-64.activation.env]
+KERAS_BACKEND = "tensorflow"
+
+[feature.ud4.target.osx-64.pypi-dependencies]
+keras = ">=3.9,<4"
+
+[feature.ud4.target.osx-64.activation.env]
+KERAS_BACKEND = "torch"
+
+[feature.ud4.target.osx-arm64.pypi-dependencies]
+keras = ">=3.9,<4"
+
+[feature.ud4.target.osx-arm64.activation.env]
+KERAS_BACKEND = "torch"
 
 # Marcador para validar posteriormente una variante GPU por plataforma.
 # No se añaden paquetes de hardware aquí: CUDA/ROCm depende del equipo y del SO.

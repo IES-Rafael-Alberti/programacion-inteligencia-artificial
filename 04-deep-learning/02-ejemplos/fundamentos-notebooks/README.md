@@ -4,16 +4,18 @@
 
 | Notebook | Descripción |
 |----------|-------------|
-| `UD4_Fundamentos_Visuales_DeepLearning.ipynb` | Comprensión visual: genera gráficos de escalares/vectores/matrices, transformaciones, etc. Las imágenes se guardan en `../docs/images/` |
+| `UD4_Fundamentos_Visuales_DeepLearning.ipynb` | Comprensión visual: genera gráficos de escalares/vectores/matrices, transformaciones, pérdida y gradiente. Los PNG se guardan en el directorio de ejecución |
 | `gradiente_descendente.ipynb` | Demostración interactiva del gradiente descendente paso a paso |
 
 ## Documentación relacionada
 
-- 📄 **Cap. 03 — Representación Matemática** → [`../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_03_Representacion_Matematica_Datos.md`](../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_03_Representacion_Matematica_Datos.md)
-- 📄 **Cap. 04 — Tensores y Redes como Funciones** → [`../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_04_Operaciones_Tensores_Redes_Como_Funciones.md`](../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_04_Operaciones_Tensores_Redes_Como_Funciones.md)
-- 📄 **Cap. 06 — Derivadas y Gradientes** → [`../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_06_Derivadas_y_Gradientes.md`](../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_06_Derivadas_y_Gradientes.md)
-- 📄 **Cap. 07 — Gradiente Descendente** → [`../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_07_Gradiente_Descendente.md`](../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_07_Gradiente_Descendente.md)
+- 📄 **Bloque 03 — Representación Matemática** → [`../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_03_Representacion_Matematica_Datos.md`](../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_03_Representacion_Matematica_Datos.md)
+- 📄 **Bloque 04 — Tensores y Redes como Funciones** → [`../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_04_Operaciones_Tensores_Redes_Como_Funciones.md`](../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_04_Operaciones_Tensores_Redes_Como_Funciones.md)
+- 📄 **Bloque 06 — Derivadas y Gradientes** → [`../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_06_Derivadas_y_Gradientes.md`](../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_06_Derivadas_y_Gradientes.md)
+- 📄 **Bloque 07 — Gradiente Descendente** → [`../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_07_Gradiente_Descendente.md`](../../01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_07_Gradiente_Descendente.md)
 
 ## Scripts relacionados
 
-Los scripts en `../scripts/generate_images_cap*.py` generan las mismas imágenes de forma independiente (sin Jupyter).
+Los scripts en [`../fundamentos-scripts/`](../fundamentos-scripts/README.md)
+(`generate_images_cap01.py` … `generate_images_cap08.py`) generan las imágenes
+de los bloques de forma independiente, sin Jupyter.

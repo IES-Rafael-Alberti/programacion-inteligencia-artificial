@@ -11,11 +11,11 @@
 
 - 📄 **Introducción a PyTorch** → [`../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_PyTorch.md`](../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_PyTorch.md)
 - 📄 **Dataset y DataLoader en PyTorch** → [`../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_PyTorch_DataLoader.md`](../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_PyTorch_DataLoader.md)
-- 📄 **Comparativa de frameworks** → [`../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/planificacion/UD4-DeepLearning-ComparativaFrameWorks.md`](../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/planificacion/UD4-DeepLearning-ComparativaFrameWorks.md)
+- 📄 **Comparativa de frameworks** → [`../../../../../01-teoria/02-frameworks-deep-learning/002-Comparativa_Frameworks.md`](../../../../../01-teoria/02-frameworks-deep-learning/002-Comparativa_Frameworks.md)
 
 ## Dataset
 
-Los notebooks usan **FashionMNIST** (se descarga automáticamente o está disponible en `../../../data/FashionMNIST/`).
+Los notebooks usan **FashionMNIST** (se descarga automáticamente si hay conexión).
 
 ## Notebooks relacionados en otras carpetas
 

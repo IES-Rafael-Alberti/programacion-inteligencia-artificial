@@ -18,14 +18,16 @@ Antes de la ruta PyTorch, consulta la [guía de orientación a objetos de Python
 2. Realiza los [tres laboratorios canónicos](03-practicas/laboratorios/README.md) en orden.
 3. Consulta la [evaluación](04-evaluacion/README.md) antes de preparar la entrega.
 
-Para la ruta PyTorch local, usa el entorno `ud4` definido en el `pixi.toml` de la raíz:
+Para la parte práctica local usa el entorno `ud4` definido en el `pixi.toml` de la raíz. El orden didáctico es **Keras primero** (el modelo por capas se parece a la teoría) y PyTorch después (forward, backward y bucle explícitos); JAX queda como apéndice:
 
 ```bash
 pixi install --environment ud4
 pixi run --environment ud4 jupyter lab
 ```
 
-TensorFlow Playground se usa en el navegador y no requiere instalación. Keras, JAX y otras variantes son material complementario: usa su receta especializada sólo cuando la actividad o el profesorado la indiquen; no son rutas paralelas por defecto.
+El entorno incluye Keras (TensorFlow), PyTorch, scikit-learn y matplotlib. En Windows, TensorFlow se instala desde PyPI (conda-forge no publica builds modernas para esa plataforma); el uso en el aula es idéntico.
+
+TensorFlow Playground se usa en el navegador y no requiere instalación. Fashion-MNIST se descarga automáticamente al ejecutar los notebooks; para trabajar sin red, el profesorado puede preparar la caché de Keras con [`02-ejemplos/frameworks/preparar_cache_keras.py`](02-ejemplos/frameworks/preparar_cache_keras.py) a partir de los ficheros comprimidos locales (no incluidos en el ZIP de ejemplos).
 
 ## Materiales incluidos
 
@@ -34,7 +36,6 @@ TensorFlow Playground se usa en el navegador y no requiere instalación. Keras, 
 - **Prácticas (`03-practicas/`)**: laboratorios de TensorFlow Playground, backpropagation y transición de conceptos a código real, además de proyectos opcionales documentados por separado.
 - **Evaluación (`04-evaluacion/`)**: rúbricas, checklist y cuestionario GIFT consolidados para la frontera actual de UD4.
 - **Recursos (`05-recursos/`)**: datos y entornos asociados a modelado y frameworks de deep learning.
-- **Archivo (`90-archivo/`)**: material histórico o no activo.
 
 ## Prácticas asociadas
 

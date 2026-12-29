@@ -12,11 +12,11 @@ JAX se trata como **apéndice** en esta unidad: muestra cómo se ve la misma red
 ## Documentación relacionada
 
 - 📄 **Introducción a JAX** → [`../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_JAX.md`](../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/introduccion/UD4_Intro_JAX.md)
-- 📄 **Comparativa de frameworks** → [`../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/planificacion/UD4-DeepLearning-ComparativaFrameWorks.md`](../../../../../01-teoria/02-frameworks-deep-learning/frameworks-docs/planificacion/UD4-DeepLearning-ComparativaFrameWorks.md)
+- 📄 **Comparativa de frameworks** → [`../../../../../01-teoria/02-frameworks-deep-learning/002-Comparativa_Frameworks.md`](../../../../../01-teoria/02-frameworks-deep-learning/002-Comparativa_Frameworks.md)
 
 ## Dataset
 
-Los notebooks usan **FashionMNIST** (se descarga automáticamente o está disponible en `../../../data/FashionMNIST/`).
+Los notebooks usan **FashionMNIST** (se descarga automáticamente si hay conexión).
 
 ## Notebooks relacionados en otras carpetas
 
