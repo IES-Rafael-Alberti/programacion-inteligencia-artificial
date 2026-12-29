@@ -1,8 +1,8 @@
 {
   "02-tratamiento-datos/03-practicas/ejercicios_seleccionados/generar_todos.py": {
-    "mtime": 1793228026.173271,
-    "seen": 1798237661.3073335,
-    "ast_hash": "1140ed9adb6f962b4a0428ecb8b0676a",
+    "mtime": 1798558832.7722416,
+    "seen": 1798567280.5909193,
+    "ast_hash": "d2de1abf3552b35bafc3b038d96ac348",
     "semantic_hash": ""
   },
   "02-tratamiento-datos/05-recursos/grafica3D.py": {
@@ -54,10 +54,10 @@
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "03-machine-learning/03-practicas/laboratorios/Lab1/mi_dataset_peliculas/src/mi_dataset_peliculas/build_capstone_dataset.py": {
-    "mtime": 1785521813.628966,
-    "seen": 1787097079.2510653,
-    "ast_hash": "5230d760eb05288faa3145f4bcdfcd75",
-    "semantic_hash": "5230d760eb05288faa3145f4bcdfcd75"
+    "mtime": 1798466896.6938035,
+    "seen": 1798467148.305173,
+    "ast_hash": "456823bfe258972775fdc7c1f25c0e46",
+    "semantic_hash": ""
   },
   "03-machine-learning/03-practicas/laboratorios/Lab1/mi_dataset_peliculas/src/mi_dataset_peliculas/build_dataset.py": {
     "mtime": 1785521307.0529504,
@@ -96,22 +96,16 @@
     "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "03-machine-learning/03-practicas/laboratorios/Lab1/mi_dataset_peliculas/tests/test_capstone_dataset.py": {
-    "mtime": 1785521855.8349674,
-    "seen": 1798237661.30738,
-    "ast_hash": "caa58aff4236fa93985e84c6ed6047d1",
-    "semantic_hash": "caa58aff4236fa93985e84c6ed6047d1"
+    "mtime": 1798466901.980794,
+    "seen": 1798467148.3051898,
+    "ast_hash": "e28524a13213e568ed40b26f0c7191d3",
+    "semantic_hash": ""
   },
   "03-machine-learning/03-practicas/laboratorios/Lab1/mi_dataset_peliculas/tests/test_lab1_dataset.py": {
     "mtime": 1785521239.9279482,
     "seen": 1798237661.3073819,
     "ast_hash": "445da82e96322cfe74f19dfe355ed02e",
     "semantic_hash": "445da82e96322cfe74f19dfe355ed02e"
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/Practica_Peliculas_OK/movies.manifest.json": {
-    "mtime": 1785512022.9119844,
-    "seen": 1798237661.3073838,
-    "ast_hash": "af485ee8222fa38ff8ac55bfc867e17b",
-    "semantic_hash": "af485ee8222fa38ff8ac55bfc867e17b"
   },
   "04-deep-learning/02-ejemplos/fundamentos-scripts/backpropagation.py": {
     "mtime": 1782255189.7184951,
@@ -173,23 +167,11 @@
     "ast_hash": "7bf74da446ca847c51b2a47a6b7d8fe7",
     "semantic_hash": "7bf74da446ca847c51b2a47a6b7d8fe7"
   },
-  "04-deep-learning/02-ejemplos/modelado-avanzado-ejemplos/fashion-mnist-flask/fashion-mnist/application.py": {
-    "mtime": 1782255189.7229476,
-    "seen": 1798237661.3074255,
-    "ast_hash": "eefe6784623bb3aaa888c03846715b38",
-    "semantic_hash": "eefe6784623bb3aaa888c03846715b38"
-  },
-  "04-deep-learning/02-ejemplos/modelado-avanzado-ejemplos/fashion-mnist-flask/fashion-mnist/train.py": {
-    "mtime": 1782255189.8954444,
-    "seen": 1798237661.3074343,
-    "ast_hash": "d7fe1b44a5e4120b020d45ca09a5147b",
-    "semantic_hash": "d7fe1b44a5e4120b020d45ca09a5147b"
-  },
   "04-deep-learning/03-practicas/laboratorios/Laboratorio2/backPropScratch.py": {
-    "mtime": 1782255190.876942,
-    "seen": 1798237661.3074358,
-    "ast_hash": "55a988643462b6b8f3292be3c5796f4c",
-    "semantic_hash": "55a988643462b6b8f3292be3c5796f4c"
+    "mtime": 1798566801.1006832,
+    "seen": 1798567280.5911164,
+    "ast_hash": "54e7305230369e568bad582d7e535250",
+    "semantic_hash": ""
   },
   "04-deep-learning/03-practicas/laboratorios/Laboratorio2/backpropagationRNAscratch.py": {
     "mtime": 1782255190.876439,
@@ -1008,10 +990,10 @@
     "semantic_hash": ""
   },
   "03-machine-learning/01-teoria/05a-marco-crisp-dm.md": {
-    "mtime": 1785151128.328567,
-    "seen": 1787097079.2512722,
-    "ast_hash": "095f37013d3ad8c4f74f4840cf9b89bd",
-    "semantic_hash": "095f37013d3ad8c4f74f4840cf9b89bd"
+    "mtime": 1798466914.7837706,
+    "seen": 1798467148.3057706,
+    "ast_hash": "96f573ca16392813d243a70256004f30",
+    "semantic_hash": ""
   },
   "03-machine-learning/01-teoria/06-guia-creacion-datasets-propios.md": {
     "mtime": 1794856276.222989,
@@ -1200,58 +1182,10 @@
     "semantic_hash": "a8ab05b851537f5647f71b60a1aad2f5"
   },
   "03-machine-learning/03-practicas/midterm-capstone/Peliculas/00-CapstonePeliculas.md": {
-    "mtime": 1797466085.6197698,
-    "seen": 1798237661.3079677,
-    "ast_hash": "2ce0496b11508cd029389ff41b2bcdff",
+    "mtime": 1798466846.9058943,
+    "seen": 1798467148.3058684,
+    "ast_hash": "07e2800d59e038c158a16eac53eb96f5",
     "semantic_hash": ""
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/DefensaOralPeliculas-Chuleta.md": {
-    "mtime": 1782255139.1971335,
-    "seen": 1798237661.3079693,
-    "ast_hash": "3f5dba765d9bb1fa48f4ef2a6a41625f",
-    "semantic_hash": "3f5dba765d9bb1fa48f4ef2a6a41625f"
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/DefensaOralPeliculas.md": {
-    "mtime": 1782255139.1974893,
-    "seen": 1798237661.3079708,
-    "ast_hash": "a770cf734deeea7cd74f5fbaf3648ff9",
-    "semantic_hash": "a770cf734deeea7cd74f5fbaf3648ff9"
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/Practica_Peliculas_OK/DATASET_CONTRACT.md": {
-    "mtime": 1785521845.8964908,
-    "seen": 1798237661.3079727,
-    "ast_hash": "0e32959bf7622314213f5afe53b0caf9",
-    "semantic_hash": "0e32959bf7622314213f5afe53b0caf9"
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/Practica_Peliculas_OK/docs/01-P1_EDA_Peliculas.md": {
-    "mtime": 1785502190.4144065,
-    "seen": 1798237661.307974,
-    "ast_hash": "2cf62b4bdf7f6f751114340f2958e476",
-    "semantic_hash": "2cf62b4bdf7f6f751114340f2958e476"
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/Practica_Peliculas_OK/docs/02-P2_Modelado_PyCaret_Peliculas.md": {
-    "mtime": 1785502190.4146967,
-    "seen": 1798237661.3079758,
-    "ast_hash": "29f1d7edd5a67a201c10d880eacf9d40",
-    "semantic_hash": "29f1d7edd5a67a201c10d880eacf9d40"
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/Practica_Peliculas_OK/docs/03-P3_Modelo_Final_Peliculas.md": {
-    "mtime": 1785502190.4148984,
-    "seen": 1798237661.3079774,
-    "ast_hash": "89c7a5518936a16aaa3d8d924f68336d",
-    "semantic_hash": "89c7a5518936a16aaa3d8d924f68336d"
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/Practica_Peliculas_OK/docs/04-ANEXO_GPU_RAPIDS.md": {
-    "mtime": 1782255139.200079,
-    "seen": 1798237661.307979,
-    "ast_hash": "b9b6b9a7486e50e9e9b866656465c9c7",
-    "semantic_hash": "b9b6b9a7486e50e9e9b866656465c9c7"
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/Practica_Peliculas_OK/docs/05-Plantilla_Entrega_tipo_SBD.md": {
-    "mtime": 1782255139.2004695,
-    "seen": 1798237661.3079805,
-    "ast_hash": "e7a622bc338c0d56e5e656dec2103669",
-    "semantic_hash": "e7a622bc338c0d56e5e656dec2103669"
   },
   "03-machine-learning/03-practicas/tarea07/00-Tarea-Eda-DataPrep-Clasif.md": {
     "mtime": 1782255139.2040284,
@@ -1266,9 +1200,9 @@
     "semantic_hash": "9bee4ec0bc71a5503cfd9a00e32499e3"
   },
   "03-machine-learning/04-evaluacion/README.md": {
-    "mtime": 1795378624.3489237,
-    "seen": 1798237661.3080153,
-    "ast_hash": "41deb8c9864f95c266c724a23e937317",
+    "mtime": 1798466896.6928036,
+    "seen": 1798467148.305913,
+    "ast_hash": "6c518ea794f6c9df093918e3dbebfb54",
     "semantic_hash": ""
   },
   "03-machine-learning/04-evaluacion/RubricaPeliculas.md": {
@@ -1278,10 +1212,10 @@
     "semantic_hash": "60743e6720b195bee14273b34325ce3f"
   },
   "03-machine-learning/04-evaluacion/checklist-entrega.md": {
-    "mtime": 1785151127.847567,
-    "seen": 1787097079.2513244,
-    "ast_hash": "831f53dcb12669ec6e92196a81fbc9df",
-    "semantic_hash": "831f53dcb12669ec6e92196a81fbc9df"
+    "mtime": 1798466896.6928036,
+    "seen": 1798467148.305916,
+    "ast_hash": "51bfb06ec52118634b47ed47f3911484",
+    "semantic_hash": ""
   },
   "03-machine-learning/04-evaluacion/rubrica_datasets_peliculas.md": {
     "mtime": 1798237532.4187324,
@@ -1290,9 +1224,9 @@
     "semantic_hash": ""
   },
   "03-machine-learning/README.md": {
-    "mtime": 1795394280.1292932,
-    "seen": 1798237661.3080714,
-    "ast_hash": "81d807dc54daa126cd3946f823c4d611",
+    "mtime": 1798466896.6928036,
+    "seen": 1798467148.3059742,
+    "ast_hash": "73fa42e98a48bb43b42329508c56f357",
     "semantic_hash": ""
   },
   "04-deep-learning/00-decisiones-reorganizacion.md": {
@@ -1320,94 +1254,16 @@
     "semantic_hash": "30ecb11957dfcee73542e875b6bb5e32"
   },
   "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/GLOSARIO_UD4.md": {
-    "mtime": 1782255139.3340719,
-    "seen": 1798237661.3080797,
-    "ast_hash": "12c805700fe70957fef3a3f4cd69fff1",
-    "semantic_hash": "12c805700fe70957fef3a3f4cd69fff1"
+    "mtime": 1798556017.3677301,
+    "seen": 1798558077.8225303,
+    "ast_hash": "e1efce5206a9c7f9ed2a6f806fb9b67e",
+    "semantic_hash": ""
   },
   "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/PreguntasRespuestas-BckProp-GradDesc.md": {
     "mtime": 1782255139.425326,
     "seen": 1787097079.2513335,
     "ast_hash": "fa62a4230ee739f39188bb5d06752aa9",
     "semantic_hash": "fa62a4230ee739f39188bb5d06752aa9"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4-DeepLearning-Indice-Parte1-Teoria.md": {
-    "mtime": 1782255139.4257603,
-    "seen": 1798237661.308083,
-    "ast_hash": "d67fdf6a88d4cf124a80f51e744e9e32",
-    "semantic_hash": "d67fdf6a88d4cf124a80f51e744e9e32"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_01_Introduccion_Redes_Neuronales.md": {
-    "mtime": 1785535847.2288294,
-    "seen": 1798237661.308085,
-    "ast_hash": "53aea23f89074e2b236f185eb9fbfc0d",
-    "semantic_hash": "53aea23f89074e2b236f185eb9fbfc0d"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_01_Introduccion_Redes_Neuronales_Alternativa.md": {
-    "mtime": 1783021412.4632885,
-    "seen": 1798237661.3080866,
-    "ast_hash": "ab56d9e12c1710a822e67c3a589ea472",
-    "semantic_hash": "ab56d9e12c1710a822e67c3a589ea472"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_02_Redes_Neuronales_Artificiales.md": {
-    "mtime": 1785535847.2283328,
-    "seen": 1798237661.308088,
-    "ast_hash": "02245f5a10e1e41632658a2e7ba1e275",
-    "semantic_hash": "02245f5a10e1e41632658a2e7ba1e275"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_03_Representacion_Matematica_Datos.md": {
-    "mtime": 1783021412.599139,
-    "seen": 1798237661.3080895,
-    "ast_hash": "648d6ae2c390d76b39babcbceec2ab6d",
-    "semantic_hash": "648d6ae2c390d76b39babcbceec2ab6d"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_04_Operaciones_Tensores_Redes_Como_Funciones.md": {
-    "mtime": 1783021412.449015,
-    "seen": 1798237661.3080912,
-    "ast_hash": "0dbe16050a5461f41f9c655ed4c14c7a",
-    "semantic_hash": "0dbe16050a5461f41f9c655ed4c14c7a"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_05_Activacion_y_Funcion_de_Perdida.md": {
-    "mtime": 1785535847.2338567,
-    "seen": 1798237661.3080926,
-    "ast_hash": "8a382b4ba745e6433076e4924041b331",
-    "semantic_hash": "8a382b4ba745e6433076e4924041b331"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_05_Activacion_y_Funcion_de_Perdida_Alternativa.md": {
-    "mtime": 1783021412.4762204,
-    "seen": 1798237661.3080943,
-    "ast_hash": "44e6f4e48f9c07b2f76fa9d152abe320",
-    "semantic_hash": "44e6f4e48f9c07b2f76fa9d152abe320"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_06_Derivadas_y_Gradientes.md": {
-    "mtime": 1783021412.5311456,
-    "seen": 1798237661.3080957,
-    "ast_hash": "723d96ec085bc2502e5c269ea2058eaf",
-    "semantic_hash": "723d96ec085bc2502e5c269ea2058eaf"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_07_Gradiente_Descendente.md": {
-    "mtime": 1785535847.2344697,
-    "seen": 1798237661.3080974,
-    "ast_hash": "276dae32c50ae704148ae882ead21cf5",
-    "semantic_hash": "276dae32c50ae704148ae882ead21cf5"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_08_Backpropagation-Complem-I.md": {
-    "mtime": 1783021412.5094516,
-    "seen": 1798237661.3080986,
-    "ast_hash": "9d7ff622a65e2f0c64f7c035a9ddbc0a",
-    "semantic_hash": "9d7ff622a65e2f0c64f7c035a9ddbc0a"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_08_Backpropagation-Complem-II.md": {
-    "mtime": 1783021412.4409466,
-    "seen": 1798237661.3081,
-    "ast_hash": "fa7230948022cf9c6bf43c8b6b525baa",
-    "semantic_hash": "fa7230948022cf9c6bf43c8b6b525baa"
-  },
-  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Capitulo_08_Backpropagation.md": {
-    "mtime": 1785535847.2341359,
-    "seen": 1798237661.3081017,
-    "ast_hash": "fd664e282b9da1d9df5a07927033313a",
-    "semantic_hash": "fd664e282b9da1d9df5a07927033313a"
   },
   "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_LaRecetaDeBackpropagation.md": {
     "mtime": 1782255139.5082238,
@@ -1511,24 +1367,6 @@
     "ast_hash": "e11518d302195e39ba278921961199dd",
     "semantic_hash": "e11518d302195e39ba278921961199dd"
   },
-  "04-deep-learning/01-teoria/02-frameworks-deep-learning/frameworks-docs/planificacion/UD4-DeepLearning-ComparativaFrameWorks.md": {
-    "mtime": 1785535847.2186482,
-    "seen": 1798237661.3081298,
-    "ast_hash": "ce3144bc9874cdb0e52207979a211405",
-    "semantic_hash": "ce3144bc9874cdb0e52207979a211405"
-  },
-  "04-deep-learning/01-teoria/02-frameworks-deep-learning/frameworks-docs/planificacion/UD4-DeepLearning-Indice-Parte2-Practica.md": {
-    "mtime": 1782255139.3303313,
-    "seen": 1798237661.3081312,
-    "ast_hash": "50242cbbf53933baec97d07c6e62d2a5",
-    "semantic_hash": "50242cbbf53933baec97d07c6e62d2a5"
-  },
-  "04-deep-learning/01-teoria/02-frameworks-deep-learning/frameworks-docs/planificacion/UD4-DeepLearning-Practica-QueHaremos.md": {
-    "mtime": 1782255139.3307226,
-    "seen": 1798237661.308133,
-    "ast_hash": "7f43a72b2a9f775a20f360facbccbe14",
-    "semantic_hash": "7f43a72b2a9f775a20f360facbccbe14"
-  },
   "04-deep-learning/01-teoria/02-frameworks-deep-learning/tensorflow-avanzado/TensorFlow_BajoNivel.md": {
     "mtime": 1782255139.5163589,
     "seen": 1798237661.3081343,
@@ -1566,22 +1404,16 @@
     "semantic_hash": "b943df55be64f8be0871c134bde016bd"
   },
   "04-deep-learning/01-teoria/README.md": {
-    "mtime": 1785535829.6935558,
-    "seen": 1798237661.3081443,
-    "ast_hash": "579023848cfd090167eee6b99c618fc7",
-    "semantic_hash": "579023848cfd090167eee6b99c618fc7"
+    "mtime": 1798556084.014521,
+    "seen": 1798558077.8225994,
+    "ast_hash": "11ca318d993cb4be4a19bcd8ab108e47",
+    "semantic_hash": ""
   },
   "04-deep-learning/02-ejemplos/frameworks/README.md": {
-    "mtime": 1785535830.029556,
-    "seen": 1798237661.308146,
-    "ast_hash": "c9d75e9d9ea6e11816e027b49c54333e",
-    "semantic_hash": "c9d75e9d9ea6e11816e027b49c54333e"
-  },
-  "04-deep-learning/02-ejemplos/frameworks/actividades/rubrica_lightning_mnist.md": {
-    "mtime": 1782255189.4075596,
-    "seen": 1798237661.3081477,
-    "ast_hash": "91ad80f64ab269cfcfebf6fcdf1c50f3",
-    "semantic_hash": "91ad80f64ab269cfcfebf6fcdf1c50f3"
+    "mtime": 1798569136.1290498,
+    "seen": 1798570396.4831972,
+    "ast_hash": "ac98c6c815985ba94eb4fc450c50ccdc",
+    "semantic_hash": ""
   },
   "04-deep-learning/02-ejemplos/frameworks/notebooks/optimizadores/jax/README.md": {
     "mtime": 1785535847.2398543,
@@ -1602,22 +1434,22 @@
     "semantic_hash": "5cefca5e533e9cc28a22036d09cfa170"
   },
   "04-deep-learning/02-ejemplos/frameworks/notebooks/redes-neuronales/jax/README.md": {
-    "mtime": 1785535847.2392352,
-    "seen": 1798237661.308154,
-    "ast_hash": "683d877e3139a06fc6557a550d104181",
-    "semantic_hash": "683d877e3139a06fc6557a550d104181"
+    "mtime": 1798569136.1297479,
+    "seen": 1798570396.4832053,
+    "ast_hash": "793ced6fe1961c57e2f85a574d83fe26",
+    "semantic_hash": ""
   },
   "04-deep-learning/02-ejemplos/frameworks/notebooks/redes-neuronales/keras/README.md": {
-    "mtime": 1785535847.2354944,
-    "seen": 1798237661.3081555,
-    "ast_hash": "24bbc72feeb74c49f3ae0df94f0e00af",
-    "semantic_hash": "24bbc72feeb74c49f3ae0df94f0e00af"
+    "mtime": 1798569136.129358,
+    "seen": 1798570396.4832072,
+    "ast_hash": "fd73e729df342b84655c26bde6158152",
+    "semantic_hash": ""
   },
   "04-deep-learning/02-ejemplos/frameworks/notebooks/redes-neuronales/pytorch/README.md": {
-    "mtime": 1785535847.2356894,
-    "seen": 1798237661.3081572,
-    "ast_hash": "cc178b15ff4d82a289a2a83172a1a53b",
-    "semantic_hash": "cc178b15ff4d82a289a2a83172a1a53b"
+    "mtime": 1798569136.12956,
+    "seen": 1798570396.483209,
+    "ast_hash": "d8de848ef2afe0afba1e1e099c6741dc",
+    "semantic_hash": ""
   },
   "04-deep-learning/02-ejemplos/frameworks/requirements.txt": {
     "mtime": 1782255189.697789,
@@ -1626,34 +1458,16 @@
     "semantic_hash": "e79cb57ae1d9f87868866dd99c79c8cd"
   },
   "04-deep-learning/02-ejemplos/fundamentos-notebooks/README.md": {
-    "mtime": 1785535847.2402878,
-    "seen": 1798237661.3081603,
-    "ast_hash": "f9fc3a018f655c47f78cc5a547dc9cbc",
-    "semantic_hash": "f9fc3a018f655c47f78cc5a547dc9cbc"
+    "mtime": 1798556228.6815019,
+    "seen": 1798558077.822617,
+    "ast_hash": "1c617c6238130a65732ddd84ff05ebb4",
+    "semantic_hash": ""
   },
   "04-deep-learning/02-ejemplos/fundamentos-scripts/README.md": {
-    "mtime": 1785535847.2405086,
-    "seen": 1798237661.3081617,
-    "ast_hash": "79cb59d2d0c6c167756e4fce002c39c5",
-    "semantic_hash": "79cb59d2d0c6c167756e4fce002c39c5"
-  },
-  "04-deep-learning/02-ejemplos/modelado-avanzado-ejemplos/fashion-mnist-flask/README.txt": {
-    "mtime": 1782255189.8958213,
-    "seen": 1798237661.308164,
-    "ast_hash": "30585d365defb3fef7d505dbad1c557c",
-    "semantic_hash": "30585d365defb3fef7d505dbad1c557c"
-  },
-  "04-deep-learning/02-ejemplos/modelado-avanzado-ejemplos/fashion-mnist-flask/fashion-mnist/README.txt": {
-    "mtime": 1782255189.894688,
-    "seen": 1798237661.3081653,
-    "ast_hash": "88b81989b18d2966bd9504bb865fb0b4",
-    "semantic_hash": "88b81989b18d2966bd9504bb865fb0b4"
-  },
-  "04-deep-learning/02-ejemplos/modelado-avanzado-ejemplos/fashion-mnist-flask/fashion-mnist/requirements.txt": {
-    "mtime": 1782255189.8950658,
-    "seen": 1798237661.308167,
-    "ast_hash": "34115ea6bcb7276edb00e1832297d019",
-    "semantic_hash": "34115ea6bcb7276edb00e1832297d019"
+    "mtime": 1798556107.3955178,
+    "seen": 1798558077.822619,
+    "ast_hash": "fe3a777124bf75002634bcbfdd9a681b",
+    "semantic_hash": ""
   },
   "04-deep-learning/03-practicas/laboratorios/Laboratorio1/TensorFlowPlayGround-Rubrica.md": {
     "mtime": 1782255190.8691595,
@@ -1692,16 +1506,16 @@
     "semantic_hash": "704048fda14fb09c2f23dd838754fb76"
   },
   "04-deep-learning/03-practicas/laboratorios/Laboratorio3/DePlayground_a_CodigoReal.md": {
-    "mtime": 1782255190.880064,
-    "seen": 1798237661.3081777,
-    "ast_hash": "cddbf4d950e394d525a4b01b30ca419b",
-    "semantic_hash": "cddbf4d950e394d525a4b01b30ca419b"
+    "mtime": 1798556313.2874908,
+    "seen": 1798558077.8226368,
+    "ast_hash": "1ffb039564bbc06218b624f5d856f8a5",
+    "semantic_hash": ""
   },
   "04-deep-learning/03-practicas/laboratorios/README.md": {
-    "mtime": 1785566956.314192,
-    "seen": 1798237661.3081794,
-    "ast_hash": "ba91cdf3eea6dc8c379002e8e833aa47",
-    "semantic_hash": "ba91cdf3eea6dc8c379002e8e833aa47"
+    "mtime": 1798567006.2736025,
+    "seen": 1798567280.5925536,
+    "ast_hash": "4f5798a0228fcf475b22c3ccfceaf857",
+    "semantic_hash": ""
   },
   "04-deep-learning/03-practicas/modelado-proyectos/boston-housing/README.md": {
     "mtime": 1783291260.5326166,
@@ -1740,10 +1554,10 @@
     "semantic_hash": "d4bed04b284453c539e0480d0f82a10d"
   },
   "04-deep-learning/04-evaluacion/README.md": {
-    "mtime": 1783355008.8422725,
-    "seen": 1798237661.30819,
-    "ast_hash": "684ce07742f223162b76b3a80100aa5a",
-    "semantic_hash": "684ce07742f223162b76b3a80100aa5a"
+    "mtime": 1798566845.4416656,
+    "seen": 1798567280.5925903,
+    "ast_hash": "0b65a8503c9dea81a4523cc75e035c31",
+    "semantic_hash": ""
   },
   "04-deep-learning/04-evaluacion/checklist-entrega.md": {
     "mtime": 1783175051.7450082,
@@ -1830,9 +1644,9 @@
     "semantic_hash": "d0e4abad360e8543a6a4f3d55e0b2823"
   },
   "04-deep-learning/README.md": {
-    "mtime": 1791224062.2105272,
-    "seen": 1798237661.3082142,
-    "ast_hash": "626b0e8c50dd34771616f9d9f5287068",
+    "mtime": 1798569136.1299694,
+    "seen": 1798570396.4832847,
+    "ast_hash": "30199a3ef1d36342a4eed080225468d4",
     "semantic_hash": ""
   },
   "05-cloud-mlops/01-teoria/01-feature-store.md": {
@@ -3546,9 +3360,9 @@
     "semantic_hash": ""
   },
   "00-planificaci\u00f3n/CONFIGURACION_CALIFICADOR_MOODLE_2026_2027.md": {
-    "mtime": 1792965853.7378566,
-    "seen": 1798237661.3076553,
-    "ast_hash": "a9f6c4afe12786bf6b84e742762daab7",
+    "mtime": 1798566895.656646,
+    "seen": 1798567280.5915017,
+    "ast_hash": "1dae9e36a6c8f430f77a335e1246e9f7",
     "semantic_hash": ""
   },
   "00-planificaci\u00f3n/CONFIGURACION_DIAGNOSTICO_INICIAL_PIA_2026_2027.md": {
@@ -3768,9 +3582,9 @@
     "semantic_hash": ""
   },
   "ESTADO_ACTUAL_Y_PENDIENTES.md": {
-    "mtime": 1798237552.0717292,
-    "seen": 1798237661.3086174,
-    "ast_hash": "c1d0d736e31961a9c423bd2caf974973",
+    "mtime": 1798570069.5488658,
+    "seen": 1798570396.4837453,
+    "ast_hash": "5a84143d05d449a672499f3f3515d060",
     "semantic_hash": ""
   },
   "ESTRATEGIA_REPOSITORIOS.md": {
@@ -4170,9 +3984,9 @@
     "semantic_hash": ""
   },
   "HORIZONTE.md": {
-    "mtime": 1797985554.548681,
-    "seen": 1798237661.3086205,
-    "ast_hash": "8d31f7ab07c10235086e4af4a2a71a11",
+    "mtime": 1798548714.0394785,
+    "seen": 1798558077.8231647,
+    "ast_hash": "c045050b15438928d729a279d40896dd",
     "semantic_hash": ""
   },
   "03-machine-learning/99-profesor/07-GUION_METRICAS_E_INGENIERIA_VUELOS.md": {
@@ -4421,24 +4235,6 @@
     "ast_hash": "9c214ca58934713926f4e40a9a315b7d",
     "semantic_hash": ""
   },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/capstone_peliculas.md": {
-    "mtime": 1797466085.6207063,
-    "seen": 1798237661.307982,
-    "ast_hash": "c5a8fa152654438c8f7855500dd4e208",
-    "semantic_hash": ""
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/entregable_capstone_peliculas.md": {
-    "mtime": 1797466085.6209266,
-    "seen": 1798237661.3079839,
-    "ast_hash": "6c8aa01599065d635c76423ac1dd724e",
-    "semantic_hash": ""
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/rubrica_capstone_peliculas.md": {
-    "mtime": 1797466085.6211293,
-    "seen": 1798237661.3079991,
-    "ast_hash": "f6a3fe96f2e04933a4db129422a08e17",
-    "semantic_hash": ""
-  },
   "03-machine-learning/03-practicas/seleccion-vs-pca-wine/entregable_seleccion_vs_pca_wine.md": {
     "mtime": 1797466085.6213522,
     "seen": 1798237661.3080008,
@@ -4458,9 +4254,9 @@
     "semantic_hash": ""
   },
   "03-machine-learning/03-practicas/taller-ia-tickets/ACTIVIDAD.md": {
-    "mtime": 1797812263.853308,
-    "seen": 1798237661.3080053,
-    "ast_hash": "4a76811948fd232deb62d5105aa10ea2",
+    "mtime": 1798240871.1304624,
+    "seen": 1798467148.3059015,
+    "ast_hash": "b4cf1a0eb6b71babca3225277feb93da",
     "semantic_hash": ""
   },
   "03-machine-learning/05-recursos/guia_instalacion_cuda.md": {
@@ -4475,16 +4271,10 @@
     "ast_hash": "f7b1cb5f99320a6c484e2443fa408eae",
     "semantic_hash": ""
   },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/lista-provisional-capstone-peliculas.md": {
-    "mtime": 1797898479.3280602,
-    "seen": 1798237661.3079858,
-    "ast_hash": "f41fbb5867178b6717b887fe59e7dab4",
-    "semantic_hash": ""
-  },
   "03-machine-learning/99-profesor/20-GUION_PILOTO_IA_TICKETS.md": {
-    "mtime": 1797812276.682304,
-    "seen": 1798237661.308053,
-    "ast_hash": "86b688dcf754715fde6c8b6123e68c7a",
+    "mtime": 1798240907.9148786,
+    "seen": 1798467148.3059561,
+    "ast_hash": "b68669e7fd2d09b613e9f02ec6a84df6",
     "semantic_hash": ""
   },
   "03-machine-learning/99-profesor/kit-movielens-aula/ensayo_movielens.py": {
@@ -4524,9 +4314,9 @@
     "semantic_hash": ""
   },
   "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/README.md": {
-    "mtime": 1798204393.1030343,
-    "seen": 1798237661.307989,
-    "ast_hash": "f7a05669af8f23c6bf60bee94bd10c13",
+    "mtime": 1798465419.2415202,
+    "seen": 1798467148.3058722,
+    "ast_hash": "00257c82dee403cf3e1592693335b7c0",
     "semantic_hash": ""
   },
   "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/docs/protocolo.md": {
@@ -4539,12 +4329,6 @@
     "mtime": 1798204381.3220377,
     "seen": 1798237661.3079958,
     "ast_hash": "8d6bb556d4604b525f775f6dfdda3165",
-    "semantic_hash": ""
-  },
-  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/recorrido-propuesto-capstone.md": {
-    "mtime": 1797898479.3335626,
-    "seen": 1798237661.3079977,
-    "ast_hash": "430c5f6bf7312693f35eaabce7e0d152",
     "semantic_hash": ""
   },
   "03-machine-learning/99-profesor/kit-movielens-aula/REFERENCIA-LINUX.json": {
@@ -4572,9 +4356,9 @@
     "semantic_hash": ""
   },
   "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/ProyectoIntegrador_AnalisisValoracionesPeliculas.md": {
-    "mtime": 1798206003.0819309,
-    "seen": 1798237661.3079875,
-    "ast_hash": "899ffa6c894374e399c93bb9018eb874",
+    "mtime": 1798472754.2693777,
+    "seen": 1798558077.8224106,
+    "ast_hash": "99545bf6816ac8cdb06c403bbd7c2547",
     "semantic_hash": ""
   },
   "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/docs/ampliacion-clasificacion.md": {
@@ -4596,15 +4380,219 @@
     "semantic_hash": ""
   },
   "03-machine-learning/99-profesor/RELEVO-CAPSTONE-PELICULAS.md": {
-    "mtime": 1798204474.8050108,
-    "seen": 1798237661.3080575,
-    "ast_hash": "6625110617dd4f0e11b113a5125a3460",
+    "mtime": 1798473502.3817692,
+    "seen": 1798558077.8225086,
+    "ast_hash": "5d030d7c39beac8470c3643194e56c7d",
     "semantic_hash": ""
   },
   "03-machine-learning/99-profesor/REVISION-COMPANERO-CAPSTONE-PELICULAS.md": {
     "mtime": 1798206012.8679287,
     "seen": 1798237661.3080592,
     "ast_hash": "df5d0f71075b0d7ce88689520e33ee20",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/capstoneReescrito/ProyectoIntegrador_AnalisisValoracionesPeliculas.md": {
+    "mtime": 1798464627.5209372,
+    "seen": 1798467148.3058414,
+    "ast_hash": "52f83a1440559259cfb6c0ab3bc10aae",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/docs/analisis.md": {
+    "mtime": 1798464866.069209,
+    "seen": 1798467148.3058774,
+    "ast_hash": "327e564d9b8d906fc669ad974b6e87d1",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/docs/evaluacion.md": {
+    "mtime": 1798466801.4349773,
+    "seen": 1798467148.3058794,
+    "ast_hash": "de84a989f569eb1f46aa7d80dff45ade",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/docs/individual/plantilla.md": {
+    "mtime": 1798465419.2415202,
+    "seen": 1798467148.3058805,
+    "ast_hash": "cbf67e19f87422fbedab63a8730773f3",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/docs/modelado.md": {
+    "mtime": 1798464866.0703344,
+    "seen": 1798467148.3058817,
+    "ast_hash": "84c2187512ce63763d3f8156cb7db6e1",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/docs/preparacion.md": {
+    "mtime": 1798464866.0701573,
+    "seen": 1798467148.3058834,
+    "ast_hash": "0a372b5768588c38b46cdb1cacb4cf36",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/docs/uso-ia.md": {
+    "mtime": 1798465486.9903133,
+    "seen": 1798467148.3058894,
+    "ast_hash": "9e833bf9e290a14b596f312dec7c3e47",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/notebooks/README.md": {
+    "mtime": 1798465486.9903133,
+    "seen": 1798467148.3058908,
+    "ast_hash": "13a0d0235182e7665687d9fde1677574",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/requirements.txt": {
+    "mtime": 1798465419.2405202,
+    "seen": 1798467148.3058925,
+    "ast_hash": "ab3a9c6aadc3103721903e5494b95e06",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/03-practicas/midterm-capstone/Peliculas/plantilla-capstone/src/README.md": {
+    "mtime": 1798464866.068209,
+    "seen": 1798467148.3058937,
+    "ast_hash": "f83faecff1a33900abb0de515649d1be",
+    "semantic_hash": ""
+  },
+  "03-machine-learning/99-profesor/FAQ_CLUSTERING_PCA.md": {
+    "mtime": 1798237538.7307312,
+    "seen": 1798467148.3059576,
+    "ast_hash": "a4defd7914a0c39fc4cd176102689915",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_01_Introduccion_Redes_Neuronales.md": {
+    "mtime": 1798556161.4845107,
+    "seen": 1798558077.8225343,
+    "ast_hash": "7f5ec4e73f3649cbfe00b084644b1c71",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_01_Introduccion_Redes_Neuronales_Alternativa.md": {
+    "mtime": 1798556017.371971,
+    "seen": 1798558077.8225362,
+    "ast_hash": "14c05e09ca888a62d2651dbe59bff96d",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_02_Redes_Neuronales_Artificiales.md": {
+    "mtime": 1798556017.3722463,
+    "seen": 1798558077.8225381,
+    "ast_hash": "12ab4fcc1c2ec2ee5cd1ea20c2108ed9",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_03_Representacion_Matematica_Datos.md": {
+    "mtime": 1798556017.372471,
+    "seen": 1798558077.8225398,
+    "ast_hash": "bab15c57b908fe619fcdf39934f9a8de",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_04_Operaciones_Tensores_Redes_Como_Funciones.md": {
+    "mtime": 1798556017.372692,
+    "seen": 1798558077.8225412,
+    "ast_hash": "78cb7c1841b3cd036f772e7eb0cb149d",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_05_Activacion_y_Funcion_de_Perdida.md": {
+    "mtime": 1798556017.3729074,
+    "seen": 1798558077.822543,
+    "ast_hash": "e24392b72be9a655a029f201d638e224",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_05_Activacion_y_Funcion_de_Perdida_Alternativa.md": {
+    "mtime": 1798556017.373119,
+    "seen": 1798558077.8225443,
+    "ast_hash": "999fc71bba31d5714ec181c23da72d8d",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_06_Derivadas_y_Gradientes.md": {
+    "mtime": 1798556017.3733249,
+    "seen": 1798558077.8225458,
+    "ast_hash": "56bfe7d27cac1d943c3c098fa7328a4c",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_07_Gradiente_Descendente.md": {
+    "mtime": 1798556017.373631,
+    "seen": 1798558077.822547,
+    "ast_hash": "ce0f3e927fcba7edbce2fdd291ea7522",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_08_Backpropagation-Complem-I.md": {
+    "mtime": 1798556017.3738487,
+    "seen": 1798558077.8225484,
+    "ast_hash": "6776b75ffe0c8df4116c2f5932e30cfa",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_08_Backpropagation-Complem-II.md": {
+    "mtime": 1798556017.3740308,
+    "seen": 1798558077.82255,
+    "ast_hash": "26715da26d86136f92af5b3236393c85",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_08_Backpropagation.md": {
+    "mtime": 1798556017.3742616,
+    "seen": 1798558077.8225513,
+    "ast_hash": "abb80bd08f66d5af8ecb257ec64a3591",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Bloque_09_Regularizacion_y_Generalizacion.md": {
+    "mtime": 1798556204.3635051,
+    "seen": 1798558077.8225527,
+    "ast_hash": "74b6018b12662b9dde8d69e1f4f77904",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/01-teoria/01-fundamentos-redes-neuronales/Parte-I-Fundamentos/UD4_Indice_Parte_I.md": {
+    "mtime": 1798556075.7615218,
+    "seen": 1798558077.822554,
+    "ast_hash": "ac823003517851e763ba51ff39935693",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/90-archivo/diseno-ud4-chats/README.md": {
+    "mtime": 1798556084.0135207,
+    "seen": 1798558077.8226643,
+    "ast_hash": "6fec1ab37ee4e15c06fea23be82178fc",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/90-archivo/diseno-ud4-chats/UD4-DeepLearning-ComparativaFrameWorks.md": {
+    "mtime": 1785535847.2186482,
+    "seen": 1798558077.822666,
+    "ast_hash": "ce3144bc9874cdb0e52207979a211405",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/90-archivo/diseno-ud4-chats/UD4-DeepLearning-Indice-Parte1-Teoria.md": {
+    "mtime": 1782255139.4257603,
+    "seen": 1798558077.8226674,
+    "ast_hash": "d67fdf6a88d4cf124a80f51e744e9e32",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/90-archivo/diseno-ud4-chats/UD4-DeepLearning-Indice-Parte2-Practica.md": {
+    "mtime": 1782255139.3303313,
+    "seen": 1798558077.8226688,
+    "ast_hash": "50242cbbf53933baec97d07c6e62d2a5",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/90-archivo/diseno-ud4-chats/UD4-DeepLearning-Practica-QueHaremos.md": {
+    "mtime": 1782255139.3307226,
+    "seen": 1798558077.8226702,
+    "ast_hash": "7f43a72b2a9f775a20f360facbccbe14",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/02-ejemplos/frameworks/preparar_cache_keras.py": {
+    "mtime": 1798566983.1406116,
+    "seen": 1798567280.5910578,
+    "ast_hash": "70cbe50e70c0a3413905241e7b654083",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/90-archivo/laboratorios/Laboratorio2/backPropScratch-original-roto.py": {
+    "mtime": 1782255190.876942,
+    "seen": 1798567280.5911822,
+    "ast_hash": "55a988643462b6b8f3292be3c5796f4c",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/90-archivo/frameworks-actividades-lightning/README.md": {
+    "mtime": 1798569136.1370866,
+    "seen": 1798570396.483266,
+    "ast_hash": "3fe8effc907de5267517a9a78d607fd0",
+    "semantic_hash": ""
+  },
+  "04-deep-learning/90-archivo/frameworks-actividades-lightning/rubrica_lightning_mnist.md": {
+    "mtime": 1782255189.4075596,
+    "seen": 1798570396.483268,
+    "ast_hash": "91ad80f64ab269cfcfebf6fcdf1c50f3",
     "semantic_hash": ""
   }
 }
