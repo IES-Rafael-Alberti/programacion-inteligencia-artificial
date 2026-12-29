@@ -181,3 +181,7 @@ events.out.tfevents*
 
 # graphify regenerable AST cache (versioned graph lives in graphify-out/*)
 graphify-out/cache/
+
+# Artefactos locales de sesión y salidas de ejemplo
+.playwright-mcp/
+salidas-vuelos-meteo/
