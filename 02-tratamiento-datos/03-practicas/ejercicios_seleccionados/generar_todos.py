@@ -58,7 +58,7 @@ notebooks_config = {
         ]
     },
     
-    "03_Grouping": {
+    "AgruparYAgregar-Pandas": {
         "title": "Grouping",
         "dataset": "Alcohol Consumption",
         "exercises": [
@@ -238,7 +238,7 @@ for nb_name, config in notebooks_config.items():
     print(f"✓ {nb_name}.ipynb")
     
     # Notebook de soluciones (igual estructura por ahora)
-    solution_name = f"solucion-{nb_name}" if nb_name == "FiltrarYOrdenar-Pandas" else f"{nb_name}_SOLUCION"
+    solution_name = f"solucion-{nb_name}" if nb_name in {"FiltrarYOrdenar-Pandas", "AgruparYAgregar-Pandas"} else f"{nb_name}_SOLUCION"
     with open(f"{BASE_PATH}/{solution_name}.ipynb", 'w', encoding='utf-8') as f:
         json.dump(nb, f, indent=1, ensure_ascii=False)
     print(f"✓ {solution_name}.ipynb")
