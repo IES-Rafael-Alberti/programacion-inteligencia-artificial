@@ -36,7 +36,7 @@ def make_notebook(title, dataset, exercises):
 
 # DEFINIR TODOS LOS EJERCICIOS
 notebooks_config = {
-    "02_Filtering_Sorting": {
+    "FiltrarYOrdenar-Pandas": {
         "title": "Filtering & Sorting",
         "dataset": "Euro 2012",
         "exercises": [
@@ -238,8 +238,9 @@ for nb_name, config in notebooks_config.items():
     print(f"✓ {nb_name}.ipynb")
     
     # Notebook de soluciones (igual estructura por ahora)
-    with open(f"{BASE_PATH}/{nb_name}_SOLUCION.ipynb", 'w', encoding='utf-8') as f:
+    solution_name = f"solucion-{nb_name}" if nb_name == "FiltrarYOrdenar-Pandas" else f"{nb_name}_SOLUCION"
+    with open(f"{BASE_PATH}/{solution_name}.ipynb", 'w', encoding='utf-8') as f:
         json.dump(nb, f, indent=1, ensure_ascii=False)
-    print(f"✓ {nb_name}_SOLUCION.ipynb")
+    print(f"✓ {solution_name}.ipynb")
 
 print("\n✓✓✓ ¡TODOS LOS NOTEBOOKS CREADOS! ✓✓✓")
