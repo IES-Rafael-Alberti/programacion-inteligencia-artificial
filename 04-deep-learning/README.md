@@ -27,7 +27,7 @@ pixi run --environment ud4 jupyter lab
 
 El entorno incluye Keras (TensorFlow), PyTorch, scikit-learn y matplotlib. En Windows, TensorFlow se instala desde PyPI (conda-forge no publica builds modernas para esa plataforma); el uso en el aula es idéntico.
 
-TensorFlow Playground se usa en el navegador y no requiere instalación. Para trabajar con Fashion-MNIST sin red, prepara la caché de Keras con [`02-ejemplos/frameworks/preparar_cache_keras.py`](02-ejemplos/frameworks/preparar_cache_keras.py).
+TensorFlow Playground se usa en el navegador y no requiere instalación. Fashion-MNIST se descarga automáticamente al ejecutar los notebooks; para trabajar sin red, el profesorado puede preparar la caché de Keras con [`02-ejemplos/frameworks/preparar_cache_keras.py`](02-ejemplos/frameworks/preparar_cache_keras.py) a partir de los ficheros comprimidos locales (no incluidos en el ZIP de ejemplos).
 
 ## Materiales incluidos
 

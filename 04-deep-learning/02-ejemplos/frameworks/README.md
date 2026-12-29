@@ -8,15 +8,12 @@ Colección de notebooks, datos y material de ampliación sobre **redes neuronale
 frameworks/
 ├── README.md
 ├── requirements.txt          # Referencia orientativa; la ruta de aula es el entorno Pixi `ud4`
-├── data/
-│   └── FashionMNIST/         # IDX de Fashion-MNIST en local (evita la descarga con torchvision)
 ├── notebooks/
 │   ├── redes-neuronales/     # La misma red en tres frameworks
 │   │   ├── keras/            # UD4_01, UD4_02, UD4_03 (primera ruta)
 │   │   ├── pytorch/          # UD4_04, UD4_05
 │   │   └── jax/              # UD4_05_Jax y apéndice JAX
 │   └── optimizadores/       # Práctico de optimizadores por framework
-└── actividades/             # Ampliación: Lightning con rúbrica propia
 ```
 
 ## Orden didáctico
@@ -46,6 +43,6 @@ pixi install --environment ud4
 pixi run --environment ud4 jupyter lab
 ```
 
-Sigue el orden didáctico: abre primero `notebooks/redes-neuronales/keras/`, después `pytorch/` y, como apéndice, `jax/`. Para Fashion-MNIST sin red, ejecuta antes `python preparar_cache_keras.py` (en esta misma carpeta); con red, la descarga es automática. En Windows, TensorFlow llega por PyPI: misma API, instalación distinta.
+Sigue el orden didáctico: abre primero `notebooks/redes-neuronales/keras/`, después `pytorch/` y, como apéndice, `jax/`. Fashion-MNIST se descarga automáticamente al ejecutar los notebooks. Si el aula no tiene red, el profesorado puede preparar la caché local de Keras con `preparar_cache_keras.py` a partir de los ficheros comprimidos de Fashion-MNIST (no se distribuyen en el ZIP de ejemplos). En Windows, TensorFlow llega por PyPI: misma API, instalación distinta.
 
 Las recetas de `requirements.txt` y `05-recursos/modelado-entornos/` quedan como referencia docente, no como flujo principal del alumnado.

@@ -15,7 +15,7 @@
 
 ## Dataset
 
-Los notebooks usan **FashionMNIST** (se descarga automáticamente o está disponible en `../../../data/FashionMNIST/`).
+Los notebooks usan **FashionMNIST** (se descarga automáticamente si hay conexión).
 
 ## Notebooks relacionados en otras carpetas
 
