@@ -11,7 +11,7 @@ output:
     latex_engine: xelatex
 ---
 
-# Capítulo 2 — Qué es una Red Neuronal Artificial
+# Bloque 02 — Qué es una Red Neuronal Artificial
 
 ## 2.1. De los modelos clásicos a las redes neuronales
 
@@ -216,7 +216,7 @@ Sin embargo, **las bases matemáticas y conceptuales son las mismas**.
 
 ---
 
-## 2.10. Idea clave del capítulo
+## 2.10. Idea clave del bloque
 
 > Una red neuronal artificial es una función compuesta
 > que aprende a transformar datos mediante capas sucesivas.
@@ -274,4 +274,4 @@ Ahora que entiendes la estructura de una red neuronal (neuronas, pesos, capas), 
 ### 🔜 Siguiente paso
 
 
-👉 **Capítulo 3 — Representación matemática de los datos (escalares, vectores, matrices y tensores)**: texto + gráficos + código.
+👉 **Bloque 03 — Representación matemática de los datos (escalares, vectores, matrices y tensores)**: texto + gráficos + código.

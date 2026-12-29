@@ -11,11 +11,11 @@ output:
     latex_engine: xelatex
 ---
 
-# Capítulo 6 — Derivadas y gradientes: la intuición detrás del aprendizaje
+# Bloque 06 — Derivadas y gradientes: la intuición detrás del aprendizaje
 
 ## 6.1. Por qué aparecen las derivadas en redes neuronales
 
-En el capítulo anterior hemos visto que entrenar una red neuronal consiste en:
+En el bloque anterior hemos visto que entrenar una red neuronal consiste en:
 
 > Ajustar los parámetros del modelo para **minimizar la función de pérdida**.
 
@@ -162,7 +162,7 @@ Lo importante es entender:
 
 ---
 
-## 6.9. Idea clave del capítulo
+## 6.9. Idea clave del bloque
 
 > Las derivadas y los gradientes permiten convertir
 > el aprendizaje en un problema de **búsqueda dirigida**.
@@ -174,21 +174,21 @@ Gracias a ellos, las redes neuronales pueden:
 
 ---
 
-## 6.10. Preparación para el siguiente capítulo
+## 6.10. Preparación para el siguiente bloque
 
 Ahora ya sabemos:
 - Qué es la pérdida
 - Qué es una derivada
 - Qué es un gradiente
 
-En el siguiente capítulo veremos:
+En el siguiente bloque veremos:
 > Cómo usar esta información para entrenar realmente una red neuronal.
 
 Eso nos lleva al **gradiente descendente**.
 
-🔜 Siguiente capítulo
+🔜 Siguiente bloque
 
-👉 Capítulo 7 — Gradiente descendente
+👉 Bloque 07 — Gradiente descendente
 
 Ahí cerramos el círculo:
 pérdida → gradiente → actualización de pesos → aprendizaje.

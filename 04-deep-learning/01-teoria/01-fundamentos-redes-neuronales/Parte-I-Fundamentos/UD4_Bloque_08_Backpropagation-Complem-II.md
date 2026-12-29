@@ -10,11 +10,11 @@ output:
     fig_caption: true
     latex_engine: xelatex
 ---
-# Capítulo 8bis — Backpropagation: cómo aprende realmente una red neuronal
+# Bloque 8bis — Backpropagation: cómo aprende realmente una red neuronal
 
 > Nota: este complemento usa ejemplos y fórmulas para reforzar la intuición.
 > Si necesitas soporte visual estable para PDF, prioriza las figuras locales
-> del capítulo principal.
+> del bloque principal.
 
 ## 8.1 El problema que queremos resolver
 

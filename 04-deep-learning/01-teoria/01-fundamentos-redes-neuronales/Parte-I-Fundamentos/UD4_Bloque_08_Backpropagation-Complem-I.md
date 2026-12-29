@@ -19,7 +19,7 @@ output:
   → **Backpropagation**
 
 > Nota: este complemento usa imágenes externas como apoyo visual. Si alguna no
-> carga al exportar PDF, usa las figuras locales del capítulo principal.
+> carga al exportar PDF, usa las figuras locales del bloque principal.
 
 ---
 

@@ -11,16 +11,16 @@ output:
     latex_engine: xelatex
 ---
 
-# Capítulo 4 — Operaciones con tensores y redes neuronales como funciones
+# Bloque 04 — Operaciones con tensores y redes neuronales como funciones
 
 ## 4.1. De los datos a las operaciones
 
-En el capítulo anterior hemos visto que:
+En el bloque anterior hemos visto que:
 - Los datos se representan como tensores
 - Las redes neuronales reciben tensores como entrada
 - Todo el cálculo se basa en operaciones matemáticas
 
-En este capítulo respondemos a la pregunta clave:
+En este bloque respondemos a la pregunta clave:
 
 > ¿Qué operaciones realiza realmente una red neuronal sobre los datos?
 
@@ -253,7 +253,7 @@ Cambian las operaciones concretas, pero **la idea base es la misma**.
 
 ---
 
-## 4.11. Idea clave del capítulo
+## 4.11. Idea clave del bloque
 
 > Una red neuronal no es más que una función compleja
 > construida a partir de transformaciones simples aplicadas a tensores.
@@ -269,9 +269,9 @@ Entender estas operaciones es imprescindible para comprender:
 
 ---
 
-### 🔜 Siguiente capítulo
+### 🔜 Siguiente bloque
 
-👉 **Capítulo 5 — La función de pérdida**
+👉 **Bloque 05 — La función de pérdida**
 
 Porque ya sabemos:
 - qué hace la red

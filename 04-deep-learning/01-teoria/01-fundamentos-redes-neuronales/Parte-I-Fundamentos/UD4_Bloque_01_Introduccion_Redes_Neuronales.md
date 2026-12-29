@@ -11,7 +11,7 @@ output:
     latex_engine: xelatex
 ---
 
-# Capítulo 1 — Del Machine Learning clásico a las Redes Neuronales
+# Bloque 01 — Del Machine Learning clásico a las Redes Neuronales
 
 ## 1.1. Punto de partida: qué sabemos hasta ahora
 
@@ -174,6 +174,7 @@ En esta unidad vamos a:
 - Construir redes neuronales sencillas
 - Compararlas con modelos de ML clásico
 - Entender cuándo aportan valor y cuándo no
+- Detectar el sobreajuste y combatirlo con regularización
 
 Y **no** vamos a:
 - Entrar en demostraciones matemáticas formales
@@ -184,13 +185,13 @@ Y **no** vamos a:
 
 ## 1.8. Relación con las siguientes unidades
 
-Este capítulo sienta las bases para:
+Este bloque sienta las bases para:
 
-- Deep Learning con Keras y PyTorch
-- Redes convolucionales (visión)
-- Redes recurrentes y modelos secuenciales
-- Transformers y modelos de lenguaje
-- Uso de GPU y aceleradores
+- Deep Learning con Keras y PyTorch (bloque 09 y la parte de frameworks de esta misma unidad)
+- Redes convolucionales y visión: `08-vision-xai/`
+- Redes recurrentes y modelos secuenciales: Parte II de la teoría, con continuación en `06-llm-agentes/` y `10-series-temporales/`
+- Transformers y modelos de lenguaje: `06-llm-agentes/`
+- Uso de GPU y aceleradores: `09-gpu-avanzado/`
 
 ---
 
@@ -203,7 +204,27 @@ Saber **cuándo usar cada enfoque** es una de las competencias más importantes 
 
 ---
 
-## 1.10. Desde la teoría a la práctica
+## 1.10. ¿Cuándo NO usar redes neuronales?
+
+Saber cuándo **no** usar una red neuronal es tan profesional como saber
+entrenarla. El ML clásico sigue siendo la mejor opción cuando:
+
+| Situación | Por qué | Alternativa razonable |
+|---|---|---|
+| Pocos datos (cientos o pocos miles de filas) | Una RNA necesita muchos ejemplos para aprender representaciones; con pocos, tiende a memorizar | Regresión, árboles, KNN, SVM |
+| Datos tabulares con relaciones simples | En tabular, modelos como Random Forest o gradient boosting bien ajustados son difíciles de superar con redes densas | scikit-learn, XGBoost |
+| Hay que explicar las decisiones | Los pesos de una RNA no se explican solos ante un negocio o un cliente | Regresión lineal, árboles de decisión |
+| El tiempo o los recursos son limitados | Entrenar y afinar una RNA cuesta más que ajustar un modelo clásico | Modelos ligeros, AutoML |
+| Un modelo simple ya resuelve el problema | Si un baseline llega a la métrica necesaria, la RNA añade coste sin valor añadido | Empezar siempre por el baseline |
+
+> Regla práctica: **empieza por el modelo más simple que pueda funcionar** —
+> lo que ya sabéis de UD3 — y pasa a redes neuronales cuando el problema lo
+> pida: datos abundantes, relaciones complejas o representaciones que la
+> ingeniería manual de características no alcanza.
+
+---
+
+## 1.11. Desde la teoría a la práctica
 
 Una vez tengas clara la motivación detrás de las redes neuronales, estará bien que veas cómo se usan en la práctica.
 
@@ -211,7 +232,7 @@ Una vez tengas clara la motivación detrás de las redes neuronales, estará bie
 
 ---
 
-## 1.11. Preguntas de autoevaluación
+## 1.12. Preguntas de autoevaluación
 
 ### Opción múltiple
 
@@ -233,6 +254,12 @@ Una vez tengas clara la motivación detrás de las redes neuronales, estará bie
    - C) La RNA es más lenta  
    - D) El ML clásico es más moderno
 
+4. **¿Cuál de estas situaciones favorece claramente el ML clásico frente a una red neuronal?**
+   - A) Millones de imágenes sin etiquetar  
+   - **B) Un dataset tabular pequeño que además hay que explicar al cliente**  
+   - C) Texto con dependencias a largo plazo  
+   - D) Señales cuya representación útil no se conoce de antemano
+
 ### Pregunta corta
 
-4. **¿Por qué es importante que una red neuronal tenga capas ocultas?** (2-3 líneas)
+5. **¿Por qué es importante que una red neuronal tenga capas ocultas?** (2-3 líneas)

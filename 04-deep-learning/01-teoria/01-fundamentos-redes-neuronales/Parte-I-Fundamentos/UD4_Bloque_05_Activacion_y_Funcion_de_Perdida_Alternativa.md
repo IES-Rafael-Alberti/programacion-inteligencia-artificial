@@ -14,7 +14,7 @@ output:
     latex_engine: xelatex
 ---
 
-# Capítulo 5 — Funciones de activación y funciones de pérdida
+# Bloque 05 — Funciones de activación y funciones de pérdida
 
 *(cómo aprende una red neuronal y hacia dónde la guiamos)*
 
@@ -294,7 +294,7 @@ Aquí se define **todo el comportamiento del aprendizaje**:
 
 ---
 
-## 5.10 Conclusión del capítulo
+## 5.10 Conclusión del bloque
 
 > Las funciones de activación determinan **qué puede aprender** la red.
 > Las funciones de pérdida determinan **qué considera un error**.

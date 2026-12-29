@@ -1,14 +1,14 @@
 ---
-title: "Capítulo 7 — Gradiente descendente: aprender ajustando errores"
+title: "Bloque 07 — Gradiente descendente: aprender ajustando errores"
 output:
   pdf_document: 
     latex_engine: xelatex
 ---
-# Capítulo 7 — Gradiente descendente: aprender ajustando errores
+# Bloque 07 — Gradiente descendente: aprender ajustando errores
 
 ## 7.1. Del gradiente a un algoritmo de aprendizaje
 
-En los capítulos anteriores hemos visto que:
+En los bloques anteriores hemos visto que:
 
 - La función de pérdida mide el error del modelo
 - El gradiente indica cómo cambia ese error
@@ -298,7 +298,7 @@ La base conceptual sigue siendo la misma.
 
 ---
 
-## 7.10. Idea clave del capítulo
+## 7.10. Idea clave del bloque
 
 > El gradiente descendente transforma el aprendizaje
 > en un proceso iterativo de mejora guiada.
@@ -310,7 +310,7 @@ Gracias a él, las redes neuronales:
 
 ---
 
-## 7.11. Preparación para el siguiente capítulo
+## 7.11. Preparación para el siguiente bloque
 
 Hasta ahora hemos visto:
 - Pérdida
@@ -322,9 +322,9 @@ Falta una pieza esencial:
 
 > ¿Cómo se calcula el gradiente en redes con muchas capas?
 
-Eso nos lleva al siguiente capítulo:
+Eso nos lleva al siguiente bloque:
 
-👉 **Capítulo 8 — Backpropagation**
+👉 **Bloque 08 — Backpropagation**
 
 ---
 

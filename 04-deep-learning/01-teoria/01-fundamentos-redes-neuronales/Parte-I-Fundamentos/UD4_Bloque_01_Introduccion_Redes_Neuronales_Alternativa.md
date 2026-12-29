@@ -11,7 +11,7 @@ output:
     latex_engine: xelatex
 ---
 
-# Capítulo 1 — ¿Qué cambia respecto al Machine Learning clásico?
+# Bloque 01 — ¿Qué cambia respecto al Machine Learning clásico?
 
 Hasta ahora hemos trabajado con:
 
@@ -218,7 +218,7 @@ En estos casos:
 
 ---
 
-## 1.10 Conclusión del capítulo
+## 1.10 Conclusión del bloque
 
 > Las redes neuronales no sustituyen al ML clásico.
 > **Lo generalizan.**

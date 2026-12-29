@@ -10,7 +10,7 @@ output:
 ---
 # 🧪 Laboratorio Puente — Del Playground al Código Real
 
-## UD4 → Transición hacia UD5
+## UD4 — Deep Learning base
 
 ---
 
@@ -73,8 +73,8 @@ Indica por qué lo has elegido.
 
 Utilizando:
 
-* ☐ Keras
-* ☐ PyTorch
+* ☐ Keras (recomendado para tu primera implementación: el modelo por capas se parece a la teoría)
+* ☐ PyTorch (más explícito: forward, backward y bucle de entrenamiento escritos a mano)
 
 Implementa una red con:
 
@@ -200,4 +200,4 @@ Este laboratorio sirve como:
 
 * transición entre redes simples y Deep Learning aplicado
 * preparación para trabajar con datos más complejos
-* base para la siguiente unidad: **CNN y visión por computador**
+* base para las continuaciones del módulo: visión (CNN) en la unidad de visión y XAI, y NLP/LLM en la unidad de LLM y agentes

@@ -10,7 +10,7 @@ output:
     fig_caption: true
     latex_engine: xelatex
 ---
-# Capítulo 3 — Representación matemática de los datos
+# Bloque 03 — Representación matemática de los datos
 
 ## 3.1. Por qué necesitamos una representación matemática
 
@@ -316,7 +316,7 @@ Esta visión geométrica es clave para entender:
 
 ---
 
-## 3.13. Idea clave del capítulo
+## 3.13. Idea clave del bloque
 
 > Las redes neuronales no trabajan con “datos”,
 > trabajan con **tensores y transformaciones geométricas**.
@@ -342,5 +342,5 @@ es imprescindible para entender:
 
 ### 🔜 Siguiente paso
 
-👉 **Capítulo 4 — Operaciones con tensores y redes como funciones**
+👉 **Bloque 04 — Operaciones con tensores y redes como funciones**
 .

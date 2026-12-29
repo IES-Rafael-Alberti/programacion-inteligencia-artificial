@@ -18,14 +18,16 @@ Antes de la ruta PyTorch, consulta la [guía de orientación a objetos de Python
 2. Realiza los [tres laboratorios canónicos](03-practicas/laboratorios/README.md) en orden.
 3. Consulta la [evaluación](04-evaluacion/README.md) antes de preparar la entrega.
 
-Para la ruta PyTorch local, usa el entorno `ud4` definido en el `pixi.toml` de la raíz:
+Para la parte práctica local usa el entorno `ud4` definido en el `pixi.toml` de la raíz. El orden didáctico es **Keras primero** (el modelo por capas se parece a la teoría) y PyTorch después (forward, backward y bucle explícitos); JAX queda como apéndice:
 
 ```bash
 pixi install --environment ud4
 pixi run --environment ud4 jupyter lab
 ```
 
-TensorFlow Playground se usa en el navegador y no requiere instalación. Keras, JAX y otras variantes son material complementario: usa su receta especializada sólo cuando la actividad o el profesorado la indiquen; no son rutas paralelas por defecto.
+El entorno incluye Keras (TensorFlow), PyTorch, scikit-learn y matplotlib. En Windows, TensorFlow se instala desde PyPI (conda-forge no publica builds modernas para esa plataforma); el uso en el aula es idéntico.
+
+TensorFlow Playground se usa en el navegador y no requiere instalación. Para trabajar con Fashion-MNIST sin red, prepara la caché de Keras con [`02-ejemplos/frameworks/preparar_cache_keras.py`](02-ejemplos/frameworks/preparar_cache_keras.py).
 
 ## Materiales incluidos
 

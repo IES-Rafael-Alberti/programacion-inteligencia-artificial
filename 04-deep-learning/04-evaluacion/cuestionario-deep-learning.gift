@@ -1,6 +1,7 @@
 // Cuestionario — UD4 Deep Learning
 // Formato GIFT para importar en Moodle
-// Bloques: Fundamentos (1-5), Backpropagation (6-10), Frameworks y práctica (11-14), Generalización y arquitecturas puente (15-18)
+// Bloques: Fundamentos (1-5), Backpropagation (6-10), Frameworks y práctica (11-14),
+// Generalización y arquitecturas puente (15-18), Elección y entrenamiento en la práctica (19-24)
 
 // ===== BLOQUE 1: FUNDAMENTOS =====
 
@@ -134,4 +135,48 @@
     ~El umbral de pérdida por encima del cual el modelo deja de entrenarse en TensorFlow Playground.
     ~El número de épocas a partir del cual el modelo comienza a sobreajustarse.
     ~La capa final de la red que convierte las activaciones en probabilidades de clase mediante softmax.
+}
+
+// ===== BLOQUE 5: ELECCIÓN Y ENTRENAMIENTO EN LA PRÁCTICA =====
+
+::DL-19:: Para un problema de clasificación binaria con una red densa, ¿qué combinación de capa de salida y pérdida es la elección correcta por defecto? {
+    =Una sola neurona de salida con activación sigmoid y binary crossentropy.
+    ~Diez neuronas de salida con softmax y categorical crossentropy, agrupando las dos clases en una.
+    ~Una neurona de salida con activación ReLU y error cuadrático medio.
+    ~Dos neuronas de salida con sigmoid y MSE, decidiendo la clase por la neurona de mayor valor.
+}
+
+::DL-20:: Tu dataset tabular tiene 800 filas, once columnas numéricas y el cliente exige poder explicar cada predicción. ¿Cuál es la decisión más profesional? {
+    =Empezar por un modelo clásico interpretable (regresión lineal o árbol de decisión) como baseline; la red neuronal no es la primera opción aquí.
+    ~Entrenar de inmediato una red profunda: en datos tabulares siempre supera al ML clásico.
+    ~Añadir capas hasta que suba la precisión y explicar el resultado con los pesos de la red.
+    ~Descartar el problema: con 800 filas no se puede aplicar machine learning.
+}
+
+::DL-21:: ¿Cuál es la diferencia práctica entre las penalizaciones L1 y L2 sobre los pesos de una red? {
+    =L1 añade λ·Σ|w| y tiende a llevar algunos pesos exactamente a cero; L2 añade λ·Σw² y encoge los pesos hacia cero sin anularlos normalmente.
+    ~L2 tiende a anular pesos completos; L1 solo reduce ligeramente el valor de todos los pesos.
+    ~Ambas añaden el mismo término a la pérdida: la única diferencia es el valor recomendado de λ.
+    ~L1 y L2 no afectan al gradiente: solo cambian la métrica que se muestra durante el entrenamiento.
+}
+
+::DL-22:: Antes de evaluar en PyTorch un modelo entrenado que contiene capas Dropout y BatchNorm, ¿por qué hay que llamar a model.eval()? {
+    =Porque ambas capas cambian de comportamiento: Dropout pasa a usar todas las neuronas y BatchNorm usa estadísticas acumuladas en lugar de las del batch actual.
+    ~Porque eval() restaura los pesos de la mejor época del entrenamiento.
+    ~Porque eval() borra los gradientes acumulados antes de cada predicción.
+    ~No es necesario: esas capas se comportan igual en entrenamiento e inferencia.
+}
+
+::DL-23:: En PyTorch, ¿qué hace realmente loss.backward()? {
+    =Recorre el grafo computacional creado en el forward y acumula, en cada tensor con requires_grad, el gradiente de la pérdida respecto a ese parámetro.
+    ~Actualiza directamente los pesos con el learning rate; por eso después no hace falta optimizer.step().
+    ~Calcula solo el gradiente de la capa de salida; el de las capas anteriores se estima en la iteración siguiente.
+    ~Convierte la pérdida en la métrica de accuracy que muestra el bucle de entrenamiento.
+}
+
+::DL-24:: ¿Qué aporta un optimizador adaptativo como Adam frente al SGD clásico con learning rate fijo? {
+    =Mantiene medias móviles de los gradientes y de sus cuadrados para ajustar un learning rate efectivo por parámetro, tolerando mejor escalas distintas entre capas.
+    ~Garantiza la convergencia al mínimo global en cualquier problema no convexo.
+    ~Elimina la necesidad de función de pérdida: optimiza directamente la métrica de validación.
+    ~Reduce el número de épocas necesario a exactamente la mitad respecto a cualquier configuración de SGD.
 }

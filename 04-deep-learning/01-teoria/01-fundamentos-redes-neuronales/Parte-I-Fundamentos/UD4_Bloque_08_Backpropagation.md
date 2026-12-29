@@ -11,11 +11,11 @@ output:
     latex_engine: xelatex
 ---
 
-# Capítulo 8 — Backpropagation: cómo aprenden realmente las redes neuronales
+# Bloque 08 — Backpropagation: cómo aprenden realmente las redes neuronales
 
 ## 8.1. El problema a resolver
 
-En los capítulos anteriores hemos visto que:
+En los bloques anteriores hemos visto que:
 
 - La función de pérdida mide el error
 - El gradiente indica cómo cambia la pérdida
@@ -141,7 +141,7 @@ Por eso:
 - Algunas activaciones facilitan el aprendizaje
 - Otras pueden provocar problemas (gradientes muy pequeños)
 
-Este tema se profundizará en capítulos posteriores.
+Este tema se profundizará en bloques posteriores.
 
 ![Activaciones y gradientes](images/44_activaciones_gradientes.png)
 
@@ -217,7 +217,7 @@ Esto explica:
 
 ---
 
-## 8.12. Idea clave del capítulo
+## 8.12. Idea clave del bloque
 
 > Backpropagation es el mecanismo que permite
 > que las redes neuronales aprendan ajustando todos sus pesos
@@ -231,7 +231,7 @@ Sin backpropagation:
 
 ## 8.13. Cierre del bloque teórico
 
-Con este capítulo ya hemos cubierto:
+Con este bloque ya hemos cubierto:
 
 - Tensores y operaciones
 - Función de pérdida

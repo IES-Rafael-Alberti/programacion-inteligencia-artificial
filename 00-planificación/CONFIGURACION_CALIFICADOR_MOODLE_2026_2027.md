@@ -63,7 +63,7 @@ PIA 2026/2027 (total informativo, oculto)
 | UD3 | Laboratorio o capstone de ML seleccionado | Tarea | 75 % | `ud3-capstone-ml` | RA2.a-e |
 | UD3 / Cuestionarios | Cuestionario Bank Marketing | Cuestionario | 100 % de cuestionarios | `ud3-quiz-bank-marketing` | RA2.b-e |
 | UD3 | Total cuestionarios | Categoria | 25 % | `ud3-cuestionarios` | RA2.b-e |
-| UD4 | Laboratorios de Deep Learning | Tarea | 75 % | `ud4-laboratorios-dl` | RA2.b-e |
+| UD4 | Laboratorios de Deep Learning — tres tareas: TF Playground, backprop desde cero y Playground→código | Tarea | 75 % en conjunto (25/30/45 internos) | `ud4-lab1-playground`, `ud4-lab2-backprop`, `ud4-lab3-codigo-real` | RA2.b-e |
 | UD4 / Cuestionarios | Cuestionario Deep Learning | Cuestionario | 100 % de cuestionarios | `ud4-quiz-deep-learning` | RA2.b/c |
 | UD4 | Total cuestionarios | Categoria | 25 % | `ud4-cuestionarios` | RA2.b/c |
 | UD5 | Tarea comparativa cloud y MLOps | Tarea | 70 % | `ud5-comparativa-cloud` | RA2.a/b, RA3.a-c |
@@ -132,5 +132,12 @@ la tabla de planificacion, todas por decision docente del 25/12:
   Lab3 (recuperacion, 25/12) y «Seleccion de caracteristicas vs PCA» (ampliacion).
 - El cuestionario 05 (pipelines), aun sin publicar, no tiene item; se anadira
   a `ud3-cuestionarios` cuando se publique.
+- **UD4 (decisión 29/12/2026):** se montarán **tres tareas separadas** al
+  estilo de UD3 (ítems `ud4-lab1-playground`, `ud4-lab2-backprop`,
+  `ud4-lab3-codigo-real`, pesos relativos 25/30/45) en lugar del item único
+  `ud4-laboratorios-dl` previsto en la tabla de planificación, y el
+  cuestionario unico de UD4 en `ud4-cuestionarios`. Se crean al publicarse
+  los instrumentos de UD4; el peso relativo de la categoria UD4 en el total
+  del curso se decide en ese momento.
 - Pendiente: idnumbers de los items de calificacion (solo las categorias los
   llevan); asignarlos al tocar cada actividad.

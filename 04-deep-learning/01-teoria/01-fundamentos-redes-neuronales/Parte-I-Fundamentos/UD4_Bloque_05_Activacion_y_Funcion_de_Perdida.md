@@ -11,7 +11,7 @@ output:
     latex_engine: xelatex
 ---
 
-# Capítulo 5 — Funciones de activación y función de pérdida
+# Bloque 05 — Funciones de activación y función de pérdida
 
 ## 5.1. Por qué necesitamos funciones de activación
 
@@ -201,7 +201,7 @@ Este ciclo conecta directamente con gradiente descendente y backpropagation.
 
 ---
 
-## 5.12. Idea clave del capítulo
+## 5.12. Idea clave del bloque
 
 > Las activaciones permiten modelar complejidad.
 > La pérdida define qué significa aprender bien.
@@ -212,7 +212,7 @@ Ambas piezas son necesarias para que el entrenamiento funcione.
 
 ### 🔜 Siguiente paso lógico
 
-👉 **Capítulo 6 — Derivadas y gradientes (intuición geométrica)**
+👉 **Bloque 06 — Derivadas y gradientes (intuición geométrica)**
 
 Conectaremos:
 - superficie de pérdida
