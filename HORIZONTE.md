@@ -55,6 +55,8 @@ Los guiones 04–06 del lunes 23/11 quedan como referencia; no confundirlos con 
 
 ## 3. Después, dentro de UD3
 
+> **UD3 cerrada el 29/12/2026 (decisión del profesor).** Queda como referencia; los repasos posibles están en la cabecera de `ESTADO_ACTUAL_Y_PENDIENTES.md`. Siguiente unidad: **UD4 — Deep Learning**.
+
 - **Capstone vigente (28/12):** enunciado reescrito, entrega y materiales en el [repositorio plantilla interno](https://github.com/IES-Rafael-Alberti/plantilla-capstone-peliculas) (`fcab6a5`); el repositorio de alumnado remite allí desde `ecae698e`. La entrada del relevo del 22/12 más abajo es histórica: la evaluación está cerrada y el material anterior se apartó. Pendiente crear la tarea en Moodle y anunciar las parejas. Presentación en clase el 11/01/2027; entrega hasta el 27/01 a las 23:59.
 
 - **Clustering y PCA (vistos; confirmado el 16/12, fecha de aula no indicada):** guiones independientes `03-machine-learning/99-profesor/18-GUION_CLUSTERING.md` y `03-machine-learning/99-profesor/19-GUION_PCA.md`. Comparativa 17 y lectura 05k, práctica Digits, cuaderno 18 y lectura 05l en GitHub del alumnado (`5e6c8bf2`). En Moodle UD3 están la carpeta de guías y cuadernos (`517827`) y la tarea Digits (`517828`), ocultas; el cuestionario 09 (`517829`) está abierto según confirmación del profesor. Modificaciones de los cuadernos 17 y 18 encargadas; revisar su finalización y el avance en Digits.

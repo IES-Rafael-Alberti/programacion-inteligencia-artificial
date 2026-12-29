@@ -7,7 +7,7 @@
 > **Documento docente privado. No publicado, no distribuible al alumnado.**
 > **Fecha:** 23/12/2026. **Objetivo:** permitir continuar el trabajo del capstone en otro ordenador **sin desviaciones**: este documento solo contrasta hechos verificados contra los ficheros actuales y deja las decisiones abiertas donde están. No aprueba, no impone y no fija nada nuevo.
 >
-> **Nota de privacidad:** este documento no contiene nombres, correos, identificadores de alumnado ni notas. Aunque `03-machine-learning/99-profesor/` está ignorada por defecto, este relevo y la propuesta de evaluación se han incorporado explícitamente a Git docente. Viajan por el remoto privado; jamás deben publicarse en el repositorio público.
+> **Nota de privacidad:** este documento no contiene nombres, correos, identificadores de alumnado ni notas. Vive en `03-machine-learning/99-profesor/`, carpeta **ignorada por Git** (patrón `*profe*` de `.gitignore`): igual que `PROPUESTA-EVALUACION-CAPSTONE-PELICULAS.md`, **no viaja por Git** ni a `origin` ni al remoto docente; solo existe en los árboles de ficheros de los equipos que lo lleven. Jamás debe publicarse en el repositorio público.
 >
 > La fuente de verdad sigue siendo `ESTADO_ACTUAL_Y_PENDIENTES.md` (raíz del módulo). Si algo de este relevo contradice la hoja, manda la hoja.
 
